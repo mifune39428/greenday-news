@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T16:24:56.567447+09:00",
+ "updated_at": "2026-11-29T04:51:43.958567+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -260,45 +260,43 @@
  "count": 400,
  "detail_count": 305,
  "digest": {
-  "headline": "Blink-182の大型フェス出演やMCRの話題など直近の動向",
+  "headline": "Blink-182やMCRなどパンク・ロック勢の最新ニュース",
   "points": [
    {
-    "text": "Blink-182がフランスの「Hellfest 2027」やラスベガスの「When We Were Young 2027」に出演することが決定した。",
+    "text": "Blink-182が大規模ロックフェスHellfest 2027やWhen We Were Young 2027の出演・ヘッドライナーに決定した。",
     "ids": [
-     "2ca788e101dfb9ef",
      "e9a3e8b9d7b4d7bf",
-     "19d4d3380def5b59"
+     "19d4d3380def5b59",
+     "ee77c921f93fa5b7"
     ]
    },
    {
-    "text": "Sum 41のDeryck Whibleyが初となるソロアルバム『Diamonds Of The Night』を2027年3月にリリースする。",
-    "ids": [
-     "ca296f42ac15fd9a",
-     "90ff297c0000f937"
-    ]
-   },
-   {
-    "text": "My Chemical Romanceがマレーシアで大盛況のライブを開催したほか、NHLのニュージャージー・デビルスとのコラボ企画を実施する。",
+    "text": "My Chemical Romanceがマレーシアでライブを行い、ニュージャージー・デビルスとのコラボグッズ配布も実施した。",
     "ids": [
      "cc0df2dbd1d541af",
-     "e9636b4e48069a12",
+     "35978ee376a032a6",
      "0b5fabccd0774453"
     ]
    },
    {
-    "text": "Weezerがシカゴのイベントやアムステルダムでのコンサート開催を発表したほか、The Offspringがライブアルバムのリリースを控えている。",
+    "text": "Sum 41のDeryck Whibleyが初となるソロアルバムを発表し、名曲のセルフカバーを披露する。",
+    "ids": [
+     "ca296f42ac15fd9a"
+    ]
+   },
+   {
+    "text": "Weezerのシカゴ公演出演や、The Offspringのファン投票によるライブアルバムのリリースが発表された。",
     "ids": [
      "44702292cb5545a7",
-     "1530d25217a13096",
-     "9a1b99380b9923a0"
+     "1530d25217a13096"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-11-25T16:25:21.928877+09:00",
-  "generated_at": "2026-11-28T16:26:23.913595+09:00",
-  "article_count": 22,
-  "sig": "0e1d12d3697e"
+  "from": "2026-11-26T04:52:14.336336+09:00",
+  "generated_at": "2026-11-29T04:54:18.818235+09:00",
+  "article_count": 19,
+  "sig": "73b43817dc0c"
  },
  "items": [
   {
@@ -319,7 +317,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "768e4697ef331599",
