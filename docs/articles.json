@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T15:56:58.461854+09:00",
+ "updated_at": "2026-11-30T05:18:47.460721+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -258,27 +258,33 @@
  "count": 398,
  "detail_count": 304,
  "digest": {
-  "headline": "Blink-182やMCRら主要バンドの最新動向",
+  "headline": "Blink-182のフェス出演やMCRの話題など直近の動向",
   "points": [
    {
-    "text": "Blink-182が大規模フェスHellfest 2027の全308組のラインナップや、ラスベガスのWhen We Were Young 2027のヘッドライナーに決定した。",
+    "text": "Blink-182が大規模音楽フェスHellfest 2027への出演を決定した。",
     "ids": [
      "2ca788e101dfb9ef",
      "e9a3e8b9d7b4d7bf",
-     "98144b546c64c873"
+     "04f63efcc65cfb73"
     ]
    },
    {
-    "text": "Sum 41のDeryck Whibleyがソロアルバム「Sum 41 Diamonds」をリリースすることを発表した。",
+    "text": "Sum 41のDeryck Whibleyがソロアルバム『Sum 41 Diamonds』のリリースを発表した。",
     "ids": [
      "6a082527a460d791"
     ]
    },
    {
-    "text": "My Chemical Romanceがマレーシアで6万3千人を動員したライブを開催したほか、NHLのニュージャージー・デビルスとコラボし限定グッズの配布などを実施した。",
+    "text": "My Chemical Romanceがマレーシアでライブを開催し、6万3千人のファンを動員した。",
     "ids": [
-     "cc0df2dbd1d541af",
+     "cc0df2dbd1d541af"
+    ]
+   },
+   {
+    "text": "My Chemical RomanceがNHLのニュージャージー・デビルスとタッグを組み、コラボグッズや限定Tシャツの配布を実施した。",
+    "ids": [
      "894767158f70a2e9",
+     "35978ee376a032a6",
      "e9636b4e48069a12"
     ]
    },
@@ -287,19 +293,13 @@
     "ids": [
      "97f520c996388b1d"
     ]
-   },
-   {
-    "text": "Weezerが12月10日にシカゴで開催されるQ101 Twistedに出演することが明らかになった。",
-    "ids": [
-     "44702292cb5545a7"
-    ]
    }
   ],
   "days": 3,
-  "from": "2026-11-26T15:57:23.783474+09:00",
-  "generated_at": "2026-11-29T15:57:24.966927+09:00",
-  "article_count": 16,
-  "sig": "895d5f22c83a"
+  "from": "2026-11-27T05:18:54.889021+09:00",
+  "generated_at": "2026-11-30T05:19:11.302754+09:00",
+  "article_count": 11,
+  "sig": "5efcff76cd76"
  },
  "items": [
   {
