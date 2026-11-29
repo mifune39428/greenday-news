@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T04:51:43.958567+09:00",
+ "updated_at": "2026-11-29T15:56:58.461854+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -34,7 +34,6 @@
  ],
  "sources": [
   "100% ROCK MAGAZINE",
-  "103.9 Wayne FM",
   "24Hip-Hop",
   "95.7 BEN FM",
   "95.9 The RAT",
@@ -148,7 +147,6 @@
   "PUNKLOID",
   "Parade Magazine",
   "Paul Tan's Automotive News",
-  "People.com",
   "PhilNews",
   "PhillyVoice",
   "Philstar Life",
@@ -160,7 +158,6 @@
   "Punknews.org",
   "RAMzine",
   "RIFF Magazine",
-  "ROCK 105.3",
   "RTTNews",
   "Reckless Press",
   "Red Raven News",
@@ -231,6 +228,7 @@
   "WOUB Public Media -",
   "WebWire",
   "WeirdKaya",
+  "Wisevoter",
   "X-Press Magazine",
   "XS ROCK",
   "Yahoo",
@@ -257,48 +255,74 @@
   "激ロック",
   "조선일보"
  ],
- "count": 400,
- "detail_count": 305,
+ "count": 398,
+ "detail_count": 304,
  "digest": {
-  "headline": "Blink-182やMCRなどパンク・ロック勢の最新ニュース",
+  "headline": "Blink-182やMCRら主要バンドの最新動向",
   "points": [
    {
-    "text": "Blink-182が大規模ロックフェスHellfest 2027やWhen We Were Young 2027の出演・ヘッドライナーに決定した。",
+    "text": "Blink-182が大規模フェスHellfest 2027の全308組のラインナップや、ラスベガスのWhen We Were Young 2027のヘッドライナーに決定した。",
     "ids": [
+     "2ca788e101dfb9ef",
      "e9a3e8b9d7b4d7bf",
-     "19d4d3380def5b59",
-     "ee77c921f93fa5b7"
+     "98144b546c64c873"
     ]
    },
    {
-    "text": "My Chemical Romanceがマレーシアでライブを行い、ニュージャージー・デビルスとのコラボグッズ配布も実施した。",
+    "text": "Sum 41のDeryck Whibleyがソロアルバム「Sum 41 Diamonds」をリリースすることを発表した。",
+    "ids": [
+     "6a082527a460d791"
+    ]
+   },
+   {
+    "text": "My Chemical Romanceがマレーシアで6万3千人を動員したライブを開催したほか、NHLのニュージャージー・デビルスとコラボし限定グッズの配布などを実施した。",
     "ids": [
      "cc0df2dbd1d541af",
-     "35978ee376a032a6",
-     "0b5fabccd0774453"
+     "894767158f70a2e9",
+     "e9636b4e48069a12"
     ]
    },
    {
-    "text": "Sum 41のDeryck Whibleyが初となるソロアルバムを発表し、名曲のセルフカバーを披露する。",
+    "text": "Rise AgainstとDropkick Murphysが共演したジョン・ケイン・アリーナ公演のライブ写真が公開された。",
     "ids": [
-     "ca296f42ac15fd9a"
+     "97f520c996388b1d"
     ]
    },
    {
-    "text": "Weezerのシカゴ公演出演や、The Offspringのファン投票によるライブアルバムのリリースが発表された。",
+    "text": "Weezerが12月10日にシカゴで開催されるQ101 Twistedに出演することが明らかになった。",
     "ids": [
-     "44702292cb5545a7",
-     "1530d25217a13096"
+     "44702292cb5545a7"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-11-26T04:52:14.336336+09:00",
-  "generated_at": "2026-11-29T04:54:18.818235+09:00",
-  "article_count": 19,
-  "sig": "73b43817dc0c"
+  "from": "2026-11-26T15:57:23.783474+09:00",
+  "generated_at": "2026-11-29T15:57:24.966927+09:00",
+  "article_count": 16,
+  "sig": "895d5f22c83a"
  },
  "items": [
+  {
+   "id": "6a082527a460d791",
+   "url": "https://wisevoter.com/world/us/2026/11/29/deryck-whibley-solo-album-sum-41-diamonds",
+   "title_original": "Deryck Whibley Announces Solo Album Sum 41 Diamonds",
+   "source": "Wisevoter",
+   "image": "https://images.highwise.com/stories/450836-1795925588558.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-29T04:10:09+00:00",
+   "title_ja": "Sum 41のDeryck Whibleyがソロアルバムを発表",
+   "summary_ja": "Sum 41のDeryck Whibleyがソロアルバム『Sum 41 Diamonds』をリリースすることを発表した。",
+   "category": "新曲・新作",
+   "band": "Sum 41",
+   "artists": [
+    "Deryck Whibley",
+    "Sum 41"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "cc0df2dbd1d541af",
    "url": "https://www.nst.com.my/lifestyle/groove/2026/11/1587346/showbiz-my-chemical-romance-conquers-bukit-jalil-grief-theatrics",
@@ -320,23 +344,23 @@
    "detail_tries": 2
   },
   {
-   "id": "768e4697ef331599",
-   "url": "https://www.ubisoft.com/en-au/game/rocksmith/plus/news-updates/2WjTWDdZl7bHMRKQLQQ8iG/my-chemical-romance-on-rocksmith-november-2026-new-songs",
-   "title_original": "My Chemical Romance on Rocksmith+ - November 2026 New Songs",
-   "source": "Ubisoft",
-   "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6azlNKzSk6CSKBL69DWxHU/6e4e7bdff8d42e7443bbc19f8e8ac8c6/R__November26_MCR.jpg",
+   "id": "894767158f70a2e9",
+   "url": "https://themosh.net/my-chemical-romance-new-jersey-devils-black-friday-merch",
+   "title_original": "My Chemical Romance & New Jersey Devils Team Up For Free Black Friday Merch",
+   "source": "The Mosh Network",
+   "image": "http://themosh.net/wp-content/uploads/2026/11/mychemicalromancejerseydevils.webp",
    "lang": "en",
    "region": "global",
-   "published": "2026-11-27T18:15:36+00:00",
-   "title_ja": "「Rocksmith+」にMy Chemical Romanceの楽曲が追加登場",
-   "summary_ja": "音楽ゲーム「Rocksmith+」の2026年11月度の新規追加曲として、My Chemical Romanceの楽曲が登場することがUbisoftより発表された。",
+   "published": "2026-11-27T22:22:05+00:00",
+   "title_ja": "My Chemical RomanceとNJホッケーチームがコラボ",
+   "summary_ja": "My Chemical RomanceがNHLのニュージャージー・デビルスとタッグを組み、ブラックフライデーに合わせた無料グッズの提供を実施する。",
    "category": "その他",
    "band": "My Chemical Romance",
    "artists": [
     "My Chemical Romance"
    ],
    "japan": false,
-   "importance": 2,
+   "importance": 3,
    "has_detail": true
   },
   {
@@ -950,6 +974,26 @@
    "has_detail": true
   },
   {
+   "id": "f2541c859e032675",
+   "url": "https://www.punkloid.com/news/the-offspring-announced-just-the-punk-stuff-live-at-the-stone-pony-out-jan-29th",
+   "title_original": "The Offspring、初期のレア曲を収録したライブアルバム『Just The Punk Stuff – Live At The Stone Pony』を2027年1月29日にリリース決定！「Jennifer Lost The War」のライブ映像も公開",
+   "source": "PUNKLOID",
+   "image": "https://www.punkloid.com/wp-content/uploads/2026/11/to.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-11-24T08:58:10+00:00",
+   "title_ja": "The Offspringが初期レア曲収めたライブ盤を発売",
+   "summary_ja": "The Offspringが初期のレア曲を収録したライブアルバム『Just The Punk Stuff – Live At The Stone Pony』を2027年1月29日に発売決定。「Jennifer Lost The War」のライブ映像も公開された。",
+   "category": "新曲・新作",
+   "band": "The Offspring",
+   "artists": [
+    "The Offspring"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
+  {
    "id": "33446d8409023d43",
    "url": "https://foro3d.com/en/2026/noviembre/the-offspring-publica-just-the-punk-stuff-un-directo-grabado-en-asbury.html",
    "title_original": "The Offspring releases Just the Punk Stuff, a live album recorded in Asbury Park",
@@ -984,27 +1028,6 @@
    "band": "Fall Out Boy",
    "artists": [
     "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "cfeb7c45025d759f",
-   "url": "https://rock1053.iheart.com/content/2026-11-23-the-offsprings-noodles-explains-why-punk-rocks-imperfect-sound-matters",
-   "title_original": "The Offspring’s Noodles Explains Why Punk Rock’s Imperfect Sound Matters",
-   "source": "ROCK 105.3",
-   "image": "https://i.iheart.com/v3/re/assets.getty/6b04aa926b399b98d8281628?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-23T21:03:00+00:00",
-   "title_ja": "The OffspringのNoodles、パンクロックにおける不完全なサウンドの重要性を語る",
-   "summary_ja": "The OffspringのギタリストであるNoodlesがインタビューに応じ、パンクロックが持つ完璧すぎない不完全なサウンドや生々しさが、なぜ音楽において重要であるのかについて自身の考えを明かした。",
-   "category": "メンバー・発言",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring",
-    "Noodles"
    ],
    "japan": false,
    "importance": 3,
@@ -8507,68 +8530,6 @@
    "japan": false,
    "importance": 4,
    "has_detail": true
-  },
-  {
-   "id": "208963505ceb6a4f",
-   "url": "https://www.1039waynefm.com/2026/10/18/my-chemical-romance-releases-long-awaited-song-ahead-of-the-black-parade-anniversary-reissue",
-   "title_original": "My Chemical Romance Releases Long-Awaited Song Ahead of The Black Parade Anniversary Reissue",
-   "source": "103.9 Wayne FM",
-   "image": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/4023/files/2026/01/13024680-1200x675.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-18T08:33:24+00:00",
-   "title_ja": "MCRが記念再発盤に向け新曲をリリース",
-   "summary_ja": "My Chemical Romanceが、『The Black Parade』の記念再発盤の発売を前に、長年待ち望まれていた楽曲をリリースしました。",
-   "category": "新曲・新作",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "6adf9887d9af8f43",
-   "url": "https://www.nme.com/news/music/smashing-pumpkins-billy-corgan-blink-182-travis-barker-most-influential-drummer-3973446",
-   "title_original": "Smashing Pumpkins' Billy Corgan calls Blink-182's Travis Barker the \"most influential\" drummer of the last 30 years",
-   "source": "NME",
-   "image": "https://www.nme.com/wp-content/uploads/2026/10/Lorne_Thomson_Matt_Winkelmeyer.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-18T08:29:41+00:00",
-   "title_ja": "ビリー・コーガンがトラヴィス・バーカーを絶賛",
-   "summary_ja": "Smashing Pumpkinsのビリー・コーガンが、Blink-182のトラヴィス・バーカーを過去30年で最も影響力のあるドラマーに挙げました。",
-   "category": "メンバー・発言",
-   "band": "Blink-182",
-   "artists": [
-    "Billy Corgan",
-    "Travis Barker"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "d1265e84625a458d",
-   "url": "https://people.com/the-offspring-noodles-stepping-away-from-stage-fairly-serious-health-issue-12186378",
-   "title_original": "The Offspring’s Noodles Stepping Away from Stage Due to ‘Fairly Serious Health Issue’",
-   "source": "People.com",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-18T07:00:00+00:00",
-   "title_ja": "Noodlesが健康上の理由でツアー活動を一時離脱",
-   "summary_ja": "The OffspringのNoodlesが、比較的深刻な健康上の問題を理由に、一時的にステージから離れることになりました。",
-   "category": "メンバー・発言",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring",
-    "Noodles"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
   }
  ]
 }
