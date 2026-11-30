@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T05:18:47.460721+09:00",
+ "updated_at": "2026-11-30T16:44:14.085269+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -33,7 +33,9 @@
   "その他"
  ],
  "sources": [
+  "- The Live Wire Music Media",
   "100% ROCK MAGAZINE",
+  "102.9 WMGK",
   "24Hip-Hop",
   "95.7 BEN FM",
   "95.9 The RAT",
@@ -255,13 +257,13 @@
   "激ロック",
   "조선일보"
  ],
- "count": 398,
- "detail_count": 304,
+ "count": 399,
+ "detail_count": 305,
  "digest": {
-  "headline": "Blink-182のフェス出演やMCRの話題など直近の動向",
+  "headline": "Blink-182のフェス出演やMCRの話題などパンク・ロック界の最新ニュース",
   "points": [
    {
-    "text": "Blink-182が大規模音楽フェスHellfest 2027への出演を決定した。",
+    "text": "Blink-182がフランスで開催される大規模音楽フェスHellfest 2027への出演が決定した。",
     "ids": [
      "2ca788e101dfb9ef",
      "e9a3e8b9d7b4d7bf",
@@ -269,19 +271,13 @@
     ]
    },
    {
-    "text": "Sum 41のDeryck Whibleyがソロアルバム『Sum 41 Diamonds』のリリースを発表した。",
-    "ids": [
-     "6a082527a460d791"
-    ]
-   },
-   {
-    "text": "My Chemical Romanceがマレーシアでライブを開催し、6万3千人のファンを動員した。",
+    "text": "My Chemical RomanceがマレーシアのBukit Jalilで6万3千人を動員するライブを開催した。",
     "ids": [
      "cc0df2dbd1d541af"
     ]
    },
    {
-    "text": "My Chemical RomanceがNHLのニュージャージー・デビルスとタッグを組み、コラボグッズや限定Tシャツの配布を実施した。",
+    "text": "My Chemical RomanceがNHLのニュージャージー・デビルスとコラボし、記念Tシャツなどのグッズ配布企画を実施した。",
     "ids": [
      "894767158f70a2e9",
      "35978ee376a032a6",
@@ -289,19 +285,66 @@
     ]
    },
    {
-    "text": "Rise AgainstとDropkick Murphysが共演したジョン・ケイン・アリーナ公演のライブ写真が公開された。",
+    "text": "Sum 41のDeryck Whibleyがソロアルバム「Sum 41 Diamonds」をリリースすることを発表した。",
     "ids": [
+     "6a082527a460d791"
+    ]
+   },
+   {
+    "text": "Rise AgainstのRiverstage公演レポートや、Dropkick Murphysとの共演ライブのフォトギャラリーが公開された。",
+    "ids": [
+     "977fd51897d788a5",
      "97f520c996388b1d"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-11-27T05:18:54.889021+09:00",
-  "generated_at": "2026-11-30T05:19:11.302754+09:00",
+  "from": "2026-11-27T16:44:32.913419+09:00",
+  "generated_at": "2026-11-30T16:44:34.485403+09:00",
   "article_count": 11,
-  "sig": "5efcff76cd76"
+  "sig": "8f1d039716e1"
  },
  "items": [
+  {
+   "id": "977fd51897d788a5",
+   "url": "https://thelivewire.com.au/2026/11/30/live-rise-against-at-riverstage",
+   "title_original": "LIVE: Rise Against at Riverstage -",
+   "source": "- The Live Wire Music Media",
+   "image": "https://thelivewire.com.au/wp-content/uploads/2022/03/cropped-banner-1000x250px.png",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-30T07:20:51+00:00",
+   "title_ja": "Rise AgainstのRiverstage公演レポート",
+   "summary_ja": "ライブメディアによるRise AgainstのRiverstage公演のレポート記事。会場での熱狂的なパフォーマンスの様子を伝えている。",
+   "category": "ライブ・ツアー",
+   "band": "Rise Against",
+   "artists": [
+    "Rise Against"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "839d25da528fd87b",
+   "url": "https://www.ubisoft.com/es-mx/news/ignt.65539/my-chemical-romance-on-rocksmith-november-2026-new-songs",
+   "title_original": "My Chemical Romance on Rocksmith+ - November 2026 New Songs",
+   "source": "Ubisoft",
+   "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6azlNKzSk6CSKBL69DWxHU/6e4e7bdff8d42e7443bbc19f8e8ac8c6/R__November26_MCR.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-30T04:53:17+00:00",
+   "title_ja": "My Chemical Romanceの楽曲がRocksmith+に追加",
+   "summary_ja": "音楽ゲームのRocksmith+に11月の新曲としてMy Chemical Romanceの楽曲が追加されたことが発表された。ファンはゲーム内でMCRの名曲をプレイできる。",
+   "category": "新曲・新作",
+   "band": "My Chemical Romance",
+   "artists": [
+    "My Chemical Romance"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "6a082527a460d791",
    "url": "https://wisevoter.com/world/us/2026/11/29/deryck-whibley-solo-album-sum-41-diamonds",
@@ -602,6 +645,27 @@
    "has_detail": true
   },
   {
+   "id": "45f08ed4c4e08463",
+   "url": "https://wmgk.com/2026/11/26/blink-182s-travis-barker-reveals-phil-collins-suggestion-to-do-something-together-following-rock-induction",
+   "title_original": "Blink-182’s Travis Barker Reveals Phil Collins Suggestion to do ‘Something Together’ Following Rock Induction",
+   "source": "102.9 WMGK",
+   "image": "https://wmgk.com/uploads/2026/11/GettyImages-2305170972.jpg?auto=webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-26T14:52:52+00:00",
+   "title_ja": "Blink-182のTravis BarkerがPhil Collinsとの共演を明かす",
+   "summary_ja": "Blink-182のTravis Barkerが、ロックの殿堂入りを果たした後にPhil Collinsから共同制作の提案を受けたことを明かした。",
+   "category": "メンバー・発言",
+   "band": "Blink-182",
+   "artists": [
+    "Travis Barker",
+    "Phil Collins"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
    "id": "cb4ffa1ccd317638",
    "url": "https://www.ad-hoc-news.de/unterhaltung/musik/blink-182-named-when-we-were-young-headliner-on-november-17/70557649",
    "title_original": "Blink-182 named When We Were Young headliner on November 17",
@@ -682,27 +746,6 @@
    ],
    "japan": false,
    "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "beb69b3f62d757ad",
-   "url": "https://www.loudersound.com/bands-artists/blink-182s-travis-barker-shares-his-delight-after-inducting-phil-collins-into-the-rock-and-roll-hall-of-fame",
-   "title_original": "Blink-182's Travis Barker shares his delight after inducting childhood hero and \"big inspiration\" Phil Collins into the Rock and Roll Hall of Fame: \"I looked over at the end and it was double thumbs up. I was so happy.\"",
-   "source": "Louder",
-   "image": "https://cdn.mos.cms.futurecdn.net/WcgMEbX56pyZo3BUbXaqUD-1280-80.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-26T00:00:00+00:00",
-   "title_ja": "Travis Barker、憧れのPhil Collinsの殿堂入りを祝福",
-   "summary_ja": "Blink-182のTravis Barkerが、少年時代のヒーローであるPhil Collinsをロックの殿堂に迎えた喜びを語った。式典での様子に大きな感動を得たという。",
-   "category": "メンバー・発言",
-   "band": "Blink-182",
-   "artists": [
-    "Travis Barker",
-    "Phil Collins"
-   ],
-   "japan": false,
-   "importance": 3,
    "detail_tries": 2
   },
   {
@@ -8509,26 +8552,6 @@
    ],
    "japan": false,
    "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "c8b9b520936fb7de",
-   "url": "https://chaoszine.net/my-chemical-romance-releases-someone-out-there-loves-you-live-from-hoboken",
-   "title_original": "My Chemical Romance releases \"Someone Out There Loves You (Live from Hoboken)\"",
-   "source": "Chaoszine",
-   "image": "https://chaoszine.net/wp-content/uploads/2026/10/my-chemical-romance.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-18T08:56:42+00:00",
-   "title_ja": "My Chemical Romanceがライブ音源を配信",
-   "summary_ja": "My Chemical Romanceがホーボーケンでのライブ音源「Someone Out There Loves You (Live from Hoboken)」を新たにリリースした。",
-   "category": "新曲・新作",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
    "has_detail": true
   }
  ]
