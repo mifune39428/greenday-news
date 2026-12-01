@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T16:44:14.085269+09:00",
+ "updated_at": "2026-12-01T10:41:58.630430+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -163,6 +163,7 @@
   "RTTNews",
   "Reckless Press",
   "Red Raven News",
+  "Respect My Region",
   "Reuters Connect",
   "Richland Source",
   "River 949",
@@ -208,7 +209,6 @@
   "The Oarsman",
   "The PRP",
   "The Press",
-  "The Red & Black",
   "The Rock Revival",
   "The Scotsman",
   "The State Times",
@@ -216,6 +216,7 @@
   "The Vanderbilt Hustler",
   "TheWrap",
   "Thought Catalog",
+  "Tuko News",
   "UK Festival Guides",
   "Ubisoft",
   "Ultimate Guitar",
@@ -228,6 +229,7 @@
   "WECB",
   "WMNF",
   "WOUB Public Media -",
+  "Wall of Sound: HQ",
   "WebWire",
   "WeirdKaya",
   "Wisevoter",
@@ -257,54 +259,113 @@
   "激ロック",
   "조선일보"
  ],
- "count": 399,
- "detail_count": 305,
+ "count": 400,
+ "detail_count": 304,
  "digest": {
-  "headline": "Blink-182のフェス出演やMCRの話題などパンク・ロック界の最新ニュース",
+  "headline": "Blink-182フェス出演やGreen Dayの話題など直近のパンクシーンまと",
   "points": [
    {
-    "text": "Blink-182がフランスで開催される大規模音楽フェスHellfest 2027への出演が決定した。",
+    "text": "フランスの音楽フェス「Hellfest 2027」の20周年を記念する豪華出演陣としてBlink-182の出演が決定した。",
     "ids": [
-     "2ca788e101dfb9ef",
-     "e9a3e8b9d7b4d7bf",
-     "04f63efcc65cfb73"
+     "514a66b29512ddf0"
     ]
    },
    {
-    "text": "My Chemical RomanceがマレーシアのBukit Jalilで6万3千人を動員するライブを開催した。",
-    "ids": [
-     "cc0df2dbd1d541af"
-    ]
-   },
-   {
-    "text": "My Chemical RomanceがNHLのニュージャージー・デビルスとコラボし、記念Tシャツなどのグッズ配布企画を実施した。",
-    "ids": [
-     "894767158f70a2e9",
-     "35978ee376a032a6",
-     "e9636b4e48069a12"
-    ]
-   },
-   {
-    "text": "Sum 41のDeryck Whibleyがソロアルバム「Sum 41 Diamonds」をリリースすることを発表した。",
+    "text": "Sum 41のDeryck Whibleyがソロアルバム『Sum 41 Diamonds』をリリースすると発表した。",
     "ids": [
      "6a082527a460d791"
     ]
    },
    {
-    "text": "Rise AgainstのRiverstage公演レポートや、Dropkick Murphysとの共演ライブのフォトギャラリーが公開された。",
+    "text": "音楽ゲームのRocksmith+の11月の新曲としてMy Chemical Romanceの楽曲が追加された。",
+    "ids": [
+     "839d25da528fd87b"
+    ]
+   },
+   {
+    "text": "Green Dayの未発表作『Cigarettes and Valentines』に関する考察や、現在のメンバーラインナップを紹介する記事が公開された。",
+    "ids": [
+     "d81eda067a688f64",
+     "6e829324a9d6a17f"
+    ]
+   },
+   {
+    "text": "Rise AgainstのブリスベンにあるRiverstage公演のライブレポートやフォトギャラリーが公開された。",
     "ids": [
      "977fd51897d788a5",
-     "97f520c996388b1d"
+     "8f25594c928ea98b"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-11-27T16:44:32.913419+09:00",
-  "generated_at": "2026-11-30T16:44:34.485403+09:00",
-  "article_count": 11,
-  "sig": "8f1d039716e1"
+  "from": "2026-11-28T10:42:42.112281+09:00",
+  "generated_at": "2026-12-01T10:42:43.487339+09:00",
+  "article_count": 7,
+  "sig": "344d00d54917"
  },
  "items": [
+  {
+   "id": "d81eda067a688f64",
+   "url": "https://faroutmagazine.co.uk/what-if-green-day-had-released-cigarettes-and-valentines",
+   "title_original": "Hypothetical History: What if Green Day had released ‘Cigarettes and Valentines’?",
+   "source": "Far Out Magazine",
+   "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/Hypothetical-History-What-if-Green-Day-had-released-Cigarettes-and-Valentines-Far-Out-Magazine.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-30T22:00:00+00:00",
+   "title_ja": "Green Dayの未発表作『Cigarettes and Valentines』を考察",
+   "summary_ja": "制作途中でマスターテープが盗難されお蔵入りとなったGreen Dayのアルバム『Cigarettes and Valentines』。もし予定通りリリースされていたらバンドの歴史がどう変わっていたかを検証する。",
+   "category": "その他",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "514a66b29512ddf0",
+   "url": "https://respectmyregion.com/hellfest-2027-announces-massive-lineup",
+   "title_original": "Hellfest 2027 Announces Massive 20th Anniversary Lineup Featuring Gojira, Blink-182, Evanescence, And More",
+   "source": "Respect My Region",
+   "image": "https://respectmyregion.com/wp-content/uploads/2026/11/unnamed-2-2-scaled.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-30T15:55:00+00:00",
+   "title_ja": "Hellfest 2027にBlink-182らの出演が決定",
+   "summary_ja": "フランスの音楽フェス「Hellfest 2027」が20周年を記念する豪華出演陣を発表した。Blink-182をはじめ、GojiraやEvanescenceなどの大型アーティストが名を連ねている。",
+   "category": "フェス出演",
+   "band": "Blink-182",
+   "artists": [
+    "Gojira",
+    "Blink-182",
+    "Evanescence"
+   ],
+   "japan": false,
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "6e829324a9d6a17f",
+   "url": "https://www.tuko.co.ke/entertainment/music/648294-the-green-day-members-today-meet-bands-current-lineup",
+   "title_original": "The Green Day members today: Meet the band's current lineup",
+   "source": "Tuko News",
+   "image": "https://cdn.tuko.co.ke/images/1200x675/c433152e4b9ea272.jpeg?v=1",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-30T09:49:33+00:00",
+   "title_ja": "Green Dayの現在のメンバーラインナップを紹介",
+   "summary_ja": "Green Dayの現在のバンドメンバーや構成ラインナップについて取り上げた記事。長年にわたりパンクロックシーンの第一線で活躍を続ける彼らの現在のメンバーを紹介している。",
+   "category": "メンバー・発言",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
   {
    "id": "977fd51897d788a5",
    "url": "https://thelivewire.com.au/2026/11/30/live-rise-against-at-riverstage",
@@ -343,6 +404,26 @@
    ],
    "japan": false,
    "importance": 3,
+   "detail_tries": 2
+  },
+  {
+   "id": "8f25594c928ea98b",
+   "url": "https://www.wallofsoundau.com/reviews/rise-against-review-gallery-29th-november-riverstage-brisbane",
+   "title_original": "Rise Against - Gig Review & Photo Gallery 29th November @ Riverstage, Brisbane QLD",
+   "source": "Wall of Sound: HQ",
+   "image": "https://cdn.prod.website-files.com/66c0286c89cf6ef1ce4bee3e/6b0ce0f0fc617cd37d3424fe_rise%20against%20riverstage%20brisbane%20review%202027.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-11-29T08:00:00+00:00",
+   "title_ja": "Rise Againstのブリスベン公演のライブレポと写真が公開",
+   "summary_ja": "オーストラリア・ブリスベンのRiverstageにて11月29日に開催されたRise Againstのライブの模様を伝えるレビュー記事とフォトギャラリーが公開された。",
+   "category": "ライブ・ツアー",
+   "band": "Rise Against",
+   "artists": [
+    "Rise Against"
+   ],
+   "japan": false,
+   "importance": 2,
    "detail_tries": 1
   },
   {
@@ -8490,68 +8571,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "6ba1aad51242b133",
-   "url": "https://www.theprp.com/2026/10/18/news/haywire-announce-rescheduled-australian-tour-ahead-of-a-run-with-rise-against-dropkick-murphys",
-   "title_original": "Haywire Announce Rescheduled Australian Tour Ahead Of A Run With Rise Against & Dropkick Murphys",
-   "source": "The PRP",
-   "image": "https://www.theprp.com/app/uploads/2026/09/haywirelivepromo2026-1200x675.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-18T17:59:39+00:00",
-   "title_ja": "Haywire、豪州ツアーの日程変更を発表",
-   "summary_ja": "HaywireがRise AgainstおよびDropkick Murphysとのツアーを前に、日程を再調整したオーストラリア公演を発表した。",
-   "category": "ライブ・ツアー",
-   "band": "Rise Against",
-   "artists": [
-    "Haywire",
-    "Rise Against",
-    "Dropkick Murphys"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "5929ac584126a5a7",
-   "url": "https://www.redandblack.com/culture/the-linda-lindas-urge-concert-attendees-to-vote-in-midterm-elections/article_ffaa76e3-9bc4-446d-a9fb-3406a5281124.html",
-   "title_original": "The Linda Lindas urge concert attendees to vote in midterm elections",
-   "source": "The Red & Black",
-   "image": "https://bloximages.newyork1.vip.townnews.com/redandblack.com/content/tncms/assets/v3/editorial/3/90/390963cf-5c11-407c-8341-a3444779f01f/6ad4b95737b9c.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-18T16:37:00+00:00",
-   "title_ja": "The Linda Lindasが中間選挙への投票を呼びかけ",
-   "summary_ja": "The Linda Lindasがライブの参加者に対して、中間選挙での投票を行うよう強く呼びかけた。",
-   "category": "メンバー・発言",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "383b95188126340e",
-   "url": "https://www.redandblack.com/multimedia/photos-the-linda-lindas-at-the-georgia-theatre/collection_ed4b499c-1f17-4dab-93d6-fe0f645a6998.html",
-   "title_original": "PHOTOS: The Linda Lindas at the Georgia Theatre",
-   "source": "The Red & Black",
-   "image": "https://bloximages.newyork1.vip.townnews.com/redandblack.com/content/tncms/assets/v3/editorial/e/d4/ed4b499c-1f17-4dab-93d6-fe0f645a6998/6ad4c07b4ff91.preview.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-18T12:18:00+00:00",
-   "title_ja": "The Linda Lindasのジョージア・シアター公演フォト",
-   "summary_ja": "ジョージア・シアターで行われたThe Linda Lindasのライブパフォーマンスの様子を捉えた写真が公開された。",
-   "category": "ライブ・ツアー",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 2,
    "has_detail": true
   }
  ]
