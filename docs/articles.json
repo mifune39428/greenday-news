@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T10:41:58.630430+09:00",
+ "updated_at": "2026-12-02T10:56:27.651818+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -120,11 +120,11 @@
   "MYC! Malaysian Youth Community",
   "Malay Mail",
   "Manila Bulletin",
+  "Manila Standard",
   "Men's Journal",
   "Metal Addicts",
   "Metal Injection",
   "Metal Insider",
-  "Metal Underground.com",
   "Metalhead Zone",
   "MojaNiderlandia.pl",
   "Music Ally",
@@ -168,11 +168,11 @@
   "Richland Source",
   "River 949",
   "Rock Cellar Magazine",
-  "Rock DNA Magazine",
   "Rock News UK",
   "Rock Sound",
   "Rockum",
   "Rolling Stone",
+  "Rolling Stone Australia",
   "RouteNote",
   "SAYS",
   "SB Nation",
@@ -206,6 +206,7 @@
   "The Mosh Network",
   "The Music Universe",
   "The Needle Drop",
+  "The Note",
   "The Oarsman",
   "The PRP",
   "The Press",
@@ -262,48 +263,155 @@
  "count": 400,
  "detail_count": 304,
  "digest": {
-  "headline": "Blink-182フェス出演やGreen Dayの話題など直近のパンクシーンまと",
+  "headline": "Green Dayの特集からMCRのチャート首位まで直近のニュース",
   "points": [
    {
-    "text": "フランスの音楽フェス「Hellfest 2027」の20周年を記念する豪華出演陣としてBlink-182の出演が決定した。",
-    "ids": [
-     "514a66b29512ddf0"
-    ]
-   },
-   {
-    "text": "Sum 41のDeryck Whibleyがソロアルバム『Sum 41 Diamonds』をリリースすると発表した。",
-    "ids": [
-     "6a082527a460d791"
-    ]
-   },
-   {
-    "text": "音楽ゲームのRocksmith+の11月の新曲としてMy Chemical Romanceの楽曲が追加された。",
-    "ids": [
-     "839d25da528fd87b"
-    ]
-   },
-   {
-    "text": "Green Dayの未発表作『Cigarettes and Valentines』に関する考察や、現在のメンバーラインナップを紹介する記事が公開された。",
+    "text": "Green Dayのお蔵入りとなった未発表作『Cigarettes and Valentines』の考察や、現在のメンバーラインナップを紹介する記事が公開された。",
     "ids": [
      "d81eda067a688f64",
      "6e829324a9d6a17f"
     ]
    },
    {
-    "text": "Rise AgainstのブリスベンにあるRiverstage公演のライブレポートやフォトギャラリーが公開された。",
+    "text": "My Chemical Romanceの『The Black Parade』再発盤がチャートで1位を獲得し、メンバーが家庭生活や現在について語った。",
     "ids": [
+     "5fa230a0ed11665e",
+     "3f4c629e4d578e19",
+     "839d25da528fd87b"
+    ]
+   },
+   {
+    "text": "New Found GloryとAlkaline Trioが2027年に合同オーストラリアツアーを開催することを発表した。",
+    "ids": [
+     "d264afa012e65055"
+    ]
+   },
+   {
+    "text": "フランスの音楽フェス「Hellfest 2027」にBlink-182らの出演が決定した。",
+    "ids": [
+     "514a66b29512ddf0"
+    ]
+   },
+   {
+    "text": "Rise Againstのブリスベン公演のライブレポートやレビュー、Sum 41のDeryck Whibleyによるソロアルバム発表などのニュースが伝えられた。",
+    "ids": [
+     "bff56f9bab22f2ab",
      "977fd51897d788a5",
-     "8f25594c928ea98b"
+     "6a082527a460d791"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-11-28T10:42:42.112281+09:00",
-  "generated_at": "2026-12-01T10:42:43.487339+09:00",
-  "article_count": 7,
-  "sig": "344d00d54917"
+  "from": "2026-11-29T10:56:39.488472+09:00",
+  "generated_at": "2026-12-02T10:56:41.107692+09:00",
+  "article_count": 12,
+  "sig": "4f6cd58a957c"
  },
  "items": [
+  {
+   "id": "d264afa012e65055",
+   "url": "https://www.thenote.com.au/news/new-found-glory-alkaline-trio-celebrate-30-years-with-2027-australian-tour",
+   "title_original": "New Found Glory & Alkaline Trio Celebrate 30 Years with 2027 Australian Tour",
+   "source": "The Note",
+   "image": "https://mhpsbtqezpeoglbvpwsl.supabase.co/storage/v1/object/public/media/New%20Found%20Glory-1200x630.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-01T22:30:00+00:00",
+   "title_ja": "New Found GloryとAlkaline Trioが2027年オーストラリアツアーを発表",
+   "summary_ja": "New Found GloryとAlkaline Trioが、結成30周年を記念した合同オーストラリアツアーを2027年に開催することを発表した。現地での熱いステージが期待される。",
+   "category": "ライブ・ツアー",
+   "band": "New Found Glory",
+   "artists": [
+    "New Found Glory",
+    "Alkaline Trio"
+   ],
+   "japan": false,
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "bff56f9bab22f2ab",
+   "url": "https://bluntmag.com.au/music/rise-against-dropkick-murphys-haywire-brisbane-riverstage-2026-photos",
+   "title_original": "Photos + Review: Rise Against, Dropkick Murphys And Haywire At Brisbane Riverstage",
+   "source": "Blunt Magazine",
+   "image": "https://images-1.bluntmag.com.au/cdn-cgi/image/f=auto,quality=80,fit=scale-down/https://images-1.bluntmag.com.au/uploads/2026/12/1rise-against-brisbane-29112026-by-gerry-nicholls-ce67c0af.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-01T11:26:50+00:00",
+   "title_ja": "Rise AgainstとDropkick Murphysのブリスベン公演ライブ写真とレビュー",
+   "summary_ja": "ブリスベン・リバーステージで行われたRise Against、Dropkick Murphys、Haywireのライブの模様を、現地の写真と詳細なレビューで振り返る。",
+   "category": "ライブ・ツアー",
+   "band": "Rise Against",
+   "artists": [
+    "Rise Against",
+    "Dropkick Murphys",
+    "Haywire"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "5fa230a0ed11665e",
+   "url": "https://wisevoter.com/world/us/2026/12/01/my-chemical-romance-no-1-black-parade-reissue",
+   "title_original": "My Chemical Romance Hits No. 1 With Black Parade Reissue",
+   "source": "Wisevoter",
+   "image": "https://images.highwise.com/stories/463463-1796122457807.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-01T10:47:05+00:00",
+   "title_ja": "My Chemical Romanceの『The Black Parade』再発盤がチャート首位を獲得",
+   "summary_ja": "My Chemical Romanceの代表作『The Black Parade』の記念すべき再発盤が、各チャートで1位を獲得した。今なお衰えない圧倒的な人気を証明している。",
+   "category": "チャート・受賞",
+   "band": "My Chemical Romance",
+   "artists": [
+    "My Chemical Romance"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "3f4c629e4d578e19",
+   "url": "https://manilastandard.net/spotlight/314825287/welcome-to-the-dad-parade-my-chemical-romance-and-life-as-family-men.html",
+   "title_original": "Welcome to the ‘Dad’ parade: My Chemical Romance and life as family men",
+   "source": "Manila Standard",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-01T10:36:53+00:00",
+   "title_ja": "My Chemical Romanceが語る、家庭を持つ父親としての生活と現在",
+   "summary_ja": "My Chemical Romanceのメンバーが、家庭を持ち父親として生きる日常や、かつてのパレードの狂騒から変化した現在のライフスタイルについて語っている。",
+   "category": "メンバー・発言",
+   "band": "My Chemical Romance",
+   "artists": [
+    "My Chemical Romance"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "daa125d9e3fe8750",
+   "url": "https://au.rollingstone.com/music/music-features/bad-religion-brian-baker-interview-good-things-festival-103880",
+   "title_original": "Bad Religion's Brian Baker Talks Australian Return & Good Things",
+   "source": "Rolling Stone Australia",
+   "image": "https://images.thebrag.com/cdn-cgi/image/fit=crop,width=1200,height=628/https://images-r2-1.thebrag.com/rs/uploads/2020/12/bad-religion-docuseries-e1796105344227.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-01T06:23:40+00:00",
+   "title_ja": "Bad ReligionのBrian Bakerがオーストラリア再訪とGood Thingsについて語る",
+   "summary_ja": "Bad ReligionのBrian Bakerが、オーストラリアへの待望の再訪やGood Thingsフェスへの出演について、自身の言葉で率直に語ったインタビュー。",
+   "category": "メンバー・発言",
+   "band": "Bad Religion",
+   "artists": [
+    "Brian Baker",
+    "Bad Religion"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "d81eda067a688f64",
    "url": "https://faroutmagazine.co.uk/what-if-green-day-had-released-cigarettes-and-valentines",
@@ -344,7 +452,7 @@
    ],
    "japan": false,
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "6e829324a9d6a17f",
@@ -424,7 +532,7 @@
    ],
    "japan": false,
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "6a082527a460d791",
@@ -8464,110 +8572,6 @@
    "band": "Green Day",
    "artists": [
     "Green Day"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "0d9b6254db55acb4",
-   "url": "https://www.musicradar.com/artists/i-devised-a-way-to-capture-the-first-reflection-of-the-drums-it-really-helps-the-drum-set-grow-teeth-and-you-can-quite-clearly-hear-it-on-dookie-green-days-trusted-producer-breaks-down-why-dookie-still-sounds-so-impactful",
-   "title_original": "“I devised a way to capture the first reflection of the drums – it really helps the drum set grow teeth and you can quite clearly hear it on Dookie”: Green Day’s trusted producer breaks down why Dookie still sounds so impactful",
-   "source": "MusicRadar",
-   "image": "https://cdn.mos.cms.futurecdn.net/KmWRWZmqjXNDnHFdwWoZpj-1920-80.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-19T12:51:33+00:00",
-   "title_ja": "Green Dayの名盤「Dookie」の音作りの秘密をプロデューサーが明かす",
-   "summary_ja": "Green Dayの信頼厚いプロデューサーが、今なお色褪せない『Dookie』のドラムサウンドに込めた独自の録音手法やこだわりを語った。",
-   "category": "メンバー・発言",
-   "band": "Green Day",
-   "artists": [
-    "Green Day"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "74313c3bdc6c8c8d",
-   "url": "https://www.metalunderground.com/news/details.cfm?newsid=162319",
-   "title_original": "My Chemical Romance Premiere New Live Music Video For \"Someone Out There Loves You\"",
-   "source": "Metal Underground.com",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-19T06:19:00+00:00",
-   "title_ja": "My Chemical Romanceが新ライブ映像「Someone Out There Loves You」を公開",
-   "summary_ja": "My Chemical Romanceが「Someone Out There Loves You」の新しいライブミュージックビデオを初公開した。",
-   "category": "映像・映画・書籍",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "3f686ddc533d82da",
-   "url": "https://www.rockdnamag.com/post/weezer-tampa-benchmark-international-arena-review",
-   "title_original": "Concert Review: Weezer The Gathering Tour Delivers Nostalgia at Tampa’s Benchmark International Arena",
-   "source": "Rock DNA Magazine",
-   "image": "https://static.wixstatic.com/media/edf980_28a3867479c34fc28455efa4ad9fad0c~mv2.jpg/v1/fill/w_1000,h_563,al_c,q_85,usm_0.66_1.00_0.01/edf980_28a3867479c34fc28455efa4ad9fad0c~mv2.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-19T00:55:18.527000+00:00",
-   "title_ja": "WeezerのThe Gathering Tourタンパ公演",
-   "summary_ja": "WeezerがThe Gathering Tourの一環としてタンパのBenchmark International Arenaで懐かしさあふれるコンサートを開催した。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "20e95470733dae57",
-   "url": "https://www.backseatmafia.com/news-rise-against-add-hardcore-firebrands-haywire-to-australian-tour-with-dropkick-murphys",
-   "title_original": "News: Rise Against add hardcore firebrands Haywire to Australian tour with Dropkick Murphys",
-   "source": "Backseat Mafia",
-   "image": "https://www.backseatmafia.com/wp-content/uploads/2026/10/unnamed-42-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-18T23:12:24+00:00",
-   "title_ja": "Rise Against、豪州ツアーにHaywireを追加",
-   "summary_ja": "Rise AgainstがDropkick MurphysとのオーストラリアツアーにハードコアバンドのHaywireを迎えて開催すると発表した。",
-   "category": "ライブ・ツアー",
-   "band": "Rise Against",
-   "artists": [
-    "Rise Against",
-    "Dropkick Murphys",
-    "Haywire"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "1106276190d70d1e",
-   "url": "https://chaoszine.net/haywire-reveal-headlining-australian-tour-dates-and-shows-with-dropkick-murphys-and-rise-against",
-   "title_original": "Haywire reveal headlining Australian tour dates and shows with Dropkick Murphys and Rise Against",
-   "source": "Chaoszine",
-   "image": "https://chaoszine.net/wp-content/uploads/2025/10/haywire-at-helsinki-ice-hall-11.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-18T18:16:11+00:00",
-   "title_ja": "Haywireがオーストラリアツアーの日程を発表",
-   "summary_ja": "HaywireがDropkick MurphysやRise Againstを迎えて行う、オーストラリアでのヘッドラインツアーおよび公演の日程を発表した。",
-   "category": "ライブ・ツアー",
-   "band": "その他",
-   "artists": [
-    "Haywire",
-    "Dropkick Murphys",
-    "Rise Against"
    ],
    "japan": false,
    "importance": 3,
