@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T10:56:27.651818+09:00",
+ "updated_at": "2026-12-03T15:52:17.524831+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -53,6 +53,7 @@
   "Big Country News |",
   "Billboard",
   "Bloomberg Law News",
+  "Blu-ray.com",
   "Blunt Magazine",
   "Boston's ROCK 92.9",
   "Britannica",
@@ -81,7 +82,6 @@
   "GMA Network",
   "Glide Magazine",
   "Global News",
-  "HEAVY Magazine",
   "Happy Mag",
   "Her Campus",
   "Hit Channel",
@@ -186,6 +186,7 @@
   "Songfacts",
   "Sortir à Paris",
   "Spectrum Culture",
+  "Spotlight Report",
   "Stereogum",
   "SurvivorNet",
   "TVGuide.co.uk",
@@ -198,7 +199,6 @@
   "The Charge",
   "The Daily Texan",
   "The Hofstra Chronicle",
-  "The Hollywood Reporter",
   "The Honey POP",
   "The Hype Magazine",
   "The Indy Review",
@@ -210,6 +210,7 @@
   "The Oarsman",
   "The PRP",
   "The Press",
+  "The Prospector – Assayer of Student Opinion.",
   "The Rock Revival",
   "The Scotsman",
   "The State Times",
@@ -261,53 +262,155 @@
   "조선일보"
  ],
  "count": 400,
- "detail_count": 304,
+ "detail_count": 302,
  "digest": {
-  "headline": "Green Dayの特集からMCRのチャート首位まで直近のニュース",
+  "headline": "パンクシーンの最新動向：Green Day関連の映像化や考察も",
   "points": [
    {
-    "text": "Green Dayのお蔵入りとなった未発表作『Cigarettes and Valentines』の考察や、現在のメンバーラインナップを紹介する記事が公開された。",
+    "text": "Green Dayのテーマにしたコメディ作品『Nimrods: A Green Day Comedy』のBlu-ray化が決定し、未発表作『Cigarettes and Valentines』を考察する記事も公開された。",
     "ids": [
-     "d81eda067a688f64",
-     "6e829324a9d6a17f"
+     "49adf394fc744b8c",
+     "d81eda067a688f64"
     ]
    },
    {
-    "text": "My Chemical Romanceの『The Black Parade』再発盤がチャートで1位を獲得し、メンバーが家庭生活や現在について語った。",
+    "text": "My Chemical Romanceは『The Black Parade』再発盤がチャート首位を獲得したほか、ツアーの裏側に迫る記事やメンバーのインタビューが公開された。",
     "ids": [
      "5fa230a0ed11665e",
-     "3f4c629e4d578e19",
-     "839d25da528fd87b"
+     "20a5feb599a1cee2",
+     "3f4c629e4d578e19"
     ]
    },
    {
-    "text": "New Found GloryとAlkaline Trioが2027年に合同オーストラリアツアーを開催することを発表した。",
+    "text": "The Interruptersは新作『Battle Scars』から新曲「Harboring Vengeance」を発表し、音楽表現の意義を語るインタビューも公開された。",
     "ids": [
-     "d264afa012e65055"
+     "7ead411a84196672",
+     "113e396ef2a3a981"
     ]
    },
    {
-    "text": "フランスの音楽フェス「Hellfest 2027」にBlink-182らの出演が決定した。",
+    "text": "Rise Againstはシドニー・オペラハウスやブリスベンでのライブレビューやレポートが複数公開され、バンドの熱いパフォーマンスが伝えられた。",
     "ids": [
-     "514a66b29512ddf0"
-    ]
-   },
-   {
-    "text": "Rise Againstのブリスベン公演のライブレポートやレビュー、Sum 41のDeryck Whibleyによるソロアルバム発表などのニュースが伝えられた。",
-    "ids": [
+     "37516f5acb224cc7",
      "bff56f9bab22f2ab",
-     "977fd51897d788a5",
-     "6a082527a460d791"
+     "977fd51897d788a5"
+    ]
+   },
+   {
+    "text": "New Found GloryとAlkaline Trioが2027年オーストラリアツアーを発表し、Hellfest 2027にはBlink-182らの出演が決定した。",
+    "ids": [
+     "d264afa012e65055",
+     "514a66b29512ddf0"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-11-29T10:56:39.488472+09:00",
-  "generated_at": "2026-12-02T10:56:41.107692+09:00",
-  "article_count": 12,
-  "sig": "4f6cd58a957c"
+  "from": "2026-11-30T15:54:24.661819+09:00",
+  "generated_at": "2026-12-03T15:54:26.124952+09:00",
+  "article_count": 14,
+  "sig": "ddc47d420ae2"
  },
  "items": [
+  {
+   "id": "49adf394fc744b8c",
+   "url": "https://www.blu-ray.com/news/?id=39414",
+   "title_original": "Nimrods: A Green Day Comedy Blu-ray",
+   "source": "Blu-ray.com",
+   "image": "https://images.static-bluray.com/movies/covers/426205_front.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-03T04:50:00+00:00",
+   "title_ja": "『Nimrods: A Green Day Comedy』のBlu-ray化が決定",
+   "summary_ja": "Green Dayをテーマにしたコメディ作品『Nimrods: A Green Day Comedy』のBlu-rayがリリースされる。バンドファン必見の映像作品として登場する。",
+   "category": "映像・映画・書籍",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "37516f5acb224cc7",
+   "url": "https://spotlightreport.net/on-the-spot-2/rise-against-sydney-opera-house",
+   "title_original": "Rise Against Headlines on the Steps at Sydney Opera House | Live Review",
+   "source": "Spotlight Report",
+   "image": "https://spotlightreport.net/wp-content/uploads/2026/12/SergioMartinPhoto2026©RiseAgainst_01.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-02T23:22:10+00:00",
+   "title_ja": "Rise Againstのシドニー・オペラハウス公演を記録したライブレビューが公開",
+   "summary_ja": "Rise Againstがオーストラリアのシドニー・オペラハウスで開催したヘッドライン公演のライブレビュー。特設ステージで熱いパフォーマンスを繰り広げた。",
+   "category": "ライブ・ツアー",
+   "band": "Rise Against",
+   "artists": [
+    "Rise Against"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "7ead411a84196672",
+   "url": "https://www.thatericalper.com/2026/12/02/the-interrupters-turn-pain-into-power-on-new-single-harboring-vengeance-ahead-of-battle-scars",
+   "title_original": "The Interrupters Turn Pain Into Power On New Single “Harboring Vengeance” Ahead Of 'Battle Scars'",
+   "source": "That Eric Alper",
+   "image": "https://www.thatericalper.com/wp-content/uploads/2026/12/int.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-02T20:15:17+00:00",
+   "title_ja": "The Interruptersが新作『Battle Scars』から新曲「Harboring Vengeance」を発表",
+   "summary_ja": "The Interruptersがアルバム『Battle Scars』のリリースに先駆け、新曲「Harboring Vengeance」を公開した。痛みを力に変える感情豊かな楽曲となっている。",
+   "category": "新曲・新作",
+   "band": "The Interrupters",
+   "artists": [
+    "The Interrupters"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "20a5feb599a1cee2",
+   "url": "https://www.theprospectordaily.com/2026/12/02/welcome-to-draag-inside-my-chemical-romances-most-ambitious-tour-yet",
+   "title_original": "Welcome to Draag: Inside My Chemical Romance’s Most Ambitious Tour Yet.",
+   "source": "The Prospector – Assayer of Student Opinion.",
+   "image": "https://www.theprospectordaily.com/wp-content/uploads/2026/12/PHOTO_1-e1796230695343.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-02T17:07:01+00:00",
+   "title_ja": "My Chemical Romanceの野心的なツアーの内部に迫る",
+   "summary_ja": "My Chemical Romanceの最大規模かつ最も野心的なツアーについて、そのステージの裏側や見どころに迫る記事です。",
+   "category": "ライブ・ツアー",
+   "band": "My Chemical Romance",
+   "artists": [
+    "My Chemical Romance"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "113e396ef2a3a981",
+   "url": "https://www.kerrang.com/the-interrupters-aimee-kevin-bivona-interview-battle-scars-alcohol-mental-health-cover-story",
+   "title_original": "The Interrupters: “If I’m telling my truth, somebody out there is going to feel seen by it”",
+   "source": "Kerrang!",
+   "image": "https://transforms.kerrang.com/production/images/2026/12/TheInterrupters-JimmyFontaine-2026-1.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1796212935&s=92eea396ea8c60711418c514a7ca1e8a",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-02T00:00:00+00:00",
+   "title_ja": "The Interruptersが語る、真実を歌うことの意義",
+   "summary_ja": "The Interruptersのメンバーが、自身の真実を正直に音楽で表現することで、リスナーに共感や安心感を届けたいと語るインタビュー。",
+   "category": "メンバー・発言",
+   "band": "The Interrupters",
+   "artists": [
+    "The Interrupters"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "d264afa012e65055",
    "url": "https://www.thenote.com.au/news/new-found-glory-alkaline-trio-celebrate-30-years-with-2027-australian-tour",
@@ -327,7 +430,7 @@
    ],
    "japan": false,
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "bff56f9bab22f2ab",
@@ -389,7 +492,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "daa125d9e3fe8750",
@@ -8466,112 +8569,6 @@
    "band": "My Chemical Romance",
    "artists": [
     "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "ff6f16af54ef6872",
-   "url": "https://www.hollywoodreporter.com/music/music-news/kroq-2026-almost-acoustic-christmas-lineup-foo-fighters-1236735352",
-   "title_original": "Foo Fighters, Weezer, Sublime Join KROQ’s 2026 Almost Acoustic Christmas Lineup",
-   "source": "The Hollywood Reporter",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-19T15:56:05+00:00",
-   "title_ja": "WeezerらがKROQ主催の2026年クリスマス公演に出演決定",
-   "summary_ja": "WeezerやFoo Fighters、Sublimeが、KROQが主催する「Almost Acoustic Christmas」のラインナップに名を連ねた。",
-   "category": "フェス出演",
-   "band": "Weezer",
-   "artists": [
-    "Foo Fighters",
-    "Weezer",
-    "Sublime"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "d85e86922803d8da",
-   "url": "https://heavymag.com.au/haywire-to-join-rise-against-and-dropkick-murphys-on-australian-tour",
-   "title_original": "HAYWIRE To Join RISE AGAINST And DROPKICK MURPHYS On Australian Tour",
-   "source": "HEAVY Magazine",
-   "image": "https://heavymag.com.au/wp-content/uploads/2026/10/unnamed-29-3.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-19T15:35:29+00:00",
-   "title_ja": "Rise AgainstとDropkick Murphysの豪州ツアーにHAYWIREが参加",
-   "summary_ja": "オーストラリアツアーを行うRise AgainstとDropkick Murphysのステージに、新たにHAYWIREが参加することが発表された。",
-   "category": "ライブ・ツアー",
-   "band": "Rise Against",
-   "artists": [
-    "HAYWIRE",
-    "Rise Against",
-    "Dropkick Murphys"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "ec4999fd35b83f6f",
-   "url": "https://rockcellarmagazine.com/kroq-almost-acoustic-christmas-2026-foo-fighters-weezer-tickets-details",
-   "title_original": "KROQ Almost Acoustic Christmas 2026: Foo Fighters, Weezer, Sublime, More Dec. 12 in LA",
-   "source": "Rock Cellar Magazine",
-   "image": "https://rockcellarmagazine.com/wp-content/uploads/2026/10/kroq-almost-acoustic-christmas-2026.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-19T14:00:50+00:00",
-   "title_ja": "KROQ主催のアコースティック・クリスマス2026が開催決定",
-   "summary_ja": "LAのKia Forumにて、Foo FightersやWeezer、Sublimeらが出演するKROQ主催の恒例ライブイベントが12月12日に開催されることが発表された。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Foo Fighters",
-    "Weezer",
-    "Sublime"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "409daa9e318b435e",
-   "url": "https://wrat.com/2026/10/19/my-chemical-romance-revives-a-lost-song-ahead-of-the-black-parade-anniversary",
-   "title_original": "My Chemical Romance Revives a Lost Song Ahead of ‘The Black Parade’ Anniversary",
-   "source": "95.9 The RAT",
-   "image": "https://wrat.com/uploads/2026/10/spike-tv-s-scream-awards-2006-show-scaled-1.jpg?auto=webp&width=2000&height=1335",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-19T13:33:23+00:00",
-   "title_ja": "My Chemical Romanceが名盤の記念盤に向けて未発表曲を復活",
-   "summary_ja": "My Chemical Romanceが『The Black Parade』の周年記念を前に、失われていた楽曲を蘇らせた。",
-   "category": "再発・記念盤",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "facd0e37dbd170df",
-   "url": "https://www.yahoo.com/entertainment/music/articles/green-day-trusted-producer-breaks-125133413.html",
-   "title_original": "Green Day’s trusted producer breaks down why Dookie still sounds so impactful",
-   "source": "Yahoo",
-   "image": "https://s.yimg.com/lo/mysterio/api/6de572a9cec6c8b503c7fba617eb49cb1eb5ac22938674113b6c390f20240fcc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmusicradar_907%2F52b0eb9afe7e50177bbb6b3a49b769ba.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-19T12:51:33+00:00",
-   "title_ja": "Green Dayのプロデューサーが名盤を語る",
-   "summary_ja": "Green Dayを手がけてきた信頼厚いプロデューサーが、アルバム『Dookie』が今なお色褪せない理由について語っています。",
-   "category": "メンバー・発言",
-   "band": "Green Day",
-   "artists": [
-    "Green Day"
    ],
    "japan": false,
    "importance": 3,
