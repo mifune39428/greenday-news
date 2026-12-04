@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T15:52:17.524831+09:00",
+ "updated_at": "2026-12-04T16:42:17.050982+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -178,7 +178,6 @@
   "SB Nation",
   "SFGATE",
   "SSBCrack",
-  "San Bernardino Sun",
   "San Francisco Bay Times",
   "San Francisco Chronicle",
   "SanDiegoVille",
@@ -261,56 +260,107 @@
   "激ロック",
   "조선일보"
  ],
- "count": 400,
- "detail_count": 302,
+ "count": 398,
+ "detail_count": 299,
  "digest": {
-  "headline": "パンクシーンの最新動向：Green Day関連の映像化や考察も",
+  "headline": "Green DayやThe Interruptersの最新情報が続々",
   "points": [
    {
-    "text": "Green Dayのテーマにしたコメディ作品『Nimrods: A Green Day Comedy』のBlu-ray化が決定し、未発表作『Cigarettes and Valentines』を考察する記事も公開された。",
+    "text": "Green Dayの楽曲制作にまつわる裏話や、『Nimrods: A Green Day Comedy』のBlu-ray化が発表された。",
     "ids": [
-     "49adf394fc744b8c",
-     "d81eda067a688f64"
+     "cd259726f6cbd5da",
+     "49adf394fc744b8c"
     ]
    },
    {
-    "text": "My Chemical Romanceは『The Black Parade』再発盤がチャート首位を獲得したほか、ツアーの裏側に迫る記事やメンバーのインタビューが公開された。",
-    "ids": [
-     "5fa230a0ed11665e",
-     "20a5feb599a1cee2",
-     "3f4c629e4d578e19"
-    ]
-   },
-   {
-    "text": "The Interruptersは新作『Battle Scars』から新曲「Harboring Vengeance」を発表し、音楽表現の意義を語るインタビューも公開された。",
+    "text": "The Interruptersが新曲「Harboring Vengeance」を発表し、新作アルバムの日本盤CDリリースも決定した。",
     "ids": [
      "7ead411a84196672",
-     "113e396ef2a3a981"
+     "17e9fe00522e0777"
     ]
    },
    {
-    "text": "Rise Againstはシドニー・オペラハウスやブリスベンでのライブレビューやレポートが複数公開され、バンドの熱いパフォーマンスが伝えられた。",
+    "text": "My Chemical Romanceの代表作『The Black Parade』の記念再発盤がチャート首位を獲得した。",
     "ids": [
-     "37516f5acb224cc7",
-     "bff56f9bab22f2ab",
-     "977fd51897d788a5"
+     "5fa230a0ed11665e"
     ]
    },
    {
-    "text": "New Found GloryとAlkaline Trioが2027年オーストラリアツアーを発表し、Hellfest 2027にはBlink-182らの出演が決定した。",
+    "text": "New Found GloryとAlkaline Trioが結成30周年を記念した合同オーストラリアツアーを2027年に開催する。",
     "ids": [
-     "d264afa012e65055",
-     "514a66b29512ddf0"
+     "d264afa012e65055"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-11-30T15:54:24.661819+09:00",
-  "generated_at": "2026-12-03T15:54:26.124952+09:00",
-  "article_count": 14,
-  "sig": "ddc47d420ae2"
+  "from": "2026-12-01T16:42:34.551555+09:00",
+  "generated_at": "2026-12-04T16:42:51.617071+09:00",
+  "article_count": 12,
+  "sig": "14a04e2bcfa7"
  },
  "items": [
+  {
+   "id": "17e9fe00522e0777",
+   "url": "https://www.cdjournal.com/main/news/the-interrupters/131708",
+   "title_original": "ジ・インタラプターズ、新曲「Harboring Vengeance」を公開 新作アルバムの国内盤CD発売も決定",
+   "source": "CDJournal.com",
+   "image": "https://www.cdjournal.com/image/jacket/large/Z3/Z348014079.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-04T03:53:00+00:00",
+   "title_ja": "The Interruptersが新曲を公開、新作の日本盤CDも発売決定",
+   "summary_ja": "The Interruptersが新曲「Harboring Vengeance」を発表し、それに合わせて新作アルバムの日本盤CDがリリースされることが決定した。",
+   "category": "新曲・新作",
+   "band": "The Interrupters",
+   "artists": [
+    "The Interrupters"
+   ],
+   "japan": true,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "cd259726f6cbd5da",
+   "url": "https://faroutmagazine.co.uk/in-2009-billie-joe-armstrong-made-a-song-he-wanted-to-put-off-butch-vig-insisted-he-finish-it",
+   "title_original": "The Green Day song Butch Vig insisted on finishing",
+   "source": "Far Out Magazine",
+   "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2024/01/Billie-Joe-Armstrong-Green-Day-Singer-Musician-Far-Out-Magazine-F.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-03T20:00:00+00:00",
+   "title_ja": "プロデューサーが完成を強く求めたGreen Dayの楽曲",
+   "summary_ja": "プロデューサーのButch Vigがどうしても完成させると主張した、Green Dayの特定の楽曲にまつわる話題。",
+   "category": "メンバー・発言",
+   "band": "Green Day",
+   "artists": [
+    "Green Day",
+    "Butch Vig"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "d39f2c2f171d2f6c",
+   "url": "https://www.loudersound.com/culture/merchandise/blink-182-and-nixon-celebrate-landmark-album-take-off-your-pants-and-jacket",
+   "title_original": "Blink-182 and Nixon celebrate landmark album Take Off Your Pants and Jacket with a new limited-edition silver watch drop",
+   "source": "Louder",
+   "image": "https://cdn.mos.cms.futurecdn.net/MpE4fKJ7tjANKQivaijXgL-1200-80.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-03T12:15:35+00:00",
+   "title_ja": "Blink-182が名盤を記念した限定シルバーウォッチを発売",
+   "summary_ja": "Blink-182がNixonとコラボレーションし、名作アルバム『Take Off Your Pants and Jacket』を記念した限定シルバー腕時計をリリースした。",
+   "category": "その他",
+   "band": "Blink-182",
+   "artists": [
+    "Blink-182",
+    "Nixon"
+   ],
+   "japan": false,
+   "importance": 2,
+   "detail_tries": 1
+  },
   {
    "id": "49adf394fc744b8c",
    "url": "https://www.blu-ray.com/news/?id=39414",
@@ -329,7 +379,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "37516f5acb224cc7",
@@ -409,7 +459,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "d264afa012e65055",
@@ -8468,111 +8518,6 @@
    "japan": false,
    "importance": 4,
    "detail_tries": 2
-  },
-  {
-   "id": "54e0d2a2817d1264",
-   "url": "https://themosh.net/my-chemical-romance-someone-out-there-loves-you-live-video",
-   "title_original": "My Chemical Romance Share Official Live Video For Rare Track “Someone Out There Loves You”",
-   "source": "The Mosh Network",
-   "image": "http://themosh.net/wp-content/uploads/2025/08/My-Chemical-Romance-Arlington-TX-2025.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-19T22:41:23+00:00",
-   "title_ja": "MCR、レア曲の公式ライブ映像を公開",
-   "summary_ja": "My Chemical Romanceが、ライブで披露されたレア楽曲「Someone Out There Loves You」の公式ライブ映像を公開しました。",
-   "category": "映像・映画・書籍",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "f8ff04180cefa4ac",
-   "url": "https://themosh.net/fake-names-punk-ruins-lyric-video",
-   "title_original": "Fake Names (Bad Religion, Refused, Etc.) Premiere “Punk Ruins” Lyric Video Ahead Of Third Album Release",
-   "source": "The Mosh Network",
-   "image": "http://themosh.net/wp-content/uploads/2026/09/fakenames2026.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-19T21:12:59+00:00",
-   "title_ja": "Fake Namesが新作アルバムから新曲のリリックビデオを公開",
-   "summary_ja": "Bad ReligionやRefusedのメンバーらが在籍するスーパーバンド、Fake Namesが3枚目のアルバム発売に先駆け、新曲「Punk Ruins」のリリックビデオを初公開した。",
-   "category": "新曲・新作",
-   "band": "Bad Religion",
-   "artists": [
-    "Fake Names",
-    "Bad Religion",
-    "Refused"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "843893c170f49abb",
-   "url": "https://www.sbsun.com/2026/10/19/foo-fighters-weezer-to-headline-kroq-almost-acoustic-christmas-at-kia-forum",
-   "title_original": "Foo Fighters, Weezer to headline KROQ Almost Acoustic Christmas at Kia Forum",
-   "source": "San Bernardino Sun",
-   "image": "https://www.sbsun.com/wp-content/uploads/2026/10/TDB-L-ALMOSTACOUSTIC-1020-01.jpg?w=2000&h=1333",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-19T20:12:49+00:00",
-   "title_ja": "KROQ主催アコースティック・クリスマスでFoo FightersとWeezerがヘッドライナーに",
-   "summary_ja": "ロサンゼルスのKia Forumで開催されるKROQ主催の恒例クリスマスライブで、Foo FightersとWeezerがヘッドライナーを務めることが明らかになった。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Foo Fighters",
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "1438978bc865b6b3",
-   "url": "https://music.mxdwn.com/2026/10/19/news/kroq-almost-acoustic-christmas-2026-lineup-announced-featuring-foo-fighters-weezer-sublime-more/amp",
-   "title_original": "KROQ Almost Acoustic Christmas 2026 Lineup Announced Featuring Foo Fighters, Weezer, Sublime & More",
-   "source": "mxdwn Music",
-   "image": "https://music-b26f.kxcdn.com/wp-content/uploads/2018/09/Foo-Fighters_BLS_091418-6646.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-19T20:00:51+00:00",
-   "title_ja": "KROQ主催フェスの出演者が発表",
-   "summary_ja": "2026年開催のKROQ Almost Acoustic Christmasの出演ラインナップが発表され、Weezerらの参加が明らかになりました。",
-   "category": "フェス出演",
-   "band": "Weezer",
-   "artists": [
-    "Foo Fighters",
-    "Weezer",
-    "Sublime"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "3133511b5d9be98c",
-   "url": "https://wrat.com/2026/10/19/my-chemical-romance-signs-exclusive-worldwide-publishing-deal-with-warner-chappell-music",
-   "title_original": "My Chemical Romance Signs Exclusive Worldwide Publishing Deal With Warner Chappell Music",
-   "source": "95.9 The RAT",
-   "image": "https://wrat.com/uploads/2026/10/GettyImages-1243926603-e1792438469494.jpg?auto=webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-19T19:37:38+00:00",
-   "title_ja": "My Chemical Romanceがワーナー・チャペルと出版契約を締結",
-   "summary_ja": "My Chemical Romanceが、ワーナー・チャペル・ミュージックと全世界を対象とした専属の音楽出版契約を新たに結んだことが明らかになった。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
