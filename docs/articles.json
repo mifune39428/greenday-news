@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T16:42:17.050982+09:00",
+ "updated_at": "2026-12-05T05:38:16.000863+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -83,7 +83,6 @@
   "Glide Magazine",
   "Global News",
   "Happy Mag",
-  "Her Campus",
   "Hit Channel",
   "Hockey.com",
   "Hoodline",
@@ -156,7 +155,6 @@
   "Pitchfork",
   "Pollstar News",
   "PopCulture.com",
-  "PopMatters",
   "Punknews.org",
   "RAMzine",
   "RIFF Magazine",
@@ -184,6 +182,7 @@
   "Sheldon Ang Media",
   "Songfacts",
   "Sortir à Paris",
+  "Speaks Media",
   "Spectrum Culture",
   "Spotlight Report",
   "Stereogum",
@@ -206,7 +205,6 @@
   "The Music Universe",
   "The Needle Drop",
   "The Note",
-  "The Oarsman",
   "The PRP",
   "The Press",
   "The Prospector – Assayer of Student Opinion.",
@@ -225,6 +223,7 @@
   "VICE",
   "Variety India",
   "Verge Magazine",
+  "Voice Magazine",
   "Vox Rebelle",
   "WDHA FM",
   "WECB",
@@ -260,45 +259,113 @@
   "激ロック",
   "조선일보"
  ],
- "count": 398,
- "detail_count": 299,
+ "count": 395,
+ "detail_count": 294,
  "digest": {
-  "headline": "Green DayやThe Interruptersの最新情報が続々",
+  "headline": "Green Dayの話題や日本盤決定、主要バンドの最新情報",
   "points": [
    {
-    "text": "Green Dayの楽曲制作にまつわる裏話や、『Nimrods: A Green Day Comedy』のBlu-ray化が発表された。",
+    "text": "Green Dayの『American Idiot』22年目の検証や作品のBlu-ray化、楽曲エピソードが話題に。",
     "ids": [
-     "cd259726f6cbd5da",
-     "49adf394fc744b8c"
+     "e9cbf877784f42c1",
+     "49adf394fc744b8c",
+     "cd259726f6cbd5da"
     ]
    },
    {
-    "text": "The Interruptersが新曲「Harboring Vengeance」を発表し、新作アルバムの日本盤CDリリースも決定した。",
+    "text": "The Interruptersが新作『Battle Scars』より新曲を発表し、日本盤CDの発売も決定。",
     "ids": [
      "7ead411a84196672",
      "17e9fe00522e0777"
     ]
    },
    {
-    "text": "My Chemical Romanceの代表作『The Black Parade』の記念再発盤がチャート首位を獲得した。",
+    "text": "Fall Out Boyが2027年ツアー『Twilight of the Punks』の格安チケット情報やアート制作過程を公開。",
     "ids": [
-     "5fa230a0ed11665e"
+     "4b8a56e7fd89be88",
+     "ea41fec4946f6e02"
     ]
    },
    {
-    "text": "New Found GloryとAlkaline Trioが結成30周年を記念した合同オーストラリアツアーを2027年に開催する。",
+    "text": "Blink-182が音楽フェス「Rockville 2027」のヘッドライナーに決定。",
+    "ids": [
+     "0a281c83a777b9a8"
+    ]
+   },
+   {
+    "text": "New Found GloryとAlkaline Trioが結成30周年を記念した2027年合同オーストラリアツアーを発表。",
     "ids": [
      "d264afa012e65055"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-01T16:42:34.551555+09:00",
-  "generated_at": "2026-12-04T16:42:51.617071+09:00",
-  "article_count": 12,
-  "sig": "14a04e2bcfa7"
+  "from": "2026-12-02T05:39:07.974399+09:00",
+  "generated_at": "2026-12-05T05:39:50.496842+09:00",
+  "article_count": 13,
+  "sig": "f0ca2475ed3c"
  },
  "items": [
+  {
+   "id": "ea41fec4946f6e02",
+   "url": "https://chorus.fm/news/fall-out-boy-share-making-of-tour-art",
+   "title_original": "Fall Out Boy Share Making of Tour Art",
+   "source": "chorus.fm",
+   "image": "https://chorus.fm/wp-content/uploads/2026/11/Fall-Out-Boy-1504x840.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-04T15:58:41+00:00",
+   "title_ja": "Fall Out Boy、ツアーアート制作過程を公開",
+   "summary_ja": "Fall Out Boyがツアー用アートワークの制作過程を映像で公開し、デザインのコンセプトや制作エピソードをファンに披露した。ビジュアル面でも注目が集まる。",
+   "category": "その他",
+   "band": "Fall Out Boy",
+   "artists": [
+    "Fall Out Boy"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "4b8a56e7fd89be88",
+   "url": "https://www.billboard.com/culture/product-recommendations/fall-out-boy-2027-tour-shop-buy-tickets-online-1236395333",
+   "title_original": "Fall Out Boy 2027: Here's Where to Shop Affordable Twilight of the Punks Tour Tickets Online",
+   "source": "Billboard",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-04T15:42:13+00:00",
+   "title_ja": "Fall Out Boy、2027ツアー格安チケット情報を公開",
+   "summary_ja": "Fall Out Boyの2027年ツアー『Twilight of the Punks』の格安チケット購入先をオンラインでまとめ、ファンが手軽に入手できる情報を提供した。",
+   "category": "ライブ・ツアー",
+   "band": "Fall Out Boy",
+   "artists": [
+    "Fall Out Boy"
+   ],
+   "japan": false,
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "e9cbf877784f42c1",
+   "url": "https://www.voicemag.uk/blog/17160/22-years-of-american-idiot-is-the-biggest-punk-album-of-the-2000s-still-relevant",
+   "title_original": "22 Years of American Idiot: Is the Biggest Punk Album of the 2000s Still Relevant?",
+   "source": "Voice Magazine",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-04T10:47:09+00:00",
+   "title_ja": "American Idiot 22年：アルバムは今も通用するか",
+   "summary_ja": "American Idiotがリリースから22年を迎え、当時のパンクシーンを牽引した同作が現在でも音楽的・文化的に通用するかを批評家が検証する。アルバムの影響と現代評価に迫る。",
+   "category": "その他",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "17e9fe00522e0777",
    "url": "https://www.cdjournal.com/main/news/the-interrupters/131708",
@@ -317,7 +384,7 @@
    ],
    "japan": true,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "cd259726f6cbd5da",
@@ -359,7 +426,7 @@
    ],
    "japan": false,
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "49adf394fc744b8c",
@@ -439,6 +506,29 @@
    ],
    "japan": false,
    "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "0a281c83a777b9a8",
+   "url": "https://speaks.co.in/entertainment/rockville-2027-lineup-revealed-blink-182-korn-bad-omens-and-pierce-the-veil-to-headline",
+   "title_original": "Rockville 2027 Lineup Revealed: Blink-182, Korn, Bad Omens and Pierce the Veil to Headline",
+   "source": "Speaks Media",
+   "image": "https://speaks.co.in/wp-content/uploads/2026/10/rockville-2027-lineup.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-02T02:30:33+00:00",
+   "title_ja": "Rockville 2027のヘッドライナーにBlink-182らが決定",
+   "summary_ja": "音楽フェス「Rockville 2027」の出演ラインナップが発表され、Blink-182、Korn、Bad Omens、Pierce the Veilがヘッドライナーを務めることが明らかになった。",
+   "category": "フェス出演",
+   "band": "Blink-182",
+   "artists": [
+    "Blink-182",
+    "Korn",
+    "Bad Omens",
+    "Pierce the Veil"
+   ],
+   "japan": false,
+   "importance": 4,
    "has_detail": true
   },
   {
@@ -8373,151 +8463,6 @@
    "japan": false,
    "importance": 2,
    "has_detail": true
-  },
-  {
-   "id": "d371f70102df9644",
-   "url": "https://veniceoarsman.com/16377/showcase/with-new-album-the-linda-lindas-reflect-on-youth",
-   "title_original": "With New Album, The Linda Lindas Reflect On Youth",
-   "source": "The Oarsman",
-   "image": "https://veniceoarsman.com/wp-content/uploads/2026/10/The-Linda-Lindas.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-20T20:20:16+00:00",
-   "title_ja": "The Linda Lindasが新作アルバムで青春を振り返る",
-   "summary_ja": "The Linda Lindasが新作アルバムを発表し、ユースカルチャーや自身の青春時代をテーマにした楽曲について振り返っている。",
-   "category": "新曲・新作",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "3ad11e52bcf4bd37",
-   "url": "https://www.antimusic.com/p/26/r1020ace_frehley_the_offspring_fuel_chevelle_members_to_rock_knac_halloween_party.shtml",
-   "title_original": "Ace Frehley, The Offspring, Fuel, Chevelle Members To Rock KNAC Halloween Party",
-   "source": "antiMusic",
-   "image": "https://www.antimusic.com/news/photos/26/10/20/knac.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-20T18:47:03+00:00",
-   "title_ja": "The Offspringのメンバーがハロウィンに出演",
-   "summary_ja": "The OffspringのメンバーらがKNAC主催のハロウィン・パーティーに登場し、スペシャルなロック演奏を披露する予定。",
-   "category": "ライブ・ツアー",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring",
-    "Ace Frehley"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "fbc51db2f1b47939",
-   "url": "https://lambgoat.com/news/55440/fake-names-ex-refused-bad-religion-present-music-video-for-title-track-park-ruins",
-   "title_original": "FAKE NAMES (ex-Refused, Bad Religion) present music video for title track \"Park Ruins\"",
-   "source": "Lambgoat",
-   "image": "https://lambgoat.com/cdn/2026/fake-names-26-20260902155231.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-20T17:59:00+00:00",
-   "title_ja": "FAKE NAMESが新曲「Park Ruins」のMVを公開",
-   "summary_ja": "RefusedやBad Religionの元メンバーらが在籍するバンド、FAKE NAMESがアルバム表題曲「Park Ruins」のミュージックビデオを公開した。",
-   "category": "新曲・新作",
-   "band": "Bad Religion",
-   "artists": [
-    "Fake Names",
-    "Bad Religion",
-    "Refused"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "0a3697fa19228f99",
-   "url": "https://rocksound.tv/news/patrick-stump-on-fall-out-boy-playing-snl-it-was-literal-dream-stuff",
-   "title_original": "Patrick Stump On Fall Out Boy Playing SNL: \"It Was Literal Dream Stuff\"",
-   "source": "Rock Sound",
-   "image": "https://spaces.rocksound.tv/uploads/2026/10/Screenshot-2026-10-20-at-16.24.22-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-20T15:33:43+00:00",
-   "title_ja": "Fall Out BoyのPatrick Stumpが語るSNL出演の夢",
-   "summary_ja": "Fall Out BoyのPatrick Stumpが、米人気番組『SNL』への出演を「夢のような出来事だった」と振り返るインタビュー記事。",
-   "category": "メンバー・発言",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy",
-    "Patrick Stump"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "a6309c35987a90f8",
-   "url": "https://www.hercampus.com/culture/the-linda-lindas-exclusive",
-   "title_original": "The Linda Lindas Have Something To Say",
-   "source": "Her Campus",
-   "image": "https://cdn.hercampus.com/SH6M70M3/as/6r74wnpxhzbtksvp27wfjfbt/linda_lindas_feature?width=1200&height=630&fit=crop&",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-20T14:38:34+00:00",
-   "title_ja": "The Linda Lindasが放つ新たなメッセージ",
-   "summary_ja": "独自のスタンスで注目を集めるThe Linda Lindasの現在地と、彼女たちが音楽を通じて伝えたいメッセージについて迫る記事。",
-   "category": "メンバー・発言",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "0271dbd315a735ff",
-   "url": "https://www.popmatters.com/iggy-pop-my-chemical-romance",
-   "title_original": "Iggy Pop’s Noise Became My Chemical Romance’s Language in Detroit",
-   "source": "PopMatters",
-   "image": "https://www.popmatters.com/wp-content/uploads/2026/10/Iggy-Pop-by-Bjor-Togemose.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-20T13:55:53+00:00",
-   "title_ja": "Iggy PopのノイズがMy Chemical Romanceへ与えた影響",
-   "summary_ja": "デトロイトにおけるIggy Popの音楽的ノイズが、のちにMy Chemical Romanceのサウンドや表現手法にどう継承されたかを考察する。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "Iggy Pop",
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "ec098c6ed3f40e37",
-   "url": "https://www.kerrang.com/blink-182-are-headlining-graspop-in-belgium-next-year",
-   "title_original": "blink-182 are headlining Graspop in Belgium next year",
-   "source": "Kerrang!",
-   "image": "https://transforms.kerrang.com/production/images/Shaky-Knees-Festival-September-2025-live-credit-Jenn-Five-blink-182-1.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1758626166&s=ad867d6be025c05f9cd62e448e1f2a62",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-20T11:21:00+00:00",
-   "title_ja": "blink-182、ベルギーのGraspopでヘッドライナーへ",
-   "summary_ja": "blink-182が、来年ベルギーで開催される大型ロックフェス「Graspop Metal Meeting」のヘッドライナーを務めることが発表された。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
   }
  ]
 }
