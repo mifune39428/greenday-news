@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T16:14:52.130867+09:00",
+ "updated_at": "2026-12-06T05:16:02.483576+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -65,6 +65,7 @@
   "Cincinnati Enquirer",
   "Clash Magazine",
   "Cleveland Scene",
+  "Coachella Valley Independent",
   "Columbus Navigator",
   "Consequence",
   "Creative Loafing Tampa",
@@ -257,51 +258,67 @@
   "激ロック",
   "조선일보"
  ],
- "count": 391,
- "detail_count": 292,
+ "count": 389,
+ "detail_count": 291,
  "digest": {
-  "headline": "Green Dayの話題やバンドの最新情報が続々到着",
+  "headline": "Green DayやFall Out Boyの最新情報、日本盤CD決定など",
   "points": [
    {
-    "text": "Green Dayのアルバム『American Idiot』がリリースから22年を迎え、現代における音楽的・文化的な影響や評価を批評家が検証している。",
+    "text": "Green Dayの『American Idiot』22年目の検証や、Butch Vigが完成を求めた楽曲、コメディ作品のBlu-ray化が話題となった。",
     "ids": [
-     "e9cbf877784f42c1"
-    ]
-   },
-   {
-    "text": "Green Dayの楽曲にまつわる、プロデューサーのButch Vigがどうしても完成させると主張したエピソードが話題となっている。",
-    "ids": [
-     "cd259726f6cbd5da"
-    ]
-   },
-   {
-    "text": "Green Dayをテーマにしたコメディ作品『Nimrods: A Green Day Comedy』のBlu-ray化が決定した。",
-    "ids": [
+     "e9cbf877784f42c1",
+     "cd259726f6cbd5da",
      "49adf394fc744b8c"
     ]
    },
    {
-    "text": "Fall Out Boyは2027年ツアーの格安チケット情報やツアーアートの制作過程を公開した。",
+    "text": "The Interruptersが新曲「Harboring Vengeance」を発表し、新作アルバムの日本盤CDの発売が決定した。",
+    "ids": [
+     "17e9fe00522e0777"
+    ]
+   },
+   {
+    "text": "Fall Out Boyが2027年ツアー『Twilight of the Punks』の格安チケット情報やアート制作過程を公開した。",
     "ids": [
      "4b8a56e7fd89be88",
      "ea41fec4946f6e02"
     ]
    },
    {
-    "text": "The Interruptersは新作『Battle Scars』から新曲を発表し、新作アルバムの日本盤CDリリースも決定した。",
+    "text": "The Linda Lindasの小規模ライブ予定やRise Againstのシドニー・オペラハウス公演レビューが公開された。",
     "ids": [
-     "7ead411a84196672",
-     "17e9fe00522e0777"
+     "08aa9a566700bc5a",
+     "37516f5acb224cc7"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-02T16:15:04.681101+09:00",
-  "generated_at": "2026-12-05T16:15:07.294961+09:00",
-  "article_count": 10,
-  "sig": "97fc928a9d45"
+  "from": "2026-12-03T05:16:20.700486+09:00",
+  "generated_at": "2026-12-06T05:16:45.531965+09:00",
+  "article_count": 9,
+  "sig": "4d2b5feb205d"
  },
  "items": [
+  {
+   "id": "08aa9a566700bc5a",
+   "url": "https://cvindependent.com/2026/12/listen-to-the-linda-lindas-one-of-the-2020s-most-successful-punk-bands-will-perform-an-intimate-show-in-cathedral-city",
+   "title_original": "Listen to The Linda Lindas: One of the 2020s’ Most Successful Punk Bands Will Perform an Intimate Show in Cathedral City",
+   "source": "Coachella Valley Independent",
+   "image": "https://i0.wp.com/cvindependent.com/wp-content/uploads/2026/12/The-Linda-Lindas-Downsize.jpg?fit=1400%2C928&ssl=1",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-05T17:06:00+00:00",
+   "title_ja": "The Linda Lindasが小規模な単独ライブを開催へ",
+   "summary_ja": "20年代を代表するパンクバンドの一つであるThe Linda Lindasが、キャドラドシティで小規模なコンサートを行う予定であることが報じられている。（105文字）",
+   "category": "ライブ・ツアー",
+   "band": "The Linda Lindas",
+   "artists": [
+    "The Linda Lindas"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "ea41fec4946f6e02",
    "url": "https://chorus.fm/news/fall-out-boy-share-making-of-tour-art",
@@ -8312,70 +8329,6 @@
    ],
    "japan": false,
    "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "9b1e184976f53622",
-   "url": "https://www.cltampa.com/music-2/now-on-major-label-and-fresh-off-hayley-williams-collab-la-punk-band-the-linda-lindas-comes-to-tampa",
-   "title_original": "Now on major label, and fresh off Hayley Williams collab, LA punk band The Linda Lindas comes to Tampa",
-   "source": "Creative Loafing Tampa",
-   "image": "https://www.cltampa.com/wp-content/uploads/2026/10/The-Linda-Lindas-by-Jaxon-Whittington.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-21T19:11:45+00:00",
-   "title_ja": "メジャー移籍とコラボを経たThe Linda Lindasがタンパ公演",
-   "summary_ja": "メジャーレーベルへの移籍を果たし、Hayley Williamsとのコラボレーション直後であるLAのパンクバンドThe Linda Lindasが、タンパでのライブ公演を開催する。",
-   "category": "ライブ・ツアー",
-   "band": "その他",
-   "artists": [
-    "The Linda Lindas",
-    "Hayley Williams"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "c067f49d3dce6c11",
-   "url": "https://amass.jp/192557",
-   "title_original": "オフスプリングのヌードルズ「かなり深刻な健康上の問題に対処するため」、しばらくの間、ライヴ活動を休止すると発表",
-   "source": "amass",
-   "image": "https://amassing2.sakura.ne.jp/image/jacket/large/2026b/143410.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-10-21T16:27:00+00:00",
-   "title_ja": "オフスプリングのヌードルズ、深刻な健康問題でライヴ活動休止へ",
-   "summary_ja": "The Offspringのヌードルズが、かなり深刻な健康上の問題に対処するため、しばらくの間ライヴ活動を休止すると発表した。",
-   "category": "メンバー・発言",
-   "band": "The Offspring",
-   "artists": [
-    "Noodles",
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "c2185291541e4592",
-   "url": "https://routenote.com/radar/vans-warped-tour-orlando-2026-lineup-sublime-simple-plan-jimmy-eat-world-and-more",
-   "title_original": "Vans Warped Tour Orlando 2026 Lineup: Sublime, Simple Plan, Jimmy Eat World and More",
-   "source": "RouteNote",
-   "image": "https://routenote.com/radar/wp-content/uploads/2026/10/routenote_Vans_Warped_Tour_Orlando_-profile_y3xfdqy_-v_8.2_d65df582-dd11-4941-8692-ccb3e27f6efb_1.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-21T14:09:28+00:00",
-   "title_ja": "Vans Warped Tour Orlando 2026の出演者が発表",
-   "summary_ja": "2026年に開催されるVans Warped Tourオーランド公演の出演ラインナップが発表された。Sublime、Simple Plan、Jimmy Eat Worldらが名を連ねている。",
-   "category": "フェス出演",
-   "band": "Simple Plan",
-   "artists": [
-    "Sublime",
-    "Simple Plan",
-    "Jimmy Eat World"
-   ],
-   "japan": false,
-   "importance": 3,
    "has_detail": true
   }
  ]
