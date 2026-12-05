@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T05:38:16.000863+09:00",
+ "updated_at": "2026-12-05T16:14:52.130867+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -94,7 +94,6 @@
   "Impericon",
   "InMusic Blog",
   "IndulgExpress",
-  "InterSpace Distribution",
   "Interview Magazine",
   "JamBase",
   "Jambands.com",
@@ -122,7 +121,6 @@
   "Manila Standard",
   "Men's Journal",
   "Metal Addicts",
-  "Metal Injection",
   "Metal Insider",
   "Metalhead Zone",
   "MojaNiderlandia.pl",
@@ -259,51 +257,49 @@
   "激ロック",
   "조선일보"
  ],
- "count": 395,
- "detail_count": 294,
+ "count": 391,
+ "detail_count": 292,
  "digest": {
-  "headline": "Green Dayの話題や日本盤決定、主要バンドの最新情報",
+  "headline": "Green Dayの話題やバンドの最新情報が続々到着",
   "points": [
    {
-    "text": "Green Dayの『American Idiot』22年目の検証や作品のBlu-ray化、楽曲エピソードが話題に。",
+    "text": "Green Dayのアルバム『American Idiot』がリリースから22年を迎え、現代における音楽的・文化的な影響や評価を批評家が検証している。",
     "ids": [
-     "e9cbf877784f42c1",
-     "49adf394fc744b8c",
+     "e9cbf877784f42c1"
+    ]
+   },
+   {
+    "text": "Green Dayの楽曲にまつわる、プロデューサーのButch Vigがどうしても完成させると主張したエピソードが話題となっている。",
+    "ids": [
      "cd259726f6cbd5da"
     ]
    },
    {
-    "text": "The Interruptersが新作『Battle Scars』より新曲を発表し、日本盤CDの発売も決定。",
+    "text": "Green Dayをテーマにしたコメディ作品『Nimrods: A Green Day Comedy』のBlu-ray化が決定した。",
     "ids": [
-     "7ead411a84196672",
-     "17e9fe00522e0777"
+     "49adf394fc744b8c"
     ]
    },
    {
-    "text": "Fall Out Boyが2027年ツアー『Twilight of the Punks』の格安チケット情報やアート制作過程を公開。",
+    "text": "Fall Out Boyは2027年ツアーの格安チケット情報やツアーアートの制作過程を公開した。",
     "ids": [
      "4b8a56e7fd89be88",
      "ea41fec4946f6e02"
     ]
    },
    {
-    "text": "Blink-182が音楽フェス「Rockville 2027」のヘッドライナーに決定。",
+    "text": "The Interruptersは新作『Battle Scars』から新曲を発表し、新作アルバムの日本盤CDリリースも決定した。",
     "ids": [
-     "0a281c83a777b9a8"
-    ]
-   },
-   {
-    "text": "New Found GloryとAlkaline Trioが結成30周年を記念した2027年合同オーストラリアツアーを発表。",
-    "ids": [
-     "d264afa012e65055"
+     "7ead411a84196672",
+     "17e9fe00522e0777"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-02T05:39:07.974399+09:00",
-  "generated_at": "2026-12-05T05:39:50.496842+09:00",
-  "article_count": 13,
-  "sig": "f0ca2475ed3c"
+  "from": "2026-12-02T16:15:04.681101+09:00",
+  "generated_at": "2026-12-05T16:15:07.294961+09:00",
+  "article_count": 10,
+  "sig": "97fc928a9d45"
  },
  "items": [
   {
@@ -324,7 +320,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "4b8a56e7fd89be88",
@@ -344,7 +340,7 @@
    ],
    "japan": false,
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "e9cbf877784f42c1",
@@ -364,7 +360,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "17e9fe00522e0777",
@@ -8380,88 +8376,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "b8c678332f57b580",
-   "url": "https://metalinjection.net/news/my-chemical-romance-is-being-sued-by-the-dallas-cowboys-cheerleaders",
-   "title_original": "My Chemical Romance Is Being Taken to Court By the Dallas Cowboys Cheerleaders",
-   "source": "Metal Injection",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-21T07:00:00+00:00",
-   "title_ja": "My Chemical Romanceがチアリーディングチームに提訴される",
-   "summary_ja": "My Chemical Romanceがダラス・カウボーイズのチアリーダーズ側から法的措置を受けたと報じられている。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "4b6ca901585cca27",
-   "url": "https://bluntmag.com.au/news/good-things-festival-reveals-2026-set-times-with-limp-bizkit-and-bad-religion-clashing",
-   "title_original": "Good Things Festival Reveals 2026 Set Times, With Limp Bizkit And Bad Religion Clashing",
-   "source": "Blunt Magazine",
-   "image": "https://images-1.bluntmag.com.au/cdn-cgi/image/f=auto,quality=80,fit=scale-down/https://images-1.bluntmag.com.au/uploads/2026/10/1500x500-73b61d9e6b4ea3f1cbcb7a1017058f00.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-21T04:06:33+00:00",
-   "title_ja": "Good Things Festival 2026のタイムテーブル発表",
-   "summary_ja": "オーストラリアのGood Things Festival 2026がタイムテーブルを公開し、Limp BizkitとBad Religionの出演時間が重なっていることが明らかになりました。",
-   "category": "フェス出演",
-   "band": "Bad Religion",
-   "artists": [
-    "Bad Religion",
-    "Limp Bizkit"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "54914cadf119af7c",
-   "url": "https://interspacemusic.com/blog/my-chemical-romance-signs-warner-chappell-publishing-deal",
-   "title_original": "Fresh Ink: My Chemical Romance Pen Publishing Deal with Warner Chappell, Band Of Skulls Land at FLG Records",
-   "source": "InterSpace Distribution",
-   "image": "https://d2n07ae9429qri.cloudfront.net/wp-content/uploads/2026/10/21172715/91CHGC3FYsyiLzfl9nJU7riWWE-1024x482.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-21T00:00:00+00:00",
-   "title_ja": "My Chemical RomanceがWarner Chappellと契約",
-   "summary_ja": "My Chemical RomanceがWarner Chappellとの間で新たな音楽出版契約を締結したことが報じられました。",
-   "category": "新曲・新作",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance",
-    "Band Of Skulls"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "81bbbb11dee307b5",
-   "url": "https://www.orlandoweekly.com/music/this-little-underground/see-the-linda-lindas-at-the-social-before-they-break-really-big",
-   "title_original": "See the Linda Lindas at the Social before they break really big",
-   "source": "Orlando Weekly",
-   "image": "https://www.orlandoweekly.com/wp-content/uploads/2026/10/Photo20Jun20152020262C2052041202320PM2028529-l5pI5rV7y8cit7KGTKFI8xE5W5rB8q.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-20T20:59:37+00:00",
-   "title_ja": "The Linda Lindasのライブが間近で体感できるチャンス",
-   "summary_ja": "ブレイク寸前の注目を集めるThe Linda Lindasが、The Socialでのライブを控えている。大きな人気を獲得する前にその演奏を間近で観る絶好の機会となっている。",
-   "category": "ライブ・ツアー",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 2,
    "has_detail": true
   }
  ]
