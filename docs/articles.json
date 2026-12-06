@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T05:16:02.483576+09:00",
+ "updated_at": "2026-12-06T16:01:27.305021+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -163,7 +163,6 @@
   "Respect My Region",
   "Reuters Connect",
   "Richland Source",
-  "River 949",
   "Rock Cellar Magazine",
   "Rock News UK",
   "Rock Sound",
@@ -211,7 +210,6 @@
   "The Scotsman",
   "The State Times",
   "The Straits Times",
-  "The Vanderbilt Hustler",
   "TheWrap",
   "Thought Catalog",
   "Tuko News",
@@ -226,7 +224,6 @@
   "Vox Rebelle",
   "WDHA FM",
   "WECB",
-  "WMNF",
   "WOUB Public Media -",
   "Wall of Sound: HQ",
   "WebWire",
@@ -258,45 +255,48 @@
   "激ロック",
   "조선일보"
  ],
- "count": 389,
- "detail_count": 291,
+ "count": 384,
+ "detail_count": 287,
  "digest": {
-  "headline": "Green DayやFall Out Boyの最新情報、日本盤CD決定など",
+  "headline": "ここ3日のパンク・ロックシーンの動き",
   "points": [
    {
-    "text": "Green Dayの『American Idiot』22年目の検証や、Butch Vigが完成を求めた楽曲、コメディ作品のBlu-ray化が話題となった。",
+    "text": "Green Dayの名盤『American Idiot』がリリースから22年を迎え、現代における音楽的・文化的な影響や評価を批評家が検証している。",
     "ids": [
-     "e9cbf877784f42c1",
-     "cd259726f6cbd5da",
-     "49adf394fc744b8c"
+     "e9cbf877784f42c1"
     ]
    },
    {
-    "text": "The Interruptersが新曲「Harboring Vengeance」を発表し、新作アルバムの日本盤CDの発売が決定した。",
+    "text": "プロデューサーのButch Vigがどうしても完成させると主張した、Green Dayの特定の楽曲にまつわる話題が明かされた。",
     "ids": [
-     "17e9fe00522e0777"
+     "cd259726f6cbd5da"
     ]
    },
    {
-    "text": "Fall Out Boyが2027年ツアー『Twilight of the Punks』の格安チケット情報やアート制作過程を公開した。",
+    "text": "Fall Out Boyは2027年ツアーの格安チケット情報や、ツアー用アートワークの制作過程を映像で公開した。",
     "ids": [
      "4b8a56e7fd89be88",
      "ea41fec4946f6e02"
     ]
    },
    {
-    "text": "The Linda Lindasの小規模ライブ予定やRise Againstのシドニー・オペラハウス公演レビューが公開された。",
+    "text": "The Interruptersが新曲「Harboring Vengeance」を発表し、新作アルバムの日本盤CDが発売されることが決定した。",
     "ids": [
-     "08aa9a566700bc5a",
-     "37516f5acb224cc7"
+     "17e9fe00522e0777"
+    ]
+   },
+   {
+    "text": "The Linda Lindasがキャドラドシティで小規模な単独コンサートを開催する予定であると報じられている。",
+    "ids": [
+     "08aa9a566700bc5a"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-03T05:16:20.700486+09:00",
-  "generated_at": "2026-12-06T05:16:45.531965+09:00",
-  "article_count": 9,
-  "sig": "4d2b5feb205d"
+  "from": "2026-12-03T16:01:33.297594+09:00",
+  "generated_at": "2026-12-06T16:01:35.388945+09:00",
+  "article_count": 7,
+  "sig": "824ca8e1b6de"
  },
  "items": [
   {
@@ -8227,108 +8227,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "8fd0d6d047dddfce",
-   "url": "https://gekirock.com/news/2026/10/the_offspring_noodles.php",
-   "title_original": "THE OFFSPRINGのギタリスト Noodles、深刻な健康上の問題により当面の間ライヴ活動離脱を発表",
-   "source": "激ロック",
-   "image": "https://gekirock.com/news/2026/10/22/images/FullbandDSC01331_DaveedBenito-EXCLUSIVE.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-10-22T06:30:00+00:00",
-   "title_ja": "The OffspringのNoodles、深刻な健康問題でライブ活動離脱へ",
-   "summary_ja": "The OffspringのギタリストNoodlesが、深刻な健康上の問題を抱えているため、当面の間ライヴ活動から離脱することを発表した。ファンに衝撃を与えている。",
-   "category": "メンバー・発言",
-   "band": "The Offspring",
-   "artists": [
-    "Noodles",
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "41216b902c3fb970",
-   "url": "https://news.yahoo.co.jp/articles/0484814b70f45ff30532bc5322b3f703260dc91a",
-   "title_original": "「オフスプリング」ギタリスト・ヌードルズ 当面活動休止「深刻な健康上の問題に対処するため」（スポニチアネックス）",
-   "source": "Yahoo!ニュース",
-   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261022-00000217-spnannex-000-4-view.jpg?exp=10800",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-10-22T05:11:46+00:00",
-   "title_ja": "The Offspringのヌードルズ、深刻な健康問題で活動休止へ",
-   "summary_ja": "The Offspringのギタリストであるヌードルズが、深刻な健康上の問題に対処するため、当面の活動休止を発表した。",
-   "category": "メンバー・発言",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring",
-    "Noodles"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "dd70e1101b2b4a11",
-   "url": "https://www.wmnf.org/sotd-10-22-26-gotta-get-out-by-the-linda-lindas",
-   "title_original": "SOTD 10/22/26: Gotta Get Out by The Linda Lindas",
-   "source": "WMNF",
-   "image": "https://cdn.wmnf.org/wp-content/uploads/2026/10/1022-1.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T05:00:00+00:00",
-   "title_ja": "The Linda Lindasの楽曲「Gotta Get Out」が選出",
-   "summary_ja": "The Linda Lindasの「Gotta Get Out」が本日のソング・オブ・ザ・デイとして紹介された。",
-   "category": "新曲・新作",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "2d28062cb65db7c5",
-   "url": "https://www.river949.com.au/trending/entertainment/20-years-later-my-chemical-romances-the-black-parade-still-speaks-to-a-generation-of-outsiders",
-   "title_original": "20 Years Later, My Chemical Romance’s ‘The Black Parade’ Still Speaks to a Generation of Outsiders",
-   "source": "River 949",
-   "image": "https://www.river949.com.au/wp-content/uploads/sites/20/2026/10/20261023-black-parade-20-anniversary-feature.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T04:30:00+00:00",
-   "title_ja": "My Chemical Romance『The Black Parade』が持つ影響力",
-   "summary_ja": "名盤『The Black Parade』のリリースから20年が経った今もなお、同作が世代を超えてアウトサイダーたちに共鳴し続けている理由を振り返る。",
-   "category": "再発・記念盤",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "a4181149e7b2dde3",
-   "url": "https://vanderbilthustler.com/2026/10/21/nashvilles-gotta-get-out-and-dance-with-the-linda-lindas",
-   "title_original": "Nashville’s ‘Gotta Get Out’ and dance with The Linda Lindas",
-   "source": "The Vanderbilt Hustler",
-   "image": "https://vanderbilthustler.com/wp-content/uploads/2026/10/Linda-Lindas-Main.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T02:55:14+00:00",
-   "title_ja": "The Linda Lindasがナッシュビルでライブを開催",
-   "summary_ja": "ナッシュビルにて、The Linda Lindasのライブ公演が開催され、会場を大いに盛り上げた様子が現地メディアによって伝えられている。",
-   "category": "ライブ・ツアー",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 2,
    "has_detail": true
   }
  ]
