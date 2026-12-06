@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T16:01:27.305021+09:00",
+ "updated_at": "2026-12-07T05:16:34.114462+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -152,7 +152,6 @@
   "Philstar Life",
   "Philstar.com",
   "Pitchfork",
-  "Pollstar News",
   "PopCulture.com",
   "Punknews.org",
   "RAMzine",
@@ -162,7 +161,6 @@
   "Red Raven News",
   "Respect My Region",
   "Reuters Connect",
-  "Richland Source",
   "Rock Cellar Magazine",
   "Rock News UK",
   "Rock Sound",
@@ -176,7 +174,6 @@
   "SSBCrack",
   "San Francisco Bay Times",
   "San Francisco Chronicle",
-  "SanDiegoVille",
   "Sheldon Ang Media",
   "Songfacts",
   "Sortir à Paris",
@@ -194,6 +191,7 @@
   "The Big Takeover",
   "The Charge",
   "The Daily Texan",
+  "The Desert Sun",
   "The Hofstra Chronicle",
   "The Honey POP",
   "The Hype Magazine",
@@ -230,7 +228,6 @@
   "WeirdKaya",
   "Wisevoter",
   "X-Press Magazine",
-  "XS ROCK",
   "Yahoo",
   "Yahoo News UK",
   "Yahoo!ニュース",
@@ -251,54 +248,89 @@
   "stephanelarue.com",
   "theriffreport.co.uk",
   "upi",
-  "山陽新聞デジタル｜さんデジ",
   "激ロック",
   "조선일보"
  ],
- "count": 384,
- "detail_count": 287,
+ "count": 371,
+ "detail_count": 276,
  "digest": {
-  "headline": "ここ3日のパンク・ロックシーンの動き",
+  "headline": "Fall Out Boyの新情報やGreen Dayの回顧記事などが到着",
   "points": [
    {
-    "text": "Green Dayの名盤『American Idiot』がリリースから22年を迎え、現代における音楽的・文化的な影響や評価を批評家が検証している。",
+    "text": "Fall Out Boyは2027年ツアーの格安チケット情報を公開したほか、ビルボードのオルタナティブ・チャートで2位に浮上し、ツアーアートの制作過程も明かした。",
+    "ids": [
+     "4b8a56e7fd89be88",
+     "5e9c192b9ff71e2c",
+     "ea41fec4946f6e02"
+    ]
+   },
+   {
+    "text": "Green Dayの名盤「American Idiot」がリリースから22年を迎え、現代におけるアルバムの影響や評価を検証する記事が公開された。",
     "ids": [
      "e9cbf877784f42c1"
     ]
    },
    {
-    "text": "プロデューサーのButch Vigがどうしても完成させると主張した、Green Dayの特定の楽曲にまつわる話題が明かされた。",
-    "ids": [
-     "cd259726f6cbd5da"
-    ]
-   },
-   {
-    "text": "Fall Out Boyは2027年ツアーの格安チケット情報や、ツアー用アートワークの制作過程を映像で公開した。",
-    "ids": [
-     "4b8a56e7fd89be88",
-     "ea41fec4946f6e02"
-    ]
-   },
-   {
-    "text": "The Interruptersが新曲「Harboring Vengeance」を発表し、新作アルバムの日本盤CDが発売されることが決定した。",
+    "text": "The Interruptersは新曲「Harboring Vengeance」を発表し、新作アルバムの日本盤CDが発売されることが決定した。",
     "ids": [
      "17e9fe00522e0777"
     ]
    },
    {
-    "text": "The Linda Lindasがキャドラドシティで小規模な単独コンサートを開催する予定であると報じられている。",
+    "text": "The Linda Lindasはラジオ局主催のアコースティッククリスマスイベントへの出演や、キャドラドシティでの小規模な単独ライブ開催が報じられた。",
     "ids": [
+     "1ca8028f3d17575d",
      "08aa9a566700bc5a"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-03T16:01:33.297594+09:00",
-  "generated_at": "2026-12-06T16:01:35.388945+09:00",
+  "from": "2026-12-04T05:16:46.820563+09:00",
+  "generated_at": "2026-12-07T05:17:04.295961+09:00",
   "article_count": 7,
-  "sig": "824ca8e1b6de"
+  "sig": "21d896faac22"
  },
  "items": [
+  {
+   "id": "5e9c192b9ff71e2c",
+   "url": "https://www.ad-hoc-news.de/unterhaltung/musik/fall-out-boy-hit-no-2-on-billboard-alternative-airplay-on-december-5/70650734",
+   "title_original": "Fall Out Boy hit No. 2 on Billboard Alternative Airplay on December 5",
+   "source": "AD HOC NEWS",
+   "image": "https://mdb.ad-hoc-news.de/bild/bild-2403780_1200_675.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-06T11:24:16+00:00",
+   "title_ja": "Fall Out Boyがビルボードオルタナティブで2位に浮上",
+   "summary_ja": "Fall Out Boyの楽曲が、12月5日付のビルボード・オルタナティブ・エアプレイ・チャートで2位を記録した。",
+   "category": "チャート・受賞",
+   "band": "Fall Out Boy",
+   "artists": [
+    "Fall Out Boy"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "1ca8028f3d17575d",
+   "url": "https://www.desertsun.com/things-to-do/events/?_evDiscoveryPath=%2Fevent%2F109081860n-the-linda-lindas-alt-101-5-acoustic-christmas",
+   "title_original": "The Linda Lindas: ALT 101.5 Acoustic Christmas",
+   "source": "The Desert Sun",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-06T07:28:54+00:00",
+   "title_ja": "The Linda Lindasがアコースティッククリスマスに出演",
+   "summary_ja": "The Linda Lindasが、ラジオ局主催のアコースティック・クリスマス・イベントに出演することが決定した。",
+   "category": "ライブ・ツアー",
+   "band": "The Linda Lindas",
+   "artists": [
+    "The Linda Lindas"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "08aa9a566700bc5a",
    "url": "https://cvindependent.com/2026/12/listen-to-the-linda-lindas-one-of-the-2020s-most-successful-punk-bands-will-perform-an-intimate-show-in-cathedral-city",
@@ -7906,327 +7938,6 @@
    ],
    "japan": false,
    "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "d3c1cecb22e1f86f",
-   "url": "https://xsrock.com/sonic-temple-festival-to-feature-iron-maiden-korn-blink-182-turnstile-prodigy-and-over-100-more-bands",
-   "title_original": "Sonic Temple Festival To Feature Iron Maiden, Korn, Blink-182, Turnstile, Prodigy, and Over 100 More Bands",
-   "source": "XS ROCK",
-   "image": "https://xsrock.com/wp-content/uploads/2026/10/sonic-temple-2027-poster.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T17:56:33+00:00",
-   "title_ja": "Sonic Temple 2027に100組以上のバンドが集結",
-   "summary_ja": "大規模フェス「Sonic Temple Festival」が開催を発表し、Blink-182やIron Maiden、Kornら100組以上のアーティストが出演する。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Iron Maiden",
-    "Korn",
-    "Blink-182",
-    "Turnstile"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "2311619d3aba38b9",
-   "url": "https://www.rollingstone.com/music/music-live-reviews/my-chemical-romance-black-parade-hollywood-bowl-setlist-1235645418",
-   "title_original": "My Chemical Romance Mark Grand Immortal Dictator's Birthday With a Bang at Hollywood Bowl",
-   "source": "Rolling Stone",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T16:41:16+00:00",
-   "title_ja": "My Chemical Romanceがハリウッド・ボウルで公演",
-   "summary_ja": "My Chemical Romanceがハリウッド・ボウルで盛大なライブを開催した。",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "eb4a1c63ba67d6f7",
-   "url": "https://www.yahoo.com/entertainment/music/articles/sonic-temple-secures-iron-maiden-131509483.html",
-   "title_original": "Sonic Temple Secures Iron Maiden, blink-182, Korn",
-   "source": "Yahoo",
-   "image": "https://s.yimg.com/lo/mysterio/api/58718c6b8d7d695b317411d8957604c27d786b54c0f5dd0c8d9a139ee933bc10/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fspin_digital_media%2F0ce565bb8ae58707190766ca2c44b011.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T16:38:09+00:00",
-   "title_ja": "Sonic Temple 2027にblink-182らが出演決定",
-   "summary_ja": "大規模音楽フェス「Sonic Temple」の2027年ラインナップが発表され、blink-182の出演が決定した。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "blink-182",
-    "Iron Maiden",
-    "Korn"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "9cdd1967ffc62056",
-   "url": "https://therockrevival.com/rock-news/sonic-temple-2027-lineup-announced-iron-maiden-korn-blink-182-falling-in-reverse-and-more",
-   "title_original": "Sonic Temple 2027 Lineup Announced: Iron Maiden, Korn, blink-182, Falling In Reverse, and More",
-   "source": "The Rock Revival",
-   "image": "https://therockrevival.com/wp-content/uploads/2026/10/sonic-temple-2027-lineup-iron-maiden-korn-blink-182-falling-in-reverse.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T16:33:02+00:00",
-   "title_ja": "Sonic Temple 2027の出演アーティストが発表",
-   "summary_ja": "2027年開催のSonic Templeフェスがラインナップを発表。Iron Maidenやblink-182らが名を連ねる。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "blink-182",
-    "Iron Maiden",
-    "Korn",
-    "Falling In Reverse"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "96cc815fb07208df",
-   "url": "https://www.sandiegoville.com/2026/10/review-weezer-shins-and-songs-that.html",
-   "title_original": "REVIEW: Weezer, The Shins And The Songs That Outlive The People We Used To Be",
-   "source": "SanDiegoVille",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjROB3UaVA1jESNYiC1szHk0aEA_gW02UCjWWVAjLVvsNsUJdE7D-TidUAYy2AP2fvZMrQBuRs4-lIPBLjReQK80QiQpuIFNob_Z0WsNo0nKkvEMbODwGIMNtmmFkphp8_WgLtmRuTEQUbF3hoMug2M6PWDmugMVoLu1FaLpoAOorw4n9izNe9ygBzyL2I/w1200-h630-p-k-no-nu/Vibrant%20Rock%20Concert%20Under%20Neon%20Lights.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T15:50:02+00:00",
-   "title_ja": "WeezerやThe Shinsを取り上げたレビュー記事が公開",
-   "summary_ja": "WeezerやThe Shinsの楽曲に焦点を当てたレビュー記事が公開されました。自分たちの過去を超えて長く愛され続ける名曲の数々や、バンドの音楽が持つ普遍的な魅力について綴られています。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer",
-    "The Shins"
-   ],
-   "japan": false,
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "ac1071482080afc8",
-   "url": "https://www.iheart.com/content/2026-10-22-the-offsprings-kevin-noodles-wasserman-steps-away-from-stage-due-to-serious-health-issue",
-   "title_original": "The Offspring's Kevin 'Noodles' Wasserman Steps Away From Stage Due To 'Serious' Health Issue",
-   "source": "iHeart",
-   "image": "https://i.iheart.com/v3/re/assets.getty/6ada1b5e61fe2e0abb401a32",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T15:32:39+00:00",
-   "title_ja": "The Offspringのノードルズが健康上の理由で一時離脱",
-   "summary_ja": "The OffspringのギタリストであるノードルズことKevin Wassermanが、深刻な健康上の問題により一時的にステージ活動から離れることが発表された。",
-   "category": "メンバー・発言",
-   "band": "The Offspring",
-   "artists": [
-    "Kevin 'Noodles' Wasserman",
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "d229acd24b2f7714",
-   "url": "https://www.ad-hoc-news.de/unterhaltung/musik/weezer-receive-legend-of-live-award-on-10-november/70394470",
-   "title_original": "Weezer receive Legend of Live Award on 10 November",
-   "source": "AD HOC NEWS",
-   "image": "https://mdb.ad-hoc-news.de/bild/bild-2403788_1920_1080.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T15:14:35+00:00",
-   "title_ja": "Weezerが11月10日にLegend of Live Awardを受賞へ",
-   "summary_ja": "Weezerが11月10日に「Legend of Live Award」を受賞することが発表された。今後の動向に注目が集まっている。",
-   "category": "チャート・受賞",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "f5ecd3760c873800",
-   "url": "https://www.cltampa.com/music-2/tampa-bay-live-music-calendar-october-22-29-including-the-linda-lindas-indie-night-and-more",
-   "title_original": "Tampa Bay live music calendar, October 22-29, including The Linda Lindas, Indie Night, and more",
-   "source": "Creative Loafing Tampa",
-   "image": "https://www.cltampa.com/wp-content/uploads/2026/10/The-Linda-Lindas-by-Jaxon-Whittington-portrait.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T15:11:50+00:00",
-   "title_ja": "タンパベイのライブカレンダーにThe Linda Lindasが登場",
-   "summary_ja": "10月22日から29日までのタンパベイ地域のライブ情報が公開され、The Linda Lindasらの公演スケジュールが掲載された。",
-   "category": "ライブ・ツアー",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "62f2ef99c4f39ceb",
-   "url": "https://www.sanyonews.jp/article/2008964",
-   "title_original": "オフスプリングのギタリスト・ヌードルズ、深刻な健康問題でライブ活動を一時休止「できるだけ早くステージに戻りたい」",
-   "source": "山陽新聞デジタル｜さんデジ",
-   "image": "https://static.sanyonews.jp/image/article/size1/5/5/1/5/5515bb255d0c2a92ea884b5d452228a0_1.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-10-22T15:11:15+00:00",
-   "title_ja": "The Offspringのギタリストが健康問題でライブ活動を一時休止",
-   "summary_ja": "The OffspringのギタリストであるNoodlesが、深刻な健康上の問題によりライブ活動を一時休止すると発表した。「できるだけ早くステージに戻りたい」とコメントしている。",
-   "category": "メンバー・発言",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring",
-    "Noodles"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "eb35effe7093a94d",
-   "url": "https://themusicuniverse.com/iron-maiden-blink-182-korn-falling-in-reverse-to-headline-sonic-temple-2027",
-   "title_original": "Iron Maiden, Blink-182, Korn, Falling in Reverse to headline Sonic Temple 2027",
-   "source": "The Music Universe",
-   "image": "https://themusicuniverse.com/wp-content/uploads/2026/10/sonic-temple-27.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T14:53:44+00:00",
-   "title_ja": "Sonic Temple 2027、ヘッドライナーを発表",
-   "summary_ja": "2027年開催のSonic Templeフェスティバルで、Blink-182をはじめ、Iron Maiden、Korn、Falling in Reverseがヘッドライナーを務めることが発表された。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Iron Maiden",
-    "Korn",
-    "Falling in Reverse"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "36a3b848147f0862",
-   "url": "https://hoodline.com/2026/10/la-punk-band-the-linda-lindas-bring-major-label-tour-to-tampa-s-orpheum",
-   "title_original": "The Linda Lindas Play Tampa's Orpheum October 25",
-   "source": "Hoodline",
-   "image": "https://img.hoodline.com/2026/10/la-punk-band-the-linda-lindas-bring-major-label-tour-to-tampa-s-orpheum.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T14:43:50+00:00",
-   "title_ja": "The Linda LindasがタンパのOrpheumでライブを開催",
-   "summary_ja": "The Linda Lindasが10月25日にタンパの会場Orpheumでライブパフォーマンスを行う予定。",
-   "category": "ライブ・ツアー",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "7220f78cc5dcf0a3",
-   "url": "https://www.richlandsource.com/2026/10/22/blink-182-iron-maiden-falling-in-reverse-and-korn-to-headline-sonic-temple-festival-in-2027",
-   "title_original": "Blink-182, Iron Maiden, Falling in Reverse and Korn to headline Sonic Temple festival in 2027",
-   "source": "Richland Source",
-   "image": "https://www.richlandsource.com/wp-content/uploads/2026/05/2026-0515-Sonic-Temple-2026-Experience-@nathanzucker-5300-scaled-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T14:29:13+00:00",
-   "title_ja": "Blink-182ら豪華バンドが集結、Sonic Temple 2027開催へ",
-   "summary_ja": "2027年のSonic Templeフェスティバルにおいて、Blink-182やIron Maiden、Falling in Reverse、Kornらがヘッドライナーを務めることが決定しました。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Iron Maiden",
-    "Falling in Reverse",
-    "Korn"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "5839908442ffeb92",
-   "url": "https://news.pollstar.com/2026/10/22/sonic-temple-topped-by-blink-182-iron-maiden-falling-in-reverse-korn-may-13-16-in-columbus-ohio",
-   "title_original": "Sonic Temple Headlined By Blink-182, Iron Maiden, Falling In Reverse & Korn",
-   "source": "Pollstar News",
-   "image": "https://static.pollstar.com/wp-content/uploads/2026/10/ST27_Admat_FinalArt-final.jpeg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T13:53:59+00:00",
-   "title_ja": "Sonic Temple 2027のヘッドライナーにBlink-182やIron Maidenら",
-   "summary_ja": "米音楽フェス「Sonic Temple 2027」のヘッドライナーとして、Blink-182、Iron Maiden、Falling In Reverse、Kornの出演が発表された。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Iron Maiden",
-    "Falling In Reverse",
-    "Korn"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "818c16056d56048a",
-   "url": "https://www.noise11.com/news/black-parade-20th-anniversary-20261023",
-   "title_original": "My Chemical Romance’s The Black Parade Turns 20 With Long-Awaited Live Track",
-   "source": "Noise11",
-   "image": "https://i0.wp.com/www.noise11.com/wp/wp-content/uploads/2026/10/My-Chemical-Romance-The-Black-Parade.jpeg?fit=220%2C220&ssl=1",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T13:00:42+00:00",
-   "title_ja": "My Chemical Romanceの名盤が20周年",
-   "summary_ja": "My Chemical Romanceのアルバム『The Black Parade』が20周年を迎え、長年待たれていたライブ音源が公開されるなど盛り上がりを見せている。",
-   "category": "再発・記念盤",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "e4930e08d1961f2f",
-   "url": "https://theneedledrop.com/news/pinhead-gunpowder-announce-intimate-show-at-924-gilman-st-in-berkeley",
-   "title_original": "Pinhead Gunpowder announce intimate show at 924 Gilman St. in Berkeley",
-   "source": "The Needle Drop",
-   "image": "https://theneedledrop.com/content/images/2026/10/Pinhead-Gunpowder-promo-September-2024-2.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T11:30:28+00:00",
-   "title_ja": "Pinhead Gunpowderがバークレーの924 Gilman St.で公演を発表",
-   "summary_ja": "Green DayのサイドプロジェクトであるPinhead Gunpowderが、聖地として知られるバークレーのライブハウス924 Gilman St.で親密なライブを開催することを発表した。",
-   "category": "ライブ・ツアー",
-   "band": "Green Day",
-   "artists": [
-    "Pinhead Gunpowder",
-    "Green Day"
-   ],
-   "japan": false,
-   "importance": 3,
    "has_detail": true
   }
  ]
