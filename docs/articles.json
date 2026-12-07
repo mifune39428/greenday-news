@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T05:16:34.114462+09:00",
+ "updated_at": "2026-12-07T16:38:44.224892+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -46,7 +46,6 @@
   "ALT 98.7",
   "All Music Magazine UK",
   "Alternative Press",
-  "Audacy",
   "BLABBERMOUTH.NET",
   "Backseat Mafia",
   "Berkeleyside",
@@ -190,7 +189,6 @@
   "The Arts Shelf",
   "The Big Takeover",
   "The Charge",
-  "The Daily Texan",
   "The Desert Sun",
   "The Hofstra Chronicle",
   "The Honey POP",
@@ -213,7 +211,6 @@
   "Tuko News",
   "UK Festival Guides",
   "Ubisoft",
-  "Ultimate Guitar",
   "V13 Media",
   "VICE",
   "Variety India",
@@ -248,16 +245,23 @@
   "stephanelarue.com",
   "theriffreport.co.uk",
   "upi",
+  "山陽新聞",
   "激ロック",
   "조선일보"
  ],
- "count": 371,
- "detail_count": 276,
+ "count": 368,
+ "detail_count": 274,
  "digest": {
-  "headline": "Fall Out Boyの新情報やGreen Dayの回顧記事などが到着",
+  "headline": "Offspring活動休止やFOBの最新情報などパンク界の動向",
   "points": [
    {
-    "text": "Fall Out Boyは2027年ツアーの格安チケット情報を公開したほか、ビルボードのオルタナティブ・チャートで2位に浮上し、ツアーアートの制作過程も明かした。",
+    "text": "The Offspringのギタリストであるヌードルズが、深刻な健康問題によりライブ活動を一時休止すると発表した。",
+    "ids": [
+     "0d17dc3fc50830ff"
+    ]
+   },
+   {
+    "text": "Fall Out Boyは2027年ツアーの格安チケット情報を公開したほか、ビルボードのチャートで2位を記録し、ツアーアートの制作過程も披露した。",
     "ids": [
      "4b8a56e7fd89be88",
      "5e9c192b9ff71e2c",
@@ -265,30 +269,24 @@
     ]
    },
    {
-    "text": "Green Dayの名盤「American Idiot」がリリースから22年を迎え、現代におけるアルバムの影響や評価を検証する記事が公開された。",
-    "ids": [
-     "e9cbf877784f42c1"
-    ]
-   },
-   {
-    "text": "The Interruptersは新曲「Harboring Vengeance」を発表し、新作アルバムの日本盤CDが発売されることが決定した。",
-    "ids": [
-     "17e9fe00522e0777"
-    ]
-   },
-   {
-    "text": "The Linda Lindasはラジオ局主催のアコースティッククリスマスイベントへの出演や、キャドラドシティでの小規模な単独ライブ開催が報じられた。",
+    "text": "The Linda Lindasがラジオ局主催のアコースティック・クリスマス・イベントに出演が決定し、単独ライブの開催も報じられている。",
     "ids": [
      "1ca8028f3d17575d",
      "08aa9a566700bc5a"
     ]
+   },
+   {
+    "text": "Green DayのアルバムAmerican Idiotがリリースから22年を迎え、批評家が現代における影響や評価を検証している。",
+    "ids": [
+     "e9cbf877784f42c1"
+    ]
    }
   ],
   "days": 3,
-  "from": "2026-12-04T05:16:46.820563+09:00",
-  "generated_at": "2026-12-07T05:17:04.295961+09:00",
+  "from": "2026-12-04T16:38:52.866301+09:00",
+  "generated_at": "2026-12-07T16:38:54.041517+09:00",
   "article_count": 7,
-  "sig": "21d896faac22"
+  "sig": "172922b49d89"
  },
  "items": [
   {
@@ -329,7 +327,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "08aa9a566700bc5a",
@@ -350,6 +348,27 @@
    "japan": false,
    "importance": 3,
    "has_detail": true
+  },
+  {
+   "id": "0d17dc3fc50830ff",
+   "url": "https://www.sanyonews.jp/article/2008964?rct=oricon_music&kw=%E7%A6%8F%25",
+   "title_original": "オフスプリングのギタリスト・ヌードルズ、深刻な健康問題でライブ活動を一時休止「できるだけ早くステージに戻りたい」",
+   "source": "山陽新聞",
+   "image": "https://static.sanyonews.jp/image/article/size1/5/5/1/5/5515bb255d0c2a92ea884b5d452228a0_1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-05T02:17:17+00:00",
+   "title_ja": "The Offspringのヌードルズが健康問題でライブ活動を一時休止",
+   "summary_ja": "The Offspringのギタリストであるヌードルズが深刻な健康問題によりライブ活動を一時休止すると発表し、早期の復帰を望んでいる。",
+   "category": "メンバー・発言",
+   "band": "The Offspring",
+   "artists": [
+    "Noodles",
+    "The Offspring"
+   ],
+   "japan": false,
+   "importance": 4,
+   "detail_tries": 1
   },
   {
    "id": "ea41fec4946f6e02",
@@ -7849,89 +7868,6 @@
    "title_ja": "MCRがハリウッド・ボウルで名盤の世界を完全再現",
    "summary_ja": "My Chemical Romanceがハリウッド・ボウルにて、伝説のコンセプトアルバム『The Black Parade』をライブで鮮烈に蘇らせた公演のレポート。",
    "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "820e4bbe334c9151",
-   "url": "https://www.audacy.com/kroq/news/kroq-playlist-october-19-2026",
-   "title_original": "New music from Justice, The Smashing Pumpkins, and The Linda Lindas is added to the KROQ playlist",
-   "source": "Audacy",
-   "image": "https://www.audacy.com/media-library/justice.jpg?id=68512339&width=1200&height=600&coordinates=0%2C37%2C0%2C38",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-23T00:38:26+00:00",
-   "title_ja": "The Linda Lindasらの楽曲がKROQのプレイリストに追加",
-   "summary_ja": "米ラジオ局KROQのプレイリストに、The Linda Lindasをはじめ、JusticeやThe Smashing Pumpkinsの楽曲が新たに追加されたことが明らかになった。",
-   "category": "新曲・新作",
-   "band": "The Linda Lindas",
-   "artists": [
-    "Justice",
-    "The Smashing Pumpkins",
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "e917fdb831249c5b",
-   "url": "https://thedailytexan.com/2026/10/22/photo-gallery-weezer-at-moody-center",
-   "title_original": "Photo Gallery: Weezer at Moody Center",
-   "source": "The Daily Texan",
-   "image": "https://thedailytexan.com/wp-content/uploads/2026/10/10-18-26_Weezer_AtyannaSiller-8.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T22:57:00+00:00",
-   "title_ja": "WeezerのMoody Center公演を記録したライブ写真ギャラリーが公開",
-   "summary_ja": "Moody Centerにて行われたWeezerのライブパフォーマンスを記録したフォトギャラリーが公開された。ステージ上のメンバーを捉えたライブ写真が多数掲載されている。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "68e5bd52ec29293a",
-   "url": "https://www.ultimate-guitar.com/news/general_music_news/the-offspring-guitarist-noodles-steps-away-from-touring-over-serious-health-issue",
-   "title_original": "The Offspring Guitarist Noodles Steps Away From Touring Over Serious Health Issue",
-   "source": "Ultimate Guitar",
-   "image": "https://www.ultimate-guitar.com/static/article/news/7/189077_0_wide_ver1792708209.jpg@1200",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T22:30:09+00:00",
-   "title_ja": "The OffspringのギタリストNoodles、健康上の理由でツアー休演へ",
-   "summary_ja": "The OffspringのギタリストであるNoodlesが、深刻な健康上の問題を理由にライブツアー活動から一時離脱することが明らかになった。",
-   "category": "メンバー・発言",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring",
-    "Noodles"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "93c4534c12c7e1b2",
-   "url": "https://recklesspress.com/features/my-chemical-romances-the-black-parade-celebrates-20-years-of-an-era-defining-album",
-   "title_original": "My Chemical Romance’s The Black Parade Celebrates 20 Years of an Era Defining Album",
-   "source": "Reckless Press",
-   "image": "https://recklesspress.com/wp-content/uploads/2026/10/img_2887.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-22T22:27:58+00:00",
-   "title_ja": "名盤『The Black Parade』が20周年を記念",
-   "summary_ja": "時代を定義したMy Chemical Romanceのアルバム『The Black Parade』がリリースから20周年を迎えたことを祝う記事。",
-   "category": "再発・記念盤",
    "band": "My Chemical Romance",
    "artists": [
     "My Chemical Romance"
