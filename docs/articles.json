@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T10:45:01.835994+09:00",
+ "updated_at": "2026-12-09T03:00:49.228595+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -101,7 +101,6 @@
   "KarloBag.eu",
   "Kerrang!",
   "LADbible",
-  "LAist",
   "Lambgoat",
   "Las Vegas Review-Journal",
   "Las Vegas Sun",
@@ -121,14 +120,12 @@
   "Men's Journal",
   "Metal Addicts",
   "Metal Insider",
-  "Metalhead Zone",
   "MojaNiderlandia.pl",
   "Music Ally",
   "Music Connection Magazine",
   "Music Feeds",
   "Music-News.com",
   "MusicRadar",
-  "NBC News",
   "NHL.com",
   "NME",
   "NME Japan",
@@ -204,7 +201,6 @@
   "The Scotsman",
   "The State Times",
   "The Straits Times",
-  "TheWrap",
   "Thought Catalog",
   "Tuko News",
   "UK Festival Guides",
@@ -246,17 +242,22 @@
   "매일경제",
   "조선일보"
  ],
- "count": 367,
- "detail_count": 273,
+ "count": 361,
+ "detail_count": 267,
  "digest": {
-  "headline": "Fall Out Boyがチャート躍進とライブを発表",
+  "headline": "Fall Out Boyのチャート首位や最新ライブ情報",
   "points": [
    {
-    "text": "Fall Out Boyの新曲「Aces」がオルタナティブ・エアプレイで1位を獲得し、ビルボードでも好順位を記録して各種チャートのトップに輝いた。",
+    "text": "Fall Out Boyの新曲「Aces」がオルタナティブ・エアプレイで自身2曲目の1位を獲得し、各種チャートのトップに立った。",
     "ids": [
      "789384d0e846a633",
-     "2d452c61461bb251",
-     "5e9c192b9ff71e2c"
+     "2d452c61461bb251"
+    ]
+   },
+   {
+    "text": "ParamoreのボーカリストであるHayley Williamsが、2027年3月1日に韓国で自身初となるソロコンサートを開催する。",
+    "ids": [
+     "3e1a92e88cefed68"
     ]
    },
    {
@@ -266,23 +267,17 @@
     ]
    },
    {
-    "text": "ParamoreのHayley Williamsが2027年3月1日に韓国で初となるソロコンサートを開催する。",
+    "text": "The Linda Lindasが、ラジオ局主催のアコースティック・クリスマス・イベントに出演することが決定した。",
     "ids": [
-     "3e1a92e88cefed68"
-    ]
-   },
-   {
-    "text": "The Offspringのヌードルズが深刻な健康問題によりライブ活動を一時休止すると発表した。",
-    "ids": [
-     "0d17dc3fc50830ff"
+     "1ca8028f3d17575d"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-05T10:45:13.413849+09:00",
-  "generated_at": "2026-12-08T10:45:14.592571+09:00",
-  "article_count": 8,
-  "sig": "0603b281dee1"
+  "from": "2026-12-06T03:00:53.284621+09:00",
+  "generated_at": "2026-12-09T03:02:49.993744+09:00",
+  "article_count": 6,
+  "sig": "870e78759512"
  },
  "items": [
   {
@@ -303,7 +298,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "2d452c61461bb251",
@@ -343,7 +338,7 @@
    ],
    "japan": false,
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "3e1a92e88cefed68",
@@ -7720,131 +7715,6 @@
    "band": "My Chemical Romance",
    "artists": [
     "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "f60660db870f0fad",
-   "url": "https://laist.com/brief/news/los-angeles-activities/linda-lindas-new-album-gotta-get-out",
-   "title_original": "The Linda Lindas",
-   "source": "LAist",
-   "image": "https://scpr.brightspotcdn.com/dims4/default/a270aa6/2147483647/strip/true/crop/4480x2352+0+278/resize/1200x630!/quality/90/?url=http%3A%2F%2Fscpr-brightspot.s3.us-west-2.amazonaws.com%2F04%2F77%2F47db95f14c4da5fd86b7bbae2126%2Fthe-linda-lindas-tour-photo-by-jaxon-whittington.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-24T17:54:00+00:00",
-   "title_ja": "The Linda Lindasの最新情報",
-   "summary_ja": "LAistによるThe Linda Lindasに関する記事の掲載。詳細は本文を参照。",
-   "category": "その他",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 1,
-   "has_detail": true
-  },
-  {
-   "id": "4ef64f0538d1964b",
-   "url": "https://www.nbcnews.com/news/us-news/dallas-cowboys-cheerleaders-seek-legal-action-chemical-romance-rcna605375",
-   "title_original": "Dallas Cowboys Cheerleaders take legal action against My Chemical Romance over onstage costumes",
-   "source": "NBC News",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-10/261024-Dallas-Cowboys-Cheerleaders-ch-0938-50117b.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-24T15:43:25.384000+00:00",
-   "title_ja": "ダラス・カウボーイズのチアリーダーがMCRのステージ衣装で法的措置",
-   "summary_ja": "ダラス・カウボーイズのチアリーダー側が、ステージ衣装をめぐる問題でMy Chemical Romanceに対して法的な行動を起こしました。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "550d1a1cd50806e8",
-   "url": "https://recklesspress.com/news/blink-182-confirm-new-record-deal-as-mark-hoppus-discusses-new-music-and-future-tours",
-   "title_original": "blink-182 Confirm New Record Deal As Mark Hoppus Discusses New Music And Future Tours",
-   "source": "Reckless Press",
-   "image": "https://recklesspress.com/wp-content/uploads/2026/10/img_2704.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-24T13:31:57+00:00",
-   "title_ja": "Blink-182が新レーベル契約と今後の展望を明かす",
-   "summary_ja": "Blink-182が新たなレコード契約を結んだことを確認し、マーク・ホッパスが新曲や今後のツアーについて語っている。",
-   "category": "新曲・新作",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Mark Hoppus"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "3068f9066bb6572d",
-   "url": "https://metalheadzone.com/blink-182-prepping-new-album-with-kick-ass-thrashy-punk-direction-mark-hoppus-reveals",
-   "title_original": "Blink-182 Prepping New Album With \"Kick-Ass, Thrashy\" Punk Direction, Mark Hoppus Reveals",
-   "source": "Metalhead Zone",
-   "image": "https://metalheadzone.com/wp-content/uploads/2026/10/blink-182-posing-together.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-24T11:43:25+00:00",
-   "title_ja": "Blink-182がアグレッシブな新作アルバムを準備中",
-   "summary_ja": "マーク・ホッパスが明かしたところによると、Blink-182はスラッシーで勢いのあるパンク路線を目指して新型アルバムを制作している。",
-   "category": "新曲・新作",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Mark Hoppus"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "2d7c08ee0aaa76b6",
-   "url": "https://ramzine.co.uk/news/graspop-2027-blink-182-parkway-drive-and-faith-no-more",
-   "title_original": "Graspop 2027: blink-182, Parkway Drive and Faith No More",
-   "source": "RAMzine",
-   "image": "https://ramzine.co.uk/wp-content/uploads/2025/10/IMG_1237.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-24T07:19:41+00:00",
-   "title_ja": "blink-182がGraspop 2027のヘッドライナーに決定",
-   "summary_ja": "ベルギーで開催される大型音楽フェス「Graspop Metal Meeting 2027」に、blink-182の出演が発表された。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "blink-182",
-    "Parkway Drive",
-    "Faith No More"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "c7e856ff011b87db",
-   "url": "https://www.thewrap.com/creative-content/music/dallas-cowboys-cheerleaders-legal-action-my-chemical-romance-concert-uniforms",
-   "title_original": "Dallas Cowboys Cheerleaders Take Legal Action Against My Chemical Romance Over Uniforms Worn at Concert",
-   "source": "TheWrap",
-   "image": "https://www.thewrap.com/wp-content/uploads/2026/10/Untitled-design-2026-10-23T204613.337.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-24T03:56:58+00:00",
-   "title_ja": "My Chemical Romanceが法的措置に直面",
-   "summary_ja": "ダラス・カウボーイズのチアリーダーズが、コンサートで着用されたユニフォームをめぐりMy Chemical Romanceに対して法的措置をとった。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance",
-    "Dallas Cowboys Cheerleaders"
    ],
    "japan": false,
    "importance": 3,
