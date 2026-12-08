@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T16:38:44.224892+09:00",
+ "updated_at": "2026-12-08T10:45:01.835994+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -80,7 +80,6 @@
   "Far Out Magazine",
   "Foro3D",
   "GMA Network",
-  "Glide Magazine",
   "Global News",
   "Happy Mag",
   "Hit Channel",
@@ -169,7 +168,6 @@
   "RouteNote",
   "SAYS",
   "SB Nation",
-  "SFGATE",
   "SSBCrack",
   "San Francisco Bay Times",
   "San Francisco Chronicle",
@@ -231,7 +229,6 @@
   "Your Valley",
   "ad-hoc-news.de",
   "amass",
-  "antiMusic",
   "buzzmusic",
   "chorus.fm",
   "completemusicupdate.com",
@@ -239,7 +236,6 @@
   "iHeart",
   "idobi",
   "indienative",
-  "khorasantimes.com",
   "mxdwn Music",
   "niagara-gazette.com",
   "stephanelarue.com",
@@ -247,48 +243,129 @@
   "upi",
   "山陽新聞",
   "激ロック",
+  "매일경제",
   "조선일보"
  ],
- "count": 368,
- "detail_count": 274,
+ "count": 367,
+ "detail_count": 273,
  "digest": {
-  "headline": "Offspring活動休止やFOBの最新情報などパンク界の動向",
+  "headline": "Fall Out Boyがチャート躍進とライブを発表",
   "points": [
    {
-    "text": "The Offspringのギタリストであるヌードルズが、深刻な健康問題によりライブ活動を一時休止すると発表した。",
+    "text": "Fall Out Boyの新曲「Aces」がオルタナティブ・エアプレイで1位を獲得し、ビルボードでも好順位を記録して各種チャートのトップに輝いた。",
+    "ids": [
+     "789384d0e846a633",
+     "2d452c61461bb251",
+     "5e9c192b9ff71e2c"
+    ]
+   },
+   {
+    "text": "Fall Out Boyが7月24日にソルジャー・フィールドにてライブ公演を実施することが発表された。",
+    "ids": [
+     "3e1353ba5c2ded0e"
+    ]
+   },
+   {
+    "text": "ParamoreのHayley Williamsが2027年3月1日に韓国で初となるソロコンサートを開催する。",
+    "ids": [
+     "3e1a92e88cefed68"
+    ]
+   },
+   {
+    "text": "The Offspringのヌードルズが深刻な健康問題によりライブ活動を一時休止すると発表した。",
     "ids": [
      "0d17dc3fc50830ff"
-    ]
-   },
-   {
-    "text": "Fall Out Boyは2027年ツアーの格安チケット情報を公開したほか、ビルボードのチャートで2位を記録し、ツアーアートの制作過程も披露した。",
-    "ids": [
-     "4b8a56e7fd89be88",
-     "5e9c192b9ff71e2c",
-     "ea41fec4946f6e02"
-    ]
-   },
-   {
-    "text": "The Linda Lindasがラジオ局主催のアコースティック・クリスマス・イベントに出演が決定し、単独ライブの開催も報じられている。",
-    "ids": [
-     "1ca8028f3d17575d",
-     "08aa9a566700bc5a"
-    ]
-   },
-   {
-    "text": "Green DayのアルバムAmerican Idiotがリリースから22年を迎え、批評家が現代における影響や評価を検証している。",
-    "ids": [
-     "e9cbf877784f42c1"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-04T16:38:52.866301+09:00",
-  "generated_at": "2026-12-07T16:38:54.041517+09:00",
-  "article_count": 7,
-  "sig": "172922b49d89"
+  "from": "2026-12-05T10:45:13.413849+09:00",
+  "generated_at": "2026-12-08T10:45:14.592571+09:00",
+  "article_count": 8,
+  "sig": "0603b281dee1"
  },
  "items": [
+  {
+   "id": "3e1353ba5c2ded0e",
+   "url": "https://music.mxdwn.com/2026/12/07/chicago/fall-out-boy-at-soldier-field-on-july-24",
+   "title_original": "Fall Out Boy at Soldier Field on July 24",
+   "source": "mxdwn Music",
+   "image": "https://music-b26f.kxcdn.com/wp-content/uploads/2023/07/Fall-Out-Boy-23.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-07T23:54:04+00:00",
+   "title_ja": "Fall Out Boyが7月24日にソルジャー・フィールドで公演を開催",
+   "summary_ja": "Fall Out Boyが7月24日にソルジャー・フィールドにてライブ公演を実施する予定であることが発表された。",
+   "category": "ライブ・ツアー",
+   "band": "Fall Out Boy",
+   "artists": [
+    "Fall Out Boy"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "2d452c61461bb251",
+   "url": "https://chorus.fm/linked/fall-out-boy-top-the-charts-2",
+   "title_original": "Fall Out Boy Top the Charts",
+   "source": "chorus.fm",
+   "image": "https://chorus.fm/wp-content/uploads/2026/11/Fall-Out-Boy-1504x840.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-07T16:08:02+00:00",
+   "title_ja": "Fall Out Boyが各種チャートのトップを獲得",
+   "summary_ja": "Fall Out Boyが音楽チャートのトップに輝き、その高い人気と好調なセールスを改めて証明している。",
+   "category": "チャート・受賞",
+   "band": "Fall Out Boy",
+   "artists": [
+    "Fall Out Boy"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "789384d0e846a633",
+   "url": "https://www.billboard.com/music/chart-beat/fall-out-boy-aces-number-1-alternative-airplay-chart-1236396992",
+   "title_original": "Fall Out Boy Scores Its Second Alternative Airplay No. 1 With ‘Aces’",
+   "source": "Billboard",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-07T14:53:41+00:00",
+   "title_ja": "Fall Out Boyの新曲「Aces」がオルタナティブ・エアプレイで1位を獲得",
+   "summary_ja": "Fall Out Boyの楽曲「Aces」が、オルタナティブ・エアプレイ・チャートにおいて自身2曲目となる第1位を獲得した。",
+   "category": "チャート・受賞",
+   "band": "Fall Out Boy",
+   "artists": [
+    "Fall Out Boy"
+   ],
+   "japan": false,
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "3e1a92e88cefed68",
+   "url": "https://www.mk.co.kr/en/culture/12227981",
+   "title_original": "[Music] Paramore Singer Hayley Williams to Give First Solo Concert in South Korea March 1, 2027",
+   "source": "매일경제",
+   "image": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261207.75b4747a50fb4aaaa23e6a1b20285156_R.png",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-07T07:53:51+00:00",
+   "title_ja": "ParamoreのHayley Williamsが2027年3月に韓国で初のソロ公演",
+   "summary_ja": "ParamoreのボーカリストであるHayley Williamsが、2027年3月1日に韓国で自身初となるソロコンサートを開催する。",
+   "category": "ライブ・ツアー",
+   "band": "Paramore",
+   "artists": [
+    "Hayley Williams",
+    "Paramore"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "5e9c192b9ff71e2c",
    "url": "https://www.ad-hoc-news.de/unterhaltung/musik/fall-out-boy-hit-no-2-on-billboard-alternative-airplay-on-december-5/70650734",
@@ -368,7 +445,7 @@
    ],
    "japan": false,
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "ea41fec4946f6e02",
@@ -7771,109 +7848,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "2ecee84d2382112f",
-   "url": "https://www.antimusic.com/p/26/r1023my_chemical_romance_release_the_black_parade_20th_anniversary_expanded_deluxe_collection.shtml",
-   "title_original": "My Chemical Romance Release 'The Black Parade (20th Anniversary)' Expanded Deluxe Collection",
-   "source": "antiMusic",
-   "image": "https://www.antimusic.com/news/photos/26/10/23/my-chemical-romance.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-23T20:32:44+00:00",
-   "title_ja": "My Chemical Romanceが名盤の20周年記念デラックス盤をリリース",
-   "summary_ja": "My Chemical Romanceが『The Black Parade』の20周年を記念した拡張デラックス・コレクションをリリースした。（119文字）",
-   "category": "再発・記念盤",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "8576f6dba38d9385",
-   "url": "https://khorasantimes.com/?kh=2119009",
-   "title_original": "GREEN DAY FESTIVAL Flyer and MONGOL800, GOING STEADY",
-   "source": "khorasantimes.com",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-23T18:40:17+00:00",
-   "title_ja": "Green Dayのフェス関連フライヤーが公開され話題に",
-   "summary_ja": "Green Dayが出演するフェスに関連して、MONGOL800やGOING STEADYの名前が挙がるフライヤー情報が報じられている。（109文字）",
-   "category": "フェス出演",
-   "band": "Green Day",
-   "artists": [
-    "Green Day",
-    "MONGOL800",
-    "GOING STEADY"
-   ],
-   "japan": false,
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "3184fbd312987b76",
-   "url": "https://glidemagazine.com/331975/twenty-years-later-emo-gets-defined-via-cinematic-storytelling-on-my-chemical-romances-the-black-parade",
-   "title_original": "TWENTY YEARS LATER: Emo Gets Defined Via Cinematic Storytelling On My Chemical Romance's 'The Black Parade'",
-   "source": "Glide Magazine",
-   "image": "https://cdn.glidemagazine.com/wp-content/uploads/2026/10/23105438/NEW_Blackparadecover-e1792767666517.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-23T15:01:48+00:00",
-   "title_ja": "My Chemical Romanceの名盤がエモに与えた影響を振り返る",
-   "summary_ja": "『The Black Parade』がシネマティックなストーリーテリングを通じて、エモというジャンルをどのように定義づけたかを回想する。（120文字）",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "e02c68047a62d563",
-   "url": "https://www.sfgate.com/sf-culture/article/ivy-room-albany-green-day-22463974.php",
-   "title_original": "How Albany's Ivy Room became Green Day frontman's favorite place to play",
-   "source": "SFGATE",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-23T11:04:37+00:00",
-   "title_ja": "Green Dayのフロントマンが語るお気に入りのライブハウス",
-   "summary_ja": "Green DayのフロントマンであるBillie Joe Armstrongが、アルバニーのライブハウス「Ivy Room」を大好きな演奏場所として挙げる理由について迫る。",
-   "category": "メンバー・発言",
-   "band": "Green Day",
-   "artists": [
-    "Green Day",
-    "Billie Joe Armstrong"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "659f6a191b57d877",
-   "url": "https://metaladdicts.com/my-chemical-romance-brings-the-black-parade-to-life-at-the-hollywood-bowl",
-   "title_original": "MY CHEMICAL ROMANCE Brings ‘The Black Parade’ To Life At The Hollywood Bowl",
-   "source": "Metal Addicts",
-   "image": "https://metaladdicts.com/wp-content/uploads/2026/10/My-Chemical-Romance-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-23T07:58:38+00:00",
-   "title_ja": "MCRがハリウッド・ボウルで名盤の世界を完全再現",
-   "summary_ja": "My Chemical Romanceがハリウッド・ボウルにて、伝説のコンセプトアルバム『The Black Parade』をライブで鮮烈に蘇らせた公演のレポート。",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
    "has_detail": true
   }
  ]
