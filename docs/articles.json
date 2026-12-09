@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T03:00:49.228595+09:00",
+ "updated_at": "2026-12-09T19:54:25.693042+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -23,6 +23,7 @@
   "My Chemical Romance",
   "Fall Out Boy",
   "Paramore",
+  "Social Distortion",
   "Dropkick Murphys",
   "Jimmy Eat World",
   "Rise Against",
@@ -65,7 +66,6 @@
   "Clash Magazine",
   "Cleveland Scene",
   "Coachella Valley Independent",
-  "Columbus Navigator",
   "Consequence",
   "Creative Loafing Tampa",
   "Daily Bruin",
@@ -96,6 +96,7 @@
   "Interview Magazine",
   "JamBase",
   "Jambands.com",
+  "KRFO-AM",
   "KSBY News",
   "KSNV",
   "KarloBag.eu",
@@ -126,6 +127,7 @@
   "Music Feeds",
   "Music-News.com",
   "MusicRadar",
+  "MyNewsLA.com",
   "NHL.com",
   "NME",
   "NME Japan",
@@ -242,44 +244,214 @@
   "매일경제",
   "조선일보"
  ],
- "count": 361,
- "detail_count": 267,
+ "count": 366,
+ "detail_count": 269,
  "digest": {
-  "headline": "Fall Out Boyのチャート首位や最新ライブ情報",
+  "headline": "Green Day関連ニュースやFall Out Boyの1位獲得など",
   "points": [
    {
-    "text": "Fall Out Boyの新曲「Aces」がオルタナティブ・エアプレイで自身2曲目の1位を獲得し、各種チャートのトップに立った。",
+    "text": "Green DayのMike Dirntに影響を与えた作品や楽曲テーマに関する記事が登場。",
     "ids": [
-     "789384d0e846a633",
-     "2d452c61461bb251"
+     "520f24c1f993753c",
+     "bb3db27106ff3af9"
     ]
    },
    {
-    "text": "ParamoreのボーカリストであるHayley Williamsが、2027年3月1日に韓国で自身初となるソロコンサートを開催する。",
+    "text": "Fall Out Boyの新曲「Aces」がチャート1位を獲得し7月24日の公演も発表。",
+    "ids": [
+     "789384d0e846a633",
+     "3e1353ba5c2ded0e"
+    ]
+   },
+   {
+    "text": "Social Distortionが2027年のツアー日程や来夏のイギリス・ヨーロッパツアーを発表。",
+    "ids": [
+     "78e666198332e188",
+     "77a70644f4149b5c"
+    ]
+   },
+   {
+    "text": "ParamoreのHayley Williamsが2027年3月1日に韓国で初のソロ公演を開催。",
     "ids": [
      "3e1a92e88cefed68"
     ]
    },
    {
-    "text": "Fall Out Boyが7月24日にソルジャー・フィールドにてライブ公演を実施することが発表された。",
+    "text": "The Offspringが地元カリフォルニア州オレンジ・カウンティの殿堂入りを果たした。",
     "ids": [
-     "3e1353ba5c2ded0e"
-    ]
-   },
-   {
-    "text": "The Linda Lindasが、ラジオ局主催のアコースティック・クリスマス・イベントに出演することが決定した。",
-    "ids": [
-     "1ca8028f3d17575d"
+     "a7297c0765665c0d"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-06T03:00:53.284621+09:00",
-  "generated_at": "2026-12-09T03:02:49.993744+09:00",
-  "article_count": 6,
-  "sig": "870e78759512"
+  "from": "2026-12-06T19:56:25.578995+09:00",
+  "generated_at": "2026-12-09T19:57:49.921662+09:00",
+  "article_count": 14,
+  "sig": "fb1bd288659e"
  },
  "items": [
+  {
+   "id": "520f24c1f993753c",
+   "url": "https://faroutmagazine.co.uk/the-1992-overlooked-album-mike-dirnt-said-shaped-his-entire-identity",
+   "title_original": "The overlooked 1988 punk album that shaped Mike Dirnt’s entire identity",
+   "source": "Far Out Magazine",
+   "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/02/Mike-Dirnt-Musician-Green-Day-2024-Far-Out-Magazine.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-09T04:00:00+00:00",
+   "title_ja": "Green DayのMike Dirntに決定的な影響を与えた1988年のパンク作とは",
+   "summary_ja": "Green DayのベーシストであるMike Dirntの音楽的アイデンティティを形作ったとされる、1988年発表の見過ごされがちなパンクアルバムにスポットを当てた記事。彼に多大な影響を与えた名盤の存在を紹介している。",
+   "category": "メンバー・発言",
+   "band": "Green Day",
+   "artists": [
+    "Mike Dirnt",
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "bb3db27106ff3af9",
+   "url": "https://www.wecb.fm/green-day-american-paranoia",
+   "title_original": "Green Day: American Paranoia",
+   "source": "WECB",
+   "image": "https://www.wecb.fm/wp-content/uploads/2026/12/Green-Day-American-Paranoia.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-09T00:27:11+00:00",
+   "title_ja": "Green Dayの作品に込められた「アメリカの偏執病」というテーマ",
+   "summary_ja": "Green Dayの楽曲や作品群に込められた社会批判やパラノイア（偏執病）というテーマに焦点を当て、バンドが音楽を通じて表現してきたメッセージや時代的背景について考察している。",
+   "category": "その他",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "a7297c0765665c0d",
+   "url": "https://mynewsla.com/orange-county/2026/12/08/orange-county-welcomes-new-inductees-into-hall-of-fame",
+   "title_original": "OC Welcomes The Offspring Into Hall of Fame",
+   "source": "MyNewsLA.com",
+   "image": "https://mynewsla.com/wp-content/uploads/2014/09/MNLA_FilePhotos_OrangeCounty_0030.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-08T23:32:00+00:00",
+   "title_ja": "The Offspringが地元オレンジ・カウンティの殿堂入りを果たす",
+   "summary_ja": "The Offspringが、地元であるカリフォルニア州オレンジ・カウンティの殿堂入りを果たした。長年にわたる音楽活動と地域への貢献が高く評価されての栄誉となった。",
+   "category": "チャート・受賞",
+   "band": "The Offspring",
+   "artists": [
+    "The Offspring"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "78e666198332e188",
+   "url": "https://krforadio.com/ixp/295/p/social-distortion-tour-dates-2027",
+   "title_original": "Social Distortion Announces New 2027 Tour Dates",
+   "source": "KRFO-AM",
+   "image": "https://townsquare.media/site/295/files/2026/12/attachment-socialdistortion-gettyimages-2251886313.jpg?w=1200&q=75&format=natural",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-08T19:38:43+00:00",
+   "title_ja": "Social Distortionが2027年の新たなツアー日程を発表",
+   "summary_ja": "パンクロックバンドのSocial Distortionが、2027年に実施する新たなツアー日程を発表した。精力的なライブ活動を続ける彼らの今後のスケジュールに注目が集まっている。",
+   "category": "ライブ・ツアー",
+   "band": "Social Distortion",
+   "artists": [
+    "Social Distortion"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "791991d0bf428515",
+   "url": "https://www.newsbreak.com/vinyl-and-velvet-360353237/5056290976230-blink-182-and-nixon-launch-a-silver-version-of-their-take-off-your-pants-and-jacket-chronograph-for-275-after-the-black-edition-sold-out-incredibly-quickly",
+   "title_original": "Blink-182 And Nixon Launch A Silver Version Of Their Take Off Your Pants And Jacket Chronograph For $275 After The Black Edition Sold Out Incredibly Quickly",
+   "source": "NewsBreak: Local News & Alerts",
+   "image": "https://img.particlenews.com/img/id/3fSA6H_1Hsq0ICI00",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-08T19:09:00+00:00",
+   "title_ja": "Blink-182とNixonのコラボ腕時計に新色シルバーが登場",
+   "summary_ja": "Blink-182と時計ブランドNixonによる名盤『Take Off Your Pants And Jacket』のコラボ腕時計に新色のシルバーが登場。ブラックモデルの即完売を受け、275ドルで新たに発売された。",
+   "category": "その他",
+   "band": "Blink-182",
+   "artists": [
+    "Blink-182",
+    "Nixon"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "ba8b5c886b55fca0",
+   "url": "https://xpressmag.com.au/review-rise-against-at-red-hill-auditorium",
+   "title_original": "Review: Rise Against at Red Hill Auditorium",
+   "source": "X-Press Magazine",
+   "image": "https://xpressmag.com.au/wp-content/uploads/2026/12/3-Rise-Against-28-1.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-08T08:49:47+00:00",
+   "title_ja": "Rise Againstのレッド・ヒル・オーディトリアム公演ライブレビュー",
+   "summary_ja": "レッド・ヒル・オーディトリアムで開催されたRise Againstのライブパフォーマンスを記録したレビュー記事。会場を盛り上げた彼らのエネルギッシュなステージの模様が綴られている。",
+   "category": "ライブ・ツアー",
+   "band": "Rise Against",
+   "artists": [
+    "Rise Against"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "add2150c7366cf6a",
+   "url": "https://www.imdb.com/title/tt1239310/mediaindex",
+   "title_original": "My Chemical Romance: The Black Parade Is Dead! (Video 2008) - Photos",
+   "source": "IMDb",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-08T05:10:01+00:00",
+   "title_ja": "My Chemical Romance『The Black Parade Is Dead!』写真公開",
+   "summary_ja": "My Chemical Romanceが2008年に発表したライブ映像作品『The Black Parade Is Dead!』に関連する写真スチールが公開中。当時の圧巻のライブパフォーマンスを振り返ることができる内容となっている。",
+   "category": "映像・映画・書籍",
+   "band": "My Chemical Romance",
+   "artists": [
+    "My Chemical Romance"
+   ],
+   "japan": false,
+   "importance": 1,
+   "detail_tries": 1
+  },
+  {
+   "id": "77a70644f4149b5c",
+   "url": "https://www.kerrang.com/social-distortion-announce-uk-and-european-tour-for-next-summer",
+   "title_original": "Social Distortion announce UK and European tour for next summer",
+   "source": "Kerrang!",
+   "image": "https://transforms.kerrang.com/production/images/Social-Distortion-March-2026-promo-credit-Jonathan-Weiner.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1796732642&s=ec9aa90ddda6d94b4db864b06c9a008c",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-08T00:00:00+00:00",
+   "title_ja": "Social Distortionが来夏のイギリス＆ヨーロッパツアーを発表",
+   "summary_ja": "Social Distortionが、来年の夏にイギリスおよびヨーロッパを巡るツアーを開催することを発表した。ヨーロッパ各地のファンに向けて熱狂のステージが届けられる予定だ。",
+   "category": "ライブ・ツアー",
+   "band": "Social Distortion",
+   "artists": [
+    "Social Distortion"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "3e1353ba5c2ded0e",
    "url": "https://music.mxdwn.com/2026/12/07/chicago/fall-out-boy-at-soldier-field-on-july-24",
@@ -339,6 +511,26 @@
    "japan": false,
    "importance": 4,
    "detail_tries": 2
+  },
+  {
+   "id": "c018f2d145ee7ce5",
+   "url": "https://karlobag.eu/en/music/bad-religion-add-three-german-headline-shows-in-june-2027-with-dates-in-hanover-cenoi",
+   "title_original": "Bad Religion announce three German shows for June 2027",
+   "source": "KarloBag.eu",
+   "image": "https://karlobag.eu/images/upload/u6szr.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-07T12:14:34+00:00",
+   "title_ja": "Bad Religionが2027年6月にドイツで3公演を開催決定",
+   "summary_ja": "Bad Religionが2027年6月にドイツで3公演を行うライブ日程を発表した。来年夏に実施されるドイツでのパフォーマンスに地元のパンクロックファンから期待が寄せられている。",
+   "category": "ライブ・ツアー",
+   "band": "Bad Religion",
+   "artists": [
+    "Bad Religion"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "3e1a92e88cefed68",
@@ -7636,88 +7828,6 @@
    ],
    "japan": false,
    "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "3bc8ccec3cbda818",
-   "url": "https://www.ad-hoc-news.de/unterhaltung/musik/blink-182-were-named-sonic-temple-headliners-in-columbus-on-22-october/70408205",
-   "title_original": "Blink-182 were named Sonic Temple headliners in Columbus on 22 October",
-   "source": "ad-hoc-news.de",
-   "image": "https://mdb.ad-hoc-news.de/bild/bild-2403761_1920_1080.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-25T08:33:14+00:00",
-   "title_ja": "Blink-182、米フェス「Sonic Temple」のヘッドライナーに決定",
-   "summary_ja": "Blink-182が、米オハイオ州コロンバスで開催されるフェスティバル「Sonic Temple」のヘッドライナーを務めることが決定した。10月22日に出演が発表されている。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "befd1acfdbd1b8d2",
-   "url": "https://www.columbusnavigator.com/sonic-temple-2027",
-   "title_original": "Blink-182, Iron Maiden, Falling In Reverse And Korn Lead The Sonic Temple 2027 Lineup",
-   "source": "Columbus Navigator",
-   "image": "https://www.columbusnavigator.com/wp-content/uploads/2026/10/sonic-temple-2027-featured.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-25T07:59:51+00:00",
-   "title_ja": "Sonic Temple 2027の出演者が発表、Blink-182らがヘッドライナー",
-   "summary_ja": "2027年開催のSonic Templeフェスティバルにおいて、Blink-182、Iron Maiden、Kornらがヘッドライナーを務めることが発表された。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Iron Maiden",
-    "Korn"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "3adfde32ed998a5b",
-   "url": "https://www.wecb.fm/my-chemical-romance-releases-someone-out-there-loves-you",
-   "title_original": "My Chemical Romance releases “Someone Out There Loves You”",
-   "source": "WECB",
-   "image": "https://www.wecb.fm/wp-content/uploads/2026/10/My-Chemical-Romance-releases-Someone-Out-There-Loves-You.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-25T02:27:14+00:00",
-   "title_ja": "My Chemical Romanceが新曲「Someone Out There Loves You」を発表",
-   "summary_ja": "My Chemical Romanceが新曲「Someone Out There Loves You」をリリースした。話題の新曲発表としてファンの間で大きな注目を集めている。",
-   "category": "新曲・新作",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "0207d0846ff7be9f",
-   "url": "https://www.theprp.com/2026/10/24/news/my-chemical-romance-hit-with-legal-action-over-recent-onstage-depictions-of-dallas-cowboys-cheerleaders",
-   "title_original": "My Chemical Romance Hit With Legal Action Over Recent Onstage Depictions Of Dallas Cowboys Cheerleaders",
-   "source": "The PRP",
-   "image": "https://www.theprp.com/app/uploads/2026/10/mcrdallas-1200x675.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-24T19:05:24+00:00",
-   "title_ja": "MCR、近年のステージ演出で法的措置を受ける",
-   "summary_ja": "My Chemical Romanceが最近のライブで行った、ダラス・カウボーイズ・チアリーダーズに似せた演出に関して法的措置を受けていることが伝えられた。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
    "has_detail": true
   }
  ]
