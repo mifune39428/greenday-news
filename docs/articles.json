@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T11:46:49.719767+09:00",
+ "updated_at": "2026-12-11T07:19:18.235319+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -56,6 +56,7 @@
   "Bloomberg Law News",
   "Blu-ray.com",
   "Blunt Magazine",
+  "Bored Panda",
   "Boston's ROCK 92.9",
   "Britannica",
   "CDJournal.com",
@@ -65,7 +66,6 @@
   "Chaoszine",
   "Cincinnati Enquirer",
   "Clash Magazine",
-  "Cleveland Scene",
   "Coachella Valley Independent",
   "Consequence",
   "Creative Loafing Tampa",
@@ -79,7 +79,6 @@
   "Far Out Magazine",
   "Foro3D",
   "GMA Network",
-  "Global News",
   "Happy Mag",
   "Hit Channel",
   "Hockey.com",
@@ -122,6 +121,7 @@
   "Music Ally",
   "Music Connection Magazine",
   "Music Feeds",
+  "Music and Gigs",
   "Music-News.com",
   "MusicRadar",
   "MyNewsLA.com",
@@ -163,7 +163,6 @@
   "Rolling Stone Australia",
   "RouteNote",
   "SAYS",
-  "SB Nation",
   "SSBCrack",
   "San Francisco Bay Times",
   "San Francisco Chronicle",
@@ -236,47 +235,111 @@
   "theriffreport.co.uk",
   "upi",
   "山陽新聞",
+  "映画.com",
   "激ロック",
   "매일경제",
   "조선일보"
  ],
- "count": 360,
- "detail_count": 262,
+ "count": 358,
+ "detail_count": 260,
  "digest": {
-  "headline": "Green Day最新情報：メンバー活動と作品テーマ",
+  "headline": "Green Dayの最新情報やバンドたちの動向まとめ",
   "points": [
    {
-    "text": "Tré CoolがThe Chin Chinsのデビューアルバムに参加したことが明らかに。",
+    "text": "Green DayのTré Coolが54歳の誕生日を迎え、The Chin Chinsの新作アルバムにも参加した。",
     "ids": [
-     "88bd0e45bcf577ed"
-    ]
-   },
-   {
-    "text": "Tré Coolが54歳の誕生日を迎え、バンドでの功績が称えられた。",
-    "ids": [
+     "88bd0e45bcf577ed",
      "3e826b28bbf983b6"
     ]
    },
    {
-    "text": "Mike Dirntに影響を与えた1988年のパンクアルバムを特集。",
+    "text": "Blink-182がイギリスのDownload Festival 2027に初出演することが発表された。",
     "ids": [
-     "520f24c1f993753c"
+     "4994175b9d90f32d"
     ]
    },
    {
-    "text": "Green Dayの楽曲に込められた「アメリカの偏執病」テーマを考察。",
+    "text": "Social Distortionが2027年の新たなツアー日程やイギリス・ヨーロッパツアーを発表した。",
     "ids": [
-     "bb3db27106ff3af9"
+     "78e666198332e188",
+     "77a70644f4149b5c"
+    ]
+   },
+   {
+    "text": "The Offspringが「Want You Bad」のリリックビデオを公開し、地元オレンジ・カウンティの殿堂入りを果たした。",
+    "ids": [
+     "d1fa9b2c590e23fc",
+     "a7297c0765665c0d"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-07T11:46:57.798031+09:00",
-  "generated_at": "2026-12-10T11:47:02.676559+09:00",
-  "article_count": 16,
-  "sig": "fe8289f380ff"
+  "from": "2026-12-08T07:19:41.658175+09:00",
+  "generated_at": "2026-12-11T07:19:44.765773+09:00",
+  "article_count": 15,
+  "sig": "ac5dde4522b7"
  },
  "items": [
+  {
+   "id": "1201a10bf1646c68",
+   "url": "https://www.radiorock.com.br/en/news/blink-182-madtv-2001-leave-it-to-beaver-parody",
+   "title_original": "blink-182 on MADtv in 2001",
+   "source": "89 A Rádio Rock",
+   "image": "https://www.radiorock.com.br/api/media/file/blink-182-uss-memphis-2003-denny-lester-capa-1600x900.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-10T18:26:34.172000+00:00",
+   "title_ja": "2001年当時のMADtvに出演したblink-182の映像",
+   "summary_ja": "2001年にblink-182がテレビ番組『MADtv』に出演した際の映像にスポットライトが当てられている。",
+   "category": "映像・映画・書籍",
+   "band": "Blink-182",
+   "artists": [
+    "Blink-182"
+   ],
+   "japan": false,
+   "importance": 1,
+   "has_detail": true
+  },
+  {
+   "id": "d1fa9b2c590e23fc",
+   "url": "https://gekirock.com/news/2026/12/the_offspring_want_you_bad_lyric_video.php",
+   "title_original": "THE OFFSPRING、「Want You Bad」ライヴ映像使用したリリック・ビデオ公開！",
+   "source": "激ロック",
+   "image": "https://gekirock.com/news/2026/12/10/images/Want%20You%20Bad.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-10T10:20:00+00:00",
+   "title_ja": "The Offspringが「Want You Bad」のリリックビデオを公開",
+   "summary_ja": "The Offspringが、「Want You Bad」のライブ映像を使用した新しいリリックビデオを公開した。おなじみの楽曲の勢いそのままに、ライブの熱気を感じられる映像に仕上がっている。",
+   "category": "新曲・新作",
+   "band": "The Offspring",
+   "artists": [
+    "The Offspring"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "4994175b9d90f32d",
+   "url": "https://musicandgigs.com/gig-guide/download-festival-2027-line-up-headliners-tickets",
+   "title_original": "Download Festival 2027: blink-182 Finally Make Their Debut",
+   "source": "Music and Gigs",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-10T08:54:07+00:00",
+   "title_ja": "Blink-182がイギリスの大型フェスに出演決定",
+   "summary_ja": "Blink-182が、イギリスで開催されるDownload Festival 2027に初出演することが発表された。長年のキャリアを経ての待望のステージに、多くのファンから期待が寄せられている。",
+   "category": "フェス出演",
+   "band": "Blink-182",
+   "artists": [
+    "Blink-182"
+   ],
+   "japan": false,
+   "importance": 4,
+   "detail_tries": 1
+  },
   {
    "id": "88bd0e45bcf577ed",
    "url": "https://www.thatericalper.com/2026/12/09/green-days-tre-cool-joins-the-chin-chins-for-a-rockabilly-fueled-debut-album-with-plenty-of-punk-attitude",
@@ -421,6 +484,27 @@
    "has_detail": true
   },
   {
+   "id": "69e6cb040aac6aef",
+   "url": "https://www.boredpanda.com/paramore-singer-hayley-williams-free-bleeding-stage-period-underwear",
+   "title_original": "Paramore Singer Hayley Williams Faces Fierce Backlash After ‘Free Bleeding’ On Stage: “What Is Wrong With You”",
+   "source": "Bored Panda",
+   "image": "https://static.boredpanda.com/blog/wp-content/uploads/2026/12/6b1828e1b88d5_collage-facebook.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-08T15:56:38+00:00",
+   "title_ja": "ParamoreのHayley Williamsがライブでのパフォーマンスで批判を受ける",
+   "summary_ja": "ParamoreのフロントウーマンであるHayley Williamsが、ステージ上での特定のパフォーマンスをめぐって激しい非難を浴びている。SNSやファンの間で大きな議論に発展している。",
+   "category": "メンバー・発言",
+   "band": "Paramore",
+   "artists": [
+    "Hayley Williams",
+    "Paramore"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
    "id": "ba8b5c886b55fca0",
    "url": "https://xpressmag.com.au/review-rise-against-at-red-hill-auditorium",
    "title_original": "Review: Rise Against at Red Hill Auditorium",
@@ -518,7 +602,7 @@
    ],
    "japan": false,
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "2d452c61461bb251",
@@ -761,6 +845,26 @@
    "japan": true,
    "importance": 3,
    "detail_tries": 2
+  },
+  {
+   "id": "78c22af651a1afa1",
+   "url": "https://eiga.com/movie/107002/review/07287866",
+   "title_original": "「たまにはメロコア。」 NOFX：40 Years of Fuckin’ Up トミーさんの映画レビュー（感想・評価）",
+   "source": "映画.com",
+   "image": "https://media.eiga.com/images/movie/107002/photo/baba1ef2e55f0ada.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-04T00:00:00+00:00",
+   "title_ja": "NOFXのドキュメンタリー映画のレビューと評価",
+   "summary_ja": "NOFXの軌跡を追ったドキュメンタリー映画『NOFX：40 Years of Fuckin’ Up』に関するレビューと映画の感想が語られている。長年シーンを牽引してきたバンドの歴史を振り返る内容となっている。",
+   "category": "映像・映画・書籍",
+   "band": "NOFX",
+   "artists": [
+    "NOFX"
+   ],
+   "japan": false,
+   "importance": 2,
+   "detail_tries": 1
   },
   {
    "id": "cd259726f6cbd5da",
@@ -7546,151 +7650,6 @@
    "band": "Green Day",
    "artists": [
     "Pinhead Gunpowder"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "9aca4edde438331f",
-   "url": "https://www.imdb.com/it/news/ni49118720",
-   "title_original": "Yale Rep Announces 2013-14 Season, Including Billie Joe Armstrong's Much Ado About Nothing Musical",
-   "source": "IMDb",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-26T19:27:37+00:00",
-   "title_ja": "イェール・レプがBillie Joe参加のミュージカルを発表",
-   "summary_ja": "イェール・レプが2013-14年シーズンを発表し、Billie Joe Armstrongが参加する「から騒ぎ」のミュージカルが含まれている。",
-   "category": "映像・映画・書籍",
-   "band": "Green Day",
-   "artists": [
-    "Billie Joe Armstrong"
-   ],
-   "japan": false,
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "acca1973eecff3c8",
-   "url": "https://globalnews.ca/news/12121497/my-chemical-romance-faces-legal-action-dallas-cowboys-cheerleaders-pro-silver-star",
-   "title_original": "My Chemical Romance faces legal action over Dallas Cowboys Cheerleaders stunt",
-   "source": "Global News",
-   "image": "https://globalnews.ca/wp-content/uploads/2026/10/my-chemical-romance-dallas-cowboys-cheerleaders-lawsuit.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-26T19:14:04+00:00",
-   "title_ja": "MCR、ダラスのチアリーダー関連の演出で法的手続きに直面",
-   "summary_ja": "My Chemical Romanceがダラス・カウボーイズ・チアリーダーに関する演出を理由に法的措置を受けている。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "c9e64c554e5237ad",
-   "url": "https://www.sbnation.com/nfl/1133829/dallas-cowboys-cheerleaders-sue-my-chemical-romance",
-   "title_original": "Dallas Cowboys cheerleaders sue My Chemical Romance over brand infringement",
-   "source": "SB Nation",
-   "image": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/10/Screenshot-2026-10-26-at-2.16.05-PM.png?quality=90&strip=all&crop=0%2C0.12362822265833%2C100%2C99.752743554683&w=1200",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-26T18:56:04+00:00",
-   "title_ja": "ダラスのチアリーダーがMCRを商標侵害で提訴",
-   "summary_ja": "ダラス・カウボーイズのチアリーダーたちが、ブランドの商標権を侵害されたとしてMy Chemical Romanceを提訴した。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "622f15545c9d624a",
-   "url": "https://www.kerrang.com/film-review-nofx-40-years-of-fuckin-up",
-   "title_original": "Film review: NOFX: 40 Years Of Fuckin’ Up",
-   "source": "Kerrang!",
-   "image": "https://transforms.kerrang.com/production/images/2026/10/nofx-movie-header-2026.png?w=1200&h=630&q=82&auto=format&fit=crop&dm=1793030010&s=42c0a2d6d0c9842699920f835dce76f2",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-26T15:56:00+00:00",
-   "title_ja": "ドキュメンタリー映画『NOFX: 40 Years Of Fuckin’ Up』のレビュー",
-   "summary_ja": "40年の歴史を持つNOFXの軌跡を描いたドキュメンタリー映画『NOFX: 40 Years Of Fuckin’ Up』の内容を振り返るレビュー記事。",
-   "category": "映像・映画・書籍",
-   "band": "NOFX",
-   "artists": [
-    "NOFX"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "08f0f678182f54ea",
-   "url": "https://www.bigcountrynewsconnection.com/blink-182-korn-iron-maiden-falling-in-reverse-to-headline-sonic-temple-2027",
-   "title_original": "Blink-182, Korn, Iron Maiden, Falling in Reverse to headline Sonic Temple 2027",
-   "source": "Big Country News |",
-   "image": "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/2801/2026/10/26083014/shutterstock_2366628355-1337989.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-26T15:30:14+00:00",
-   "title_ja": "Sonic Temple 2027のヘッドライナーが発表",
-   "summary_ja": "Blink-182やKornらが、2027年に開催されるフェス「Sonic Temple」のヘッドライナーを務めることが発表された。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Korn",
-    "Iron Maiden",
-    "Falling in Reverse"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "b7f14c179a16398f",
-   "url": "https://chorus.fm/linked/mark-hoppus-talks-bass-and-blink-182",
-   "title_original": "Mark Hoppus Talks Bass and Blink-182",
-   "source": "chorus.fm",
-   "image": "https://chorus.fm/wp-content/uploads/2017/03/mark-hoppus.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-26T15:16:56+00:00",
-   "title_ja": "Mark HoppusがベースとBlink-182について語る",
-   "summary_ja": "Blink-182のMark Hoppusがインタビューに応じ、自身のベースプレイやバンドの活動について語っている。",
-   "category": "メンバー・発言",
-   "band": "Blink-182",
-   "artists": [
-    "Mark Hoppus",
-    "Blink-182"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "60f0c9a08598ec8f",
-   "url": "https://www.clevescene.com/music/music-news/photos-dropkick-murphys-rally-around-brian-poindexter-in-brook-park",
-   "title_original": "Photos: Dropkick Murphys Rally Around Brian Poindexter in Brook Park",
-   "source": "Cleveland Scene",
-   "image": "https://www.clevescene.com/wp-content/uploads/2026/10/BML_Photography_263977_RT_Working-Class-Rally_UAW-Hall_Brookpark_10_23_2026_LR-scaled.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-26T14:37:19+00:00",
-   "title_ja": "Dropkick Murphysのブルックパーク公演ライブ写真",
-   "summary_ja": "ブルックパークにてBrian Poindexterを囲んで開催されたDropkick Murphysのライブの様子を捉えた写真が公開された。",
-   "category": "ライブ・ツアー",
-   "band": "Dropkick Murphys",
-   "artists": [
-    "Dropkick Murphys",
-    "Brian Poindexter"
    ],
    "japan": false,
    "importance": 3,
