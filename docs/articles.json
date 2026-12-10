@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T19:54:25.693042+09:00",
+ "updated_at": "2026-12-10T11:46:49.719767+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -38,6 +38,7 @@
   "100% ROCK MAGAZINE",
   "102.9 WMGK",
   "24Hip-Hop",
+  "89 A Rádio Rock",
   "95.7 BEN FM",
   "95.9 The RAT",
   "96.3 KKLZ",
@@ -68,10 +69,8 @@
   "Coachella Valley Independent",
   "Consequence",
   "Creative Loafing Tampa",
-  "Daily Bruin",
   "Daily Tribune",
   "Dallas News",
-  "Diffuser.fm",
   "Distorted Sound Magazine -",
   "Entertainment Focus",
   "Exclaim!",
@@ -101,12 +100,10 @@
   "KSNV",
   "KarloBag.eu",
   "Kerrang!",
-  "LADbible",
   "Lambgoat",
   "Las Vegas Review-Journal",
   "Las Vegas Sun",
   "Law Commentary",
-  "Los Angeles Daily News",
   "Loud Hailer Magazine",
   "Louder",
   "Loudwire",
@@ -203,7 +200,6 @@
   "The Scotsman",
   "The State Times",
   "The Straits Times",
-  "Thought Catalog",
   "Tuko News",
   "UK Festival Guides",
   "Ubisoft",
@@ -244,52 +240,84 @@
   "매일경제",
   "조선일보"
  ],
- "count": 366,
- "detail_count": 269,
+ "count": 360,
+ "detail_count": 262,
  "digest": {
-  "headline": "Green Day関連ニュースやFall Out Boyの1位獲得など",
+  "headline": "Green Day最新情報：メンバー活動と作品テーマ",
   "points": [
    {
-    "text": "Green DayのMike Dirntに影響を与えた作品や楽曲テーマに関する記事が登場。",
+    "text": "Tré CoolがThe Chin Chinsのデビューアルバムに参加したことが明らかに。",
     "ids": [
-     "520f24c1f993753c",
+     "88bd0e45bcf577ed"
+    ]
+   },
+   {
+    "text": "Tré Coolが54歳の誕生日を迎え、バンドでの功績が称えられた。",
+    "ids": [
+     "3e826b28bbf983b6"
+    ]
+   },
+   {
+    "text": "Mike Dirntに影響を与えた1988年のパンクアルバムを特集。",
+    "ids": [
+     "520f24c1f993753c"
+    ]
+   },
+   {
+    "text": "Green Dayの楽曲に込められた「アメリカの偏執病」テーマを考察。",
+    "ids": [
      "bb3db27106ff3af9"
-    ]
-   },
-   {
-    "text": "Fall Out Boyの新曲「Aces」がチャート1位を獲得し7月24日の公演も発表。",
-    "ids": [
-     "789384d0e846a633",
-     "3e1353ba5c2ded0e"
-    ]
-   },
-   {
-    "text": "Social Distortionが2027年のツアー日程や来夏のイギリス・ヨーロッパツアーを発表。",
-    "ids": [
-     "78e666198332e188",
-     "77a70644f4149b5c"
-    ]
-   },
-   {
-    "text": "ParamoreのHayley Williamsが2027年3月1日に韓国で初のソロ公演を開催。",
-    "ids": [
-     "3e1a92e88cefed68"
-    ]
-   },
-   {
-    "text": "The Offspringが地元カリフォルニア州オレンジ・カウンティの殿堂入りを果たした。",
-    "ids": [
-     "a7297c0765665c0d"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-06T19:56:25.578995+09:00",
-  "generated_at": "2026-12-09T19:57:49.921662+09:00",
-  "article_count": 14,
-  "sig": "fb1bd288659e"
+  "from": "2026-12-07T11:46:57.798031+09:00",
+  "generated_at": "2026-12-10T11:47:02.676559+09:00",
+  "article_count": 16,
+  "sig": "fe8289f380ff"
  },
  "items": [
+  {
+   "id": "88bd0e45bcf577ed",
+   "url": "https://www.thatericalper.com/2026/12/09/green-days-tre-cool-joins-the-chin-chins-for-a-rockabilly-fueled-debut-album-with-plenty-of-punk-attitude",
+   "title_original": "Green Day’s Tré Cool Joins The Chin Chins for a Rockabilly-Fueled Debut Album With Plenty of Punk Attitude",
+   "source": "That Eric Alper",
+   "image": "https://www.thatericalper.com/wp-content/uploads/2026/12/download-2026-12-09T171625.545.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-09T22:17:07+00:00",
+   "title_ja": "Tré CoolがThe Chin Chinsの新作に参加",
+   "summary_ja": "Green DayのTré Coolが、ロカビリーとパンクの精神を融合させたThe Chin Chinsのデビューアルバムに参加したことが明らかになった。",
+   "category": "新曲・新作",
+   "band": "Green Day",
+   "artists": [
+    "Tré Cool",
+    "The Chin Chins"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "3e826b28bbf983b6",
+   "url": "https://www.radiorock.com.br/en/news/tre-cool-turns-54-green-day-drummer",
+   "title_original": "Tré Cool turns 54: the drummer behind Green Day's beat",
+   "source": "89 A Rádio Rock",
+   "image": "https://www.radiorock.com.br/api/media/file/tre-cool-green-day-isle-of-wight-2024-raph-ph-1600x900.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-09T13:21:45.114000+00:00",
+   "title_ja": "Green DayのTré Coolが54歳の誕生日を迎える",
+   "summary_ja": "Green Dayの屋台骨を支えるドラマー、Tré Coolが54歳の誕生日を迎え、そのこれまでの足跡やバンドでの功績が称えられている。",
+   "category": "メンバー・発言",
+   "band": "Green Day",
+   "artists": [
+    "Tré Cool"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
   {
    "id": "520f24c1f993753c",
    "url": "https://faroutmagazine.co.uk/the-1992-overlooked-album-mike-dirnt-said-shaped-his-entire-identity",
@@ -430,7 +458,7 @@
    ],
    "japan": false,
    "importance": 1,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "77a70644f4149b5c",
@@ -450,7 +478,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "3e1353ba5c2ded0e",
@@ -471,6 +499,26 @@
    "japan": false,
    "importance": 3,
    "detail_tries": 2
+  },
+  {
+   "id": "2901c658e3fde931",
+   "url": "https://parade.com/news/hayley-williams-sparks-debate-after-fans-question-whether-she-was-free-bleeding-during-paramore-concert",
+   "title_original": "Hayley Williams Sparks Debate After Fans Question Whether She Was 'Free Bleeding' During Paramore Concert",
+   "source": "Parade Magazine",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-07T20:32:25+00:00",
+   "title_ja": "Paramoreのライブ中の衣装をめぐる議論",
+   "summary_ja": "Paramoreのコンサートにおいて、Hayley Williamsのステージ衣装やパフォーマンスを巡ってファンの間で様々な議論が巻き起こっている。",
+   "category": "ライブ・ツアー",
+   "band": "Paramore",
+   "artists": [
+    "Hayley Williams"
+   ],
+   "japan": false,
+   "importance": 2,
+   "detail_tries": 1
   },
   {
    "id": "2d452c61461bb251",
@@ -530,7 +578,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "3e1a92e88cefed68",
@@ -7646,188 +7694,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "bc310dd9bb123109",
-   "url": "https://dailybruin.com/2026/10/25/concert-review-weezer-leans-into-its-classics-at-sold-out-crypto-com-arena-to-close-the-gathering-tour",
-   "title_original": "Concert Review: Weezer leans into its classics at sold-out Crypto.com Arena to close 'The Gathering' tour",
-   "source": "Daily Bruin",
-   "image": "https://wp.dailybruin.com/images/2026/10/ae.weezerconcertreview.SF_.A.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-26T01:28:30+00:00",
-   "title_ja": "Weezerがツアーファイナルで名曲の数々を披露したライブの模様",
-   "summary_ja": "満員のCrypto.com Arenaで行われた「The Gathering」ツアーの最終公演にて、Weezerが往年の名曲を中心に据えたセットリストで観客を魅了した。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "ca16acfb6a595443",
-   "url": "https://faroutmagazine.co.uk/the-legendary-1970-concert-billie-joe-armstrong-would-go-back-in-time-to-see",
-   "title_original": "The legendary 1970 concert Billie Joe Armstrong would go back in time to see: “Poetry in motion”",
-   "source": "Far Out Magazine",
-   "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/06/Billie-Joe-Armstrong-Musician-Green-Day-2013-Far-Out-Magazine.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-26T00:45:00+00:00",
-   "title_ja": "Billie Joe Armstrongがタイムマシンで行きたいと語る1970年の伝説的ライブ",
-   "summary_ja": "Green DayのBillie Joe Armstrongが、過去のタイムマシンで行ってみたい伝説的な1970年のコンサートについて語り、そのステージを絶賛している。",
-   "category": "メンバー・発言",
-   "band": "Green Day",
-   "artists": [
-    "Billie Joe Armstrong"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "94e9ea79eb097018",
-   "url": "https://www.ladbible.com/entertainment/music/dallas-cowboys-cheerleaders-legal-action-against-my-chemical-romance-063739-20261026",
-   "title_original": "Dallas Cowboys Cheerleaders owner takes legal action against My Chemical Romance over lookalike uniforms",
-   "source": "LADbible",
-   "image": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltcd74acc1d0a99f3a/blt359e0905da4f67c2/6adea098bd2d6263029360ee/dallas-cowboy-cheerleaders.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-26T00:42:51.243000+00:00",
-   "title_ja": "ダラス・カウボーイズ・チアリーダーズ側がMCRを提訴",
-   "summary_ja": "ダラス・カウボーイズ・チアリーダーズのオーナーが、My Chemical Romanceのステージ衣装が酷似しているとして法的措置に踏み切った。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "90acdeb88f59fd25",
-   "url": "https://www.officialcharts.com/chart-news/my-chemical-romance-the-black-parade-number-1-album-update",
-   "title_original": "My Chemical Romance look to earn first-ever Number 1 album with The Black Parade following 20th anniversary reissue",
-   "source": "Official Charts",
-   "image": "https://backstage.officialcharts.com/sites/default/files/2026-10/my-chemical-romance-the-black-parade-number-1-album-update.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-26T00:00:00+00:00",
-   "title_ja": "MCR『The Black Parade』20周年盤で初の首位浮上か",
-   "summary_ja": "My Chemical Romanceの名盤『The Black Parade』の20周年記念再発盤が、UKチャートでバンド初となる1位獲得を目指して好調な動きを見せている。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "f5e304b283774b88",
-   "url": "https://thoughtcatalog.com/sari-moon/2026/10/the-dallas-cowboys-cheerleaders-are-suing-my-chemical-romance-over-a-staged-gunfight-in-lookalike-uniforms",
-   "title_original": "The Dallas Cowboys Cheerleaders Are Suing My Chemical Romance Over a Staged Gunfight in Lookalike Uniforms",
-   "source": "Thought Catalog",
-   "image": "https://thoughtcatalog.com/wp-content/uploads/2026/10/the-dallas-cowboys-cheerleaders-are-suing-my-chemical-romance-over-a-staged-gunf.jpg?w=1536&h=768&crop=1",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-25T22:05:50+00:00",
-   "title_ja": "Dallas CowboysのチアリーダーがMy Chemical Romanceを提訴",
-   "summary_ja": "Dallas Cowboysのチアリーダー側が、似せたユニフォームでの演出を巡りMy Chemical Romanceを提訴したことが分かった。ステージ上での演出内容に対して法的措置が取られている。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance",
-    "Dallas Cowboys Cheerleaders"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "68f4333ebeb125bc",
-   "url": "https://www.thatericalper.com/2026/10/25/watch-weezer-revisit-every-song-on-the-blue-album-in-intimate-30th-anniversary-spotify-performance",
-   "title_original": "Watch Weezer Revisit Every Song On 'The Blue Album' In Intimate 30th Anniversary Spotify Performance",
-   "source": "That Eric Alper",
-   "image": "https://www.thatericalper.com/wp-content/uploads/2026/10/download-2026-10-25T145546.622.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-25T18:56:50+00:00",
-   "title_ja": "Weezerが『The Blue Album』30周年記念映像を公開",
-   "summary_ja": "Weezerが名盤『The Blue Album』の全曲を披露したSpotifyでの30周年記念パフォーマンス映像を公開した。",
-   "category": "映像・映画・書籍",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "d277cceca0a09089",
-   "url": "https://www.dailynews.com/2026/10/25/weezer-turns-crypto-com-arena-into-the-ultimate-backyard-party",
-   "title_original": "Weezer turns Crypto.com Arena into the ultimate backyard party",
-   "source": "Los Angeles Daily News",
-   "image": "https://www.dailynews.com/wp-content/uploads/2026/10/LDN-L-WEEZER-1026-01-1.jpg?w=4000&h=2716",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-25T17:38:50+00:00",
-   "title_ja": "WeezerがCrypto.com Arenaで大規模なライブを開催",
-   "summary_ja": "WeezerがCrypto.com Arenaのステージを自宅の裏庭のようなアットホームな空間に変え、ファンを魅了するライブを行った。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "afca188863822a82",
-   "url": "https://diffuser.fm/ixp/366/p/offspring-noodles-health-issue-statement",
-   "title_original": "The Offspring's Noodles to Step Away From Performing Due to 'Serious Health Issue' - See Statement",
-   "source": "Diffuser.fm",
-   "image": "https://townsquare.media/site/366/files/2026/10/attachment-social-image-366-2026-10-21-12-15-40.jpg?w=1200&q=75&format=natural",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-25T16:38:32.901000+00:00",
-   "title_ja": "The OffspringのNoodles、深刻な健康問題によりツアー活動を一時離脱",
-   "summary_ja": "The OffspringのギタリストであるNoodlesが、深刻な健康上の問題を理由にライブパフォーマンスから一時離脱することを発表した。声明を通じてファンへ報告がなされている。",
-   "category": "メンバー・発言",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring",
-    "Noodles"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "2b2d7e6d33235bd4",
-   "url": "https://www.ad-hoc-news.de/unterhaltung/musik/the-offspring-headline-sema-fest-in-las-vegas-on-6-november/70409072",
-   "title_original": "The Offspring headline SEMA Fest in Las Vegas on 6 November",
-   "source": "ad-hoc-news.de",
-   "image": "https://mdb.ad-hoc-news.de/bild/bild-2403764_1920_1080.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-25T13:22:58+00:00",
-   "title_ja": "The Offspring、ラスベガスのSEMA Festに出演へ",
-   "summary_ja": "The Offspringが11月6日にラスベガスで開催されるSEMA Festのヘッドライナーを務めることが発表された。",
-   "category": "ライブ・ツアー",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 4,
    "has_detail": true
   }
  ]
