@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T07:19:18.235319+09:00",
+ "updated_at": "2026-12-11T23:41:59.640523+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -44,7 +44,6 @@
   "96.3 KKLZ",
   "ABS-CBN",
   "AD HOC NEWS",
-  "AFL-CIO",
   "ALT 98.7",
   "All Music Magazine UK",
   "Alternative Press",
@@ -65,10 +64,10 @@
   "CelebrityAccess",
   "Chaoszine",
   "Cincinnati Enquirer",
+  "CityWatch LA",
   "Clash Magazine",
   "Coachella Valley Independent",
   "Consequence",
-  "Creative Loafing Tampa",
   "Daily Tribune",
   "Dallas News",
   "Distorted Sound Magazine -",
@@ -95,7 +94,6 @@
   "JamBase",
   "Jambands.com",
   "KRFO-AM",
-  "KSBY News",
   "KSNV",
   "KarloBag.eu",
   "Kerrang!",
@@ -240,46 +238,103 @@
   "매일경제",
   "조선일보"
  ],
- "count": 358,
- "detail_count": 260,
+ "count": 356,
+ "detail_count": 258,
  "digest": {
-  "headline": "Green Dayの最新情報やバンドたちの動向まとめ",
+  "headline": "Green Day最新情報：新ラブソングとメンバー活動",
   "points": [
    {
-    "text": "Green DayのTré Coolが54歳の誕生日を迎え、The Chin Chinsの新作アルバムにも参加した。",
+    "text": "Billie Joe Armstrongが自身最も繊細なバラードと語ったラブソングを明かした。",
     "ids": [
-     "88bd0e45bcf577ed",
+     "5f29b144a40fd2ba"
+    ]
+   },
+   {
+    "text": "Tré Coolがロカビリーとパンク融合のThe Chin Chinsデビューアルバムに参加したことが判明。",
+    "ids": [
+     "88bd0e45bcf577ed"
+    ]
+   },
+   {
+    "text": "Tré Coolが54歳の誕生日を迎え、バンドでの功績が称えられた。",
+    "ids": [
      "3e826b28bbf983b6"
     ]
    },
    {
-    "text": "Blink-182がイギリスのDownload Festival 2027に初出演することが発表された。",
+    "text": "Mike Dirntに影響を与えた1988年の見過ごしがちなパンクアルバムを紹介。",
     "ids": [
-     "4994175b9d90f32d"
-    ]
-   },
-   {
-    "text": "Social Distortionが2027年の新たなツアー日程やイギリス・ヨーロッパツアーを発表した。",
-    "ids": [
-     "78e666198332e188",
-     "77a70644f4149b5c"
-    ]
-   },
-   {
-    "text": "The Offspringが「Want You Bad」のリリックビデオを公開し、地元オレンジ・カウンティの殿堂入りを果たした。",
-    "ids": [
-     "d1fa9b2c590e23fc",
-     "a7297c0765665c0d"
+     "520f24c1f993753c"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-08T07:19:41.658175+09:00",
-  "generated_at": "2026-12-11T07:19:44.765773+09:00",
-  "article_count": 15,
-  "sig": "ac5dde4522b7"
+  "from": "2026-12-08T23:43:06.181164+09:00",
+  "generated_at": "2026-12-11T23:43:20.617136+09:00",
+  "article_count": 14,
+  "sig": "b90fea59509d"
  },
  "items": [
+  {
+   "id": "5f29b144a40fd2ba",
+   "url": "https://faroutmagazine.co.uk/billie-joe-armstrong-unlikely-love-song-green-day",
+   "title_original": "“Probably the most tender ballad I’ve ever written”: Billie Joe Armstrong’s unlikely love song",
+   "source": "Far Out Magazine",
+   "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/Hypothetical-History-What-if-Green-Day-had-released-Cigarettes-and-Valentines-Far-Out-Magazine.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-11T01:00:00+00:00",
+   "title_ja": "Billie Joe Armstrongが「自身最も繊細」と語る意外なラブソング",
+   "summary_ja": "Green DayのフロントマンであるBillie Joe Armstrongが、これまでに自身が書き上げた中で最も繊細なバラードだと表現する、思いがけないラブソングについて語っていることが明らかになった。",
+   "category": "メンバー・発言",
+   "band": "Green Day",
+   "artists": [
+    "Billie Joe Armstrong"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "59c4c8e6e7718019",
+   "url": "https://www.rttnews.com/amp/3722314/fall-out-boy-earn-second-no-1-on-billboard-s-alternative-airplay-chart-with-aces.aspx",
+   "title_original": "Fall Out Boy Earn Second No. 1 On Billboard's Alternative Airplay Chart With 'Aces'",
+   "source": "RTTNews",
+   "image": "https://cdn.rttnews.com/articleimages/ustopstories/2026/november/fallout-13112026-lt.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-10T21:01:35+00:00",
+   "title_ja": "Fall Out Boy、「Aces」で米オルタナティブ・エアプレイ首位を獲得",
+   "summary_ja": "Fall Out Boyの楽曲「Aces」が、米ビルボードのオルタナティブ・エアプレイ・チャートで1位を獲得した。彼らにとって同チャートでの首位獲得は通算2曲目の快挙となる。",
+   "category": "チャート・受賞",
+   "band": "Fall Out Boy",
+   "artists": [
+    "Fall Out Boy"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "929c1b63cda4be38",
+   "url": "https://www.citywatchla.com/palm-springs-area/33970-the-linda-lindas-return-to-the-desert-that-helped-inspire-their-new-album",
+   "title_original": "The Linda Lindas Return to the Desert That Helped Inspire Their New Album",
+   "source": "CityWatch LA",
+   "image": "https://www.citywatchla.com/images/stories/Dec-2026/099a6.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-10T18:32:47+00:00",
+   "title_ja": "The Linda Lindas、新作の着想を得た砂漠の地へ再び赴く",
+   "summary_ja": "The Linda Lindasが、自身のニューアルバムの制作においてインスピレーションを受けるきっかけとなった砂漠の地へ再び戻り、アルバム制作背景などを振り返っている。",
+   "category": "メンバー・発言",
+   "band": "The Linda Lindas",
+   "artists": [
+    "The Linda Lindas"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "1201a10bf1646c68",
    "url": "https://www.radiorock.com.br/en/news/blink-182-madtv-2001-leave-it-to-beaver-parody",
@@ -338,7 +393,7 @@
    ],
    "japan": false,
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "88bd0e45bcf577ed",
@@ -502,7 +557,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "ba8b5c886b55fca0",
@@ -864,7 +919,7 @@
    ],
    "japan": false,
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "cd259726f6cbd5da",
@@ -7549,107 +7604,6 @@
    "band": "My Chemical Romance",
    "artists": [
     "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "97fd404dc38e5fa4",
-   "url": "https://aflcio.org/2026/10/27/service-solidarity-spotlight-president-shuler-shares-stage-dropkick-murphys-and-barack",
-   "title_original": "Service & Solidarity Spotlight: President Shuler Shares Stage With the Dropkick Murphys and Barack Obama, Kicks Off Amy Acton Canvass",
-   "source": "AFL-CIO",
-   "image": "https://aflcio.org/sites/default/files/2026-10/ohio.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-27T13:51:03+00:00",
-   "title_ja": "Dropkick Murphysが労働組合のイベントに登場",
-   "summary_ja": "AFL-CIOの活動報告の中で、Dropkick Murphysが労働組合関連のイベントのステージに登壇したことが伝えられている。",
-   "category": "その他",
-   "band": "Dropkick Murphys",
-   "artists": [
-    "Dropkick Murphys",
-    "Barack Obama"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "79fa5e02d96a494f",
-   "url": "https://www.cltampa.com/music-2/photos-the-linda-lindas-play-tampa-orpheum",
-   "title_original": "Photos: The Linda Lindas play Tampa Orpheum",
-   "source": "Creative Loafing Tampa",
-   "image": "https://www.cltampa.com/wp-content/uploads/2026/10/CL-The-Linda-Lindas-10-25-26©sandrasonik_photography-3558.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-27T13:00:35+00:00",
-   "title_ja": "The Linda Lindasのタンパ公演のライブ写真",
-   "summary_ja": "The Linda LindasがOrpheumで行ったタンパ公演の模様をとらえたライブ写真のフォトギャラリー記事。会場の熱気が伝わる写真が掲載されている。",
-   "category": "ライブ・ツアー",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "5ef3dc0bc96d9cd8",
-   "url": "https://www.ksby.com/san-luis-obispo/pinhead-gunpowder-tickets-available-at-boo-boo-records-ahead-of-fremont-theater-show",
-   "title_original": "Pinhead Gunpowder tickets available at Boo Boo Records ahead of Fremont Theater show",
-   "source": "KSBY News",
-   "image": "https://ewscripps.brightspotcdn.com/dims4/default/36fcfae/2147483647/strip/true/crop/1917x1006+0+20/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F76%2Fae%2F7dd122e6486b93d9c8fe4b91d5a9%2Fpinhead-gunpowder-concert.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-27T11:20:47.698000+00:00",
-   "title_ja": "Pinhead GunpowderのFremont Theater公演チケットが店頭販売",
-   "summary_ja": "Fremont Theaterでの公演に向け、地元のレコード店Boo Boo RecordsでPinhead Gunpowderの追加チケットが取り扱われている。",
-   "category": "ライブ・ツアー",
-   "band": "Green Day",
-   "artists": [
-    "Pinhead Gunpowder"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "15b1f5f1751fd213",
-   "url": "https://rocksound.tv/news/my-chemical-romance-on-course-for-first-uk-no-01-album-with-the-black-parade-reissue",
-   "title_original": "My Chemical Romance On Course For First UK No.01 Album With 'The Black Parade' Reissue",
-   "source": "Rock Sound",
-   "image": "https://spaces.rocksound.tv/uploads/2026/10/mcr_resissueart.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-27T10:16:17+00:00",
-   "title_ja": "My Chemical Romance、『The Black Parade』再発盤がUKチャート首位へ",
-   "summary_ja": "名盤『The Black Parade』の再発盤が、全英アルバムチャートで初登場1位を獲得する勢いでランクインしている。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "63900e71b1891eda",
-   "url": "https://www.ksby.com/san-luis-obispo/local-record-store-gets-extra-tickets-to-sold-out-pinhead-gunpowder-show",
-   "title_original": "Local record store gets extra tickets to sold out Pinhead Gunpowder show",
-   "source": "KSBY News",
-   "image": "https://ewscripps.brightspotcdn.com/dims4/default/c4bd278/2147483647/strip/true/crop/1844x968+0+33/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F8e%2Fea%2Fcefd38ed49af9f289fdbafadfcae%2Fscreenshot-2026-10-26-221300.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-27T05:18:17.526000+00:00",
-   "title_ja": "地元レコード店、Pinhead Gunpowderの完売公演の追加チケットを入手",
-   "summary_ja": "完売となっていたPinhead Gunpowderの公演について、地元のレコード店が追加のチケットを入手して販売を行っている。",
-   "category": "ライブ・ツアー",
-   "band": "Green Day",
-   "artists": [
-    "Pinhead Gunpowder"
    ],
    "japan": false,
    "importance": 3,
