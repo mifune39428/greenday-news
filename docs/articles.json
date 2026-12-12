@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T23:41:59.640523+09:00",
+ "updated_at": "2026-12-12T18:19:18.115934+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -52,7 +52,6 @@
   "Berkeleyside",
   "Big Country News |",
   "Billboard",
-  "Bloomberg Law News",
   "Blu-ray.com",
   "Blunt Magazine",
   "Bored Panda",
@@ -91,6 +90,7 @@
   "InMusic Blog",
   "IndulgExpress",
   "Interview Magazine",
+  "JD Supra",
   "JamBase",
   "Jambands.com",
   "KRFO-AM",
@@ -99,7 +99,6 @@
   "Kerrang!",
   "Lambgoat",
   "Las Vegas Review-Journal",
-  "Las Vegas Sun",
   "Law Commentary",
   "Loud Hailer Magazine",
   "Louder",
@@ -113,12 +112,10 @@
   "Manila Bulletin",
   "Manila Standard",
   "Men's Journal",
-  "Metal Addicts",
   "Metal Insider",
   "MojaNiderlandia.pl",
   "Music Ally",
   "Music Connection Magazine",
-  "Music Feeds",
   "Music and Gigs",
   "Music-News.com",
   "MusicRadar",
@@ -164,7 +161,6 @@
   "SSBCrack",
   "San Francisco Bay Times",
   "San Francisco Chronicle",
-  "Sheldon Ang Media",
   "Songfacts",
   "Sortir à Paris",
   "Speaks Media",
@@ -238,43 +234,128 @@
   "매일경제",
   "조선일보"
  ],
- "count": 356,
- "detail_count": 258,
+ "count": 349,
+ "detail_count": 251,
  "digest": {
-  "headline": "Green Day最新情報：新ラブソングとメンバー活動",
+  "headline": "Weezer来日決定やGreen Dayなどの最新動向まとめ",
   "points": [
    {
-    "text": "Billie Joe Armstrongが自身最も繊細なバラードと語ったラブソングを明かした。",
+    "text": "Weezerが2027年に日本公演を含むワールドツアーを開催することを発表した。",
     "ids": [
-     "5f29b144a40fd2ba"
+     "fdb18347cc5c9dfc"
     ]
    },
    {
-    "text": "Tré Coolがロカビリーとパンク融合のThe Chin Chinsデビューアルバムに参加したことが判明。",
+    "text": "Green DayのBillie Joe Armstrongが繊細なラブソングを語り、Tré Coolは新作に参加した。",
     "ids": [
+     "5f29b144a40fd2ba",
      "88bd0e45bcf577ed"
     ]
    },
    {
-    "text": "Tré Coolが54歳の誕生日を迎え、バンドでの功績が称えられた。",
+    "text": "Blink-182がイギリスのDownload Festival 2027に初出演することが決定した。",
     "ids": [
-     "3e826b28bbf983b6"
+     "4994175b9d90f32d"
     ]
    },
    {
-    "text": "Mike Dirntに影響を与えた1988年の見過ごしがちなパンクアルバムを紹介。",
+    "text": "Fall Out Boyが「Aces」で米オルタナティブ・エアプレイ・チャートの首位を獲得した。",
     "ids": [
-     "520f24c1f993753c"
+     "59c4c8e6e7718019"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-08T23:43:06.181164+09:00",
-  "generated_at": "2026-12-11T23:43:20.617136+09:00",
-  "article_count": 14,
-  "sig": "b90fea59509d"
+  "from": "2026-12-09T18:23:28.127359+09:00",
+  "generated_at": "2026-12-12T18:27:59.438004+09:00",
+  "article_count": 12,
+  "sig": "01e4751669a8"
  },
  "items": [
+  {
+   "id": "416069bbd1d2d34d",
+   "url": "https://www.loudersound.com/bands-artists/how-no-doubt-rancid-sublime-spread-the-two-tone-gospel-to-the-world",
+   "title_original": "One Step Beyond: How No Doubt, Rancid, Sublime, and a generation of US ska-punks spread the Two Tone gospel to the world",
+   "source": "Louder",
+   "image": "https://cdn.mos.cms.futurecdn.net/TcCZq4RtkAZPxxrirFy8WY-1280-80.png",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-11T23:00:00+00:00",
+   "title_ja": "No DoubtやRancidなど米スカパンク世代がTwo Toneを世界へ広めた経緯を検証",
+   "summary_ja": "No DoubtやRancid、Sublimeをはじめとするアメリカのスカパンク世代が、イギリスのTwo Toneムーブメントの精神をどのように受け継ぎ、世界中へと広めていったのかを検証する解説記事。",
+   "category": "その他",
+   "band": "Rancid",
+   "artists": [
+    "No Doubt",
+    "Rancid",
+    "Sublime"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "d62e31c0ff9f6ea4",
+   "url": "https://www.jdsupra.com/legalnews/my-chemical-romance-and-the-dallas-4084845",
+   "title_original": "My Chemical Romance and the Dallas Cowboys Cheerleaders: An Unlikely Juxtaposition at the Intersection of Trademark Law and Art",
+   "source": "JD Supra",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-11T20:57:02+00:00",
+   "title_ja": "My Chemical Romanceとチアリーダーの事例から考える商標権とアートの関係",
+   "summary_ja": "My Chemical Romanceとダラス・カウボーイズのチアリーダーを事例に挙げ、商標権法と芸術表現の交差点で発生する法的な問題や著作権を巡る背景について考察している。",
+   "category": "その他",
+   "band": "My Chemical Romance",
+   "artists": [
+    "My Chemical Romance",
+    "Dallas Cowboys Cheerleaders"
+   ],
+   "japan": false,
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
+   "id": "fdb18347cc5c9dfc",
+   "url": "https://chaoszine.net/weezer-bring-the-gathering-world-tour-to-japan-australia-and-europe-in-2027",
+   "title_original": "Weezer bring The Gathering world tour to Japan, Australia and Europe in 2027",
+   "source": "Chaoszine",
+   "image": "https://chaoszine.net/wp-content/uploads/2026/12/weezer-band.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-11T19:02:07+00:00",
+   "title_ja": "Weezerが2027年に日本や欧州などを巡るワールドツアー開催を発表",
+   "summary_ja": "Weezerが2027年に「The Gathering」ワールドツアーを開催し、日本、オーストラリア、ヨーロッパなどを巡ることが明らかになった。来日公演を含む世界各国での大規模なツアー展開が予定されている。",
+   "category": "ライブ・ツアー",
+   "band": "Weezer",
+   "artists": [
+    "Weezer"
+   ],
+   "japan": true,
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "293b25ba03569f7b",
+   "url": "https://www.jambase.com/article/weezer-linda-lindas-twisted-xmas-2026-chicago",
+   "title_original": "Weezer Closes Twisted Xmas With The Linda Lindas & A Holiday Song",
+   "source": "JamBase",
+   "image": "https://www.jambase.com/wp-content/uploads/2026/12/weezer-linda-lindas-twisted-xmas-2026-1480x832.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-11T14:36:59+00:00",
+   "title_ja": "WeezerがThe Linda Lindas共演で「Twisted Xmas」イベントの最後を飾る",
+   "summary_ja": "Weezerがイベント「Twisted Xmas」に出演し、The Linda Lindasを迎えてホリデーソングを共演するなど、イベントの最後を締めくくるパフォーマンスを行った。",
+   "category": "ライブ・ツアー",
+   "band": "Weezer",
+   "artists": [
+    "Weezer",
+    "The Linda Lindas"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "5f29b144a40fd2ba",
    "url": "https://faroutmagazine.co.uk/billie-joe-armstrong-unlikely-love-song-green-day",
@@ -3889,7 +3970,7 @@
    "url": "https://usa.inquirer.net/215948/my-chemical-romance-returns-to-ph-as-the-black-parade-turns-20",
    "title_original": "My Chemical Romance returns to PH as ‘The Black Parade’ turns 20",
    "source": "INQUIRER.net USA",
-   "image": "",
+   "image": "https://usa.inquirer.net/files/2026/11/my-chemical-romance-philippines.png",
    "lang": "en",
    "region": "global",
    "published": "2026-11-15T12:49:00+00:00",
@@ -7379,234 +7460,6 @@
    ],
    "japan": false,
    "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "90e996e05069ce36",
-   "url": "https://lasvegassun.com/news/2026/oct/28/the-offspring-and-jimmy-eat-world-to-perform-at-se",
-   "title_original": "The Offspring and Jimmy Eat World to perform at SEMA Fest in Las Vegas",
-   "source": "Las Vegas Sun",
-   "image": "https://media.lasvegassun.com/media/img/photos/2026/10/27/AP24271139859218_t1200.jpg?a58a258a4dac404905303588401680fdf3ee23e4",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-28T09:00:00+00:00",
-   "title_ja": "The OffspringとJimmy Eat WorldがSEMA Festに出演",
-   "summary_ja": "ラスベガスで開催される自動車文化の祭典「SEMA Fest」に、The OffspringとJimmy Eat Worldが出演することが発表された。",
-   "category": "フェス出演",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring",
-    "Jimmy Eat World"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "c7067b5d44202ca8",
-   "url": "https://musicfeeds.com.au/news/weezer-announce-2027-australian-tour-with-third-eye-blind-fountains-of-wayne",
-   "title_original": "Weezer Announce 2027 Australian Tour With Third Eye Blind & Fountains Of Wayne",
-   "source": "Music Feeds",
-   "image": "https://musicfeeds.com.au/wp-content/uploads/sites/7/2026/10/Feeds-64.png?resize=1200,630",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-28T05:16:53+00:00",
-   "title_ja": "Weezer、2027年のオーストラリアツアー発表",
-   "summary_ja": "WeezerがThird Eye BlindとFountains Of Wayneをゲストに迎え、2027年にオーストラリアツアーを開催すると発表しました。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer",
-    "Third Eye Blind",
-    "Fountains Of Wayne"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "2239055ceaac2ab0",
-   "url": "https://xpressmag.com.au/weezer-summon-the-gathering-tour-in-australia",
-   "title_original": "Weezer summon The Gathering Tour in Australia",
-   "source": "X-Press Magazine",
-   "image": "https://xpressmag.com.au/wp-content/uploads/2026/10/Weezer-Promo-Photo-2026.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-28T03:02:57+00:00",
-   "title_ja": "Weezerがオーストラリアでの「The Gathering Tour」を発表",
-   "summary_ja": "Weezerがオーストラリアを巡る「The Gathering Tour」の開催を発表した。現時点で詳細は明かされていないが、現地でのライブ実施に向けて大きな注目が集まっている。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "98d280f1b0a8d327",
-   "url": "https://sheldonangmedia.com/press-release/tour-announcement-weezer-the-gathering-australia-and-new-zealand-tour-2027",
-   "title_original": "Tour Announcement: WEEZER | The Gathering Australia and New Zealand Tour 2027",
-   "source": "Sheldon Ang Media",
-   "image": "https://sheldonangmedia.com/wp-content/uploads/2026/10/Weezer-Promo-Photo-1-scaled.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-28T02:12:32+00:00",
-   "title_ja": "Weezer、2027年にオーストラリア・ニュージーランドツアーを開催",
-   "summary_ja": "Weezerが2027年にオーストラリアとニュージーランドを回る「The Gathering Tour」の開催を発表した。ファン待望の大規模な海外ツアーとなる。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "98b7206ed87ff73a",
-   "url": "https://metalinsider.net/touring/the-offspring-guitarist-noodles-steps-away-from-live-shows-to-address-health-issue",
-   "title_original": "The Offspring guitarist Noodles steps away from live shows to address health issue",
-   "source": "Metal Insider",
-   "image": "https://metalinsider.net/wp-content/uploads/2026/10/The_Offspring_2026.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-27T22:26:39+00:00",
-   "title_ja": "The OffspringのギタリストNoodlesが健康上の理由でライブ活動を一時休止",
-   "summary_ja": "The OffspringのギタリストであるNoodlesが、健康上の問題に対処するため、当面のライブ活動から離れることを発表した。（105文字）",
-   "category": "メンバー・発言",
-   "band": "The Offspring",
-   "artists": [
-    "Noodles",
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "5040f145b747c8d0",
-   "url": "https://news.bloomberglaw.com/ip-law/cowboys-cheerleaders-sue-my-chemical-romance-over-stage-act-garb",
-   "title_original": "Cowboys Cheerleaders Sue My Chemical Romance Over Stage Act Garb",
-   "source": "Bloomberg Law News",
-   "image": "https://news-api.bloomberglaw.com/v1/resize-image?url=https%3A%2F%2Fbloomberg-bna-brightspot.s3.us-east-1.amazonaws.com%2Fc7%2Ff8%2Fef88333247818318388121c5380c%2Fgettyimages-839668870.jpg&width=1200&height=630&fit=cover&removeAnimation=true&crop=1020x393%2B2%2B47",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-27T21:49:07+00:00",
-   "title_ja": "My Chemical Romanceが衣装を巡り提訴される",
-   "summary_ja": "My Chemical Romanceのステージ衣装のデザインを巡り、カウボーイズのチアリーダー側が訴訟を起こした。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "6d2f1d54eda4be40",
-   "url": "https://consequence.net/2026/10/my-chemical-romance-agree-to-drop-dallas-cowboys-cheerleaders-inspired-costumes-after-legal-dispute",
-   "title_original": "My Chemical Romance Agree to Drop Dallas Cowboys Cheerleaders-Inspired Costumes After Legal Dispute",
-   "source": "Consequence",
-   "image": "https://consequence.net/wp-content/uploads/2026/10/cowboys-MCR-lawsuit.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-27T21:03:33+00:00",
-   "title_ja": "MCRがチアリーダー風衣装の不使用に合意",
-   "summary_ja": "法的紛争を受け、My Chemical Romanceがダラス・カウボーイズのチアリーダーにインスパイアされた衣装の着用をやめることで合意した。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "ce16466be0d9f4f4",
-   "url": "https://routenote.com/radar/sonic-temple-2027-lineup-iron-maiden-blink-182-korn-and-more",
-   "title_original": "Sonic Temple 2027 Lineup: Iron Maiden, blink-182, Korn and More",
-   "source": "RouteNote",
-   "image": "https://routenote.com/radar/wp-content/uploads/2026/10/sonic-temple-2027-featured.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-27T20:52:44+00:00",
-   "title_ja": "Sonic Temple 2027、出演アーティスト第1弾を発表",
-   "summary_ja": "大規模ロックフェス「Sonic Temple 2027」のラインナップが発表され、blink-182をはじめ、Iron MaidenやKornらの出演が明らかになった。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "blink-182",
-    "Iron Maiden",
-    "Korn"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "0f2758b5209d7470",
-   "url": "https://www.ubisoft.com/de-de/news/ignt.64523/green-day-smashing-pumpkins-talking-heads-on-rocksmith-october-2026",
-   "title_original": "Green Day, Smashing Pumpkins & Talking Heads on Rocksmith+ - October 2026",
-   "source": "Ubisoft",
-   "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/7IAFsJzKDhVOqCHoekbGI7/6f0cb70bf1c7ef037ba1859283025189/R__October26_Mixtape.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-27T20:25:24+00:00",
-   "title_ja": "Green Day、Smashing Pumpkinsらの楽曲がRocksmith+に追加",
-   "summary_ja": "音楽学習サービス「Rocksmith+」の2026年10月のコンテンツ更新にて、Green DayやSmashing Pumpkins、Talking Headsの楽曲がプレイ可能になったことが発表されました。",
-   "category": "新曲・新作",
-   "band": "Green Day",
-   "artists": [
-    "Green Day",
-    "Smashing Pumpkins",
-    "Talking Heads"
-   ],
-   "japan": false,
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "f2c5c39c5f45a133",
-   "url": "https://metaladdicts.com/the-offspring-brought-punk-rock-energy-to-slave-2-nothings-sold-out-rock-2-freedom-benefit",
-   "title_original": "THE OFFSPRING Brought Punk-Rock Energy To Slave 2 Nothing’s Sold-Out Rock 2 Freedom Benefit",
-   "source": "Metal Addicts",
-   "image": "https://metaladdicts.com/wp-content/uploads/2026/10/offspring-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-27T20:14:53+00:00",
-   "title_ja": "The Offspringがチャリティ・コンサートに出演して熱演を披露",
-   "summary_ja": "The Offspringが、ソールドアウトとなったSlave 2 Nothing主催のベネフィット・ライブ「Rock 2 Freedom」に出演し、会場にパンク・ロックのエネルギーを届けました。",
-   "category": "ライブ・ツアー",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "05a3250687d04bff",
-   "url": "https://www.yahoo.com/entertainment/music/articles/dallas-cowboys-cheerleaders-sue-chemical-184452730.html",
-   "title_original": "Dallas Cowboys Cheerleaders sue My Chemical Romance over look-alikes in gunfight scene",
-   "source": "Yahoo",
-   "image": "https://s.yimg.com/lo/mysterio/api/28a08cf266a6b64e4750316f6f1aae126a29663578a471f9a859e0e5ddd1cba6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsan_antonio_express_news_hearst_574%2Feccdbef34ce3f6c612838195f85d6791.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-27T18:44:52+00:00",
-   "title_ja": "MCR、銃撃戦シーンの類似衣装を巡りチアリーダーズから提訴される",
-   "summary_ja": "My Chemical Romanceがミュージックビデオ内の銃撃戦シーンで着用した衣装が酷似しているとして、ダラス・カウボーイズ・チアリーダーズから訴訟を起こされました。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
    "has_detail": true
   }
  ]
