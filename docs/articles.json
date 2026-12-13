@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T18:19:18.115934+09:00",
+ "updated_at": "2026-12-13T13:13:39.282541+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -35,7 +35,6 @@
  ],
  "sources": [
   "- The Live Wire Music Media",
-  "100% ROCK MAGAZINE",
   "102.9 WMGK",
   "24Hip-Hop",
   "89 A Rádio Rock",
@@ -173,6 +172,7 @@
   "Texas Lifestyle Magazine",
   "That Eric Alper",
   "The 13th Floor",
+  "The AU Review",
   "The Arts Shelf",
   "The Big Takeover",
   "The Charge",
@@ -218,7 +218,6 @@
   "amass",
   "buzzmusic",
   "chorus.fm",
-  "completemusicupdate.com",
   "deeparrival.com",
   "iHeart",
   "idobi",
@@ -234,44 +233,73 @@
   "매일경제",
   "조선일보"
  ],
- "count": 349,
- "detail_count": 251,
+ "count": 343,
+ "detail_count": 245,
  "digest": {
-  "headline": "Weezer来日決定やGreen Dayなどの最新動向まとめ",
+  "headline": "Weezerの来日発表やGreen Dayの話題など直近のニュースまとめ",
   "points": [
    {
-    "text": "Weezerが2027年に日本公演を含むワールドツアーを開催することを発表した。",
+    "text": "Weezerが2027年に日本や欧州などを巡るワールドツアー「The Gathering」の開催を発表したほか、The Linda Lindasと共演したイベントの最後を締めくくった。",
     "ids": [
-     "fdb18347cc5c9dfc"
+     "fdb18347cc5c9dfc",
+     "293b25ba03569f7b"
     ]
    },
    {
-    "text": "Green DayのBillie Joe Armstrongが繊細なラブソングを語り、Tré Coolは新作に参加した。",
+    "text": "Green DayのBillie Joe Armstrongが、自身が書き上げた中で最も繊細なバラードだと語る思いがけないラブソングについて明かした。",
     "ids": [
-     "5f29b144a40fd2ba",
-     "88bd0e45bcf577ed"
+     "5f29b144a40fd2ba"
     ]
    },
    {
-    "text": "Blink-182がイギリスのDownload Festival 2027に初出演することが決定した。",
+    "text": "Blink-182がイギリスの大型フェス「Download Festival 2027」に初出演することが決定し、2001年当時のテレビ出演映像にもスポットが当てられている。",
     "ids": [
-     "4994175b9d90f32d"
+     "4994175b9d90f32d",
+     "1201a10bf1646c68"
     ]
    },
    {
-    "text": "Fall Out Boyが「Aces」で米オルタナティブ・エアプレイ・チャートの首位を獲得した。",
+    "text": "Fall Out Boyの楽曲「Aces」が米ビルボードのオルタナティブ・エアプレイ・チャートで1位を獲得した。",
     "ids": [
      "59c4c8e6e7718019"
+    ]
+   },
+   {
+    "text": "The Offspringが「Want You Bad」のライブ映像を使用した新しいリリックビデオを公開した。",
+    "ids": [
+     "d1fa9b2c590e23fc"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-09T18:23:28.127359+09:00",
-  "generated_at": "2026-12-12T18:27:59.438004+09:00",
-  "article_count": 12,
-  "sig": "01e4751669a8"
+  "from": "2026-12-10T13:13:46.810358+09:00",
+  "generated_at": "2026-12-13T13:13:48.352470+09:00",
+  "article_count": 11,
+  "sig": "874c9add7f41"
  },
  "items": [
+  {
+   "id": "de03572db954f202",
+   "url": "https://www.theaureview.com/music/jimmy-eat-world-sydney-live-review-2026",
+   "title_original": "Live Review: Jimmy Eat World + Ruby Fields + A. Swayze & The Ghosts – Hordern Pavilion, Sydney (10.12.26)",
+   "source": "The AU Review",
+   "image": "https://www.theaureview.com/wp-content/uploads/2026/12/Jimmy-Eat-World-4.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-12T09:29:38+00:00",
+   "title_ja": "Jimmy Eat Worldのシドニー公演ライブレビュー",
+   "summary_ja": "オーストラリア・シドニーのHordern Pavilionで行われたJimmy Eat Worldのライブ公演の模様を伝えるコンサートレビュー記事。",
+   "category": "ライブ・ツアー",
+   "band": "Jimmy Eat World",
+   "artists": [
+    "Jimmy Eat World",
+    "Ruby Fields",
+    "A. Swayze & The Ghosts"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "416069bbd1d2d34d",
    "url": "https://www.loudersound.com/bands-artists/how-no-doubt-rancid-sublime-spread-the-two-tone-gospel-to-the-world",
@@ -292,14 +320,14 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "d62e31c0ff9f6ea4",
    "url": "https://www.jdsupra.com/legalnews/my-chemical-romance-and-the-dallas-4084845",
    "title_original": "My Chemical Romance and the Dallas Cowboys Cheerleaders: An Unlikely Juxtaposition at the Intersection of Trademark Law and Art",
    "source": "JD Supra",
-   "image": "",
+   "image": "https://jdsupra-static.s3.amazonaws.com/profile-images/og.14750_4752.jpg",
    "lang": "en",
    "region": "global",
    "published": "2026-12-11T20:57:02+00:00",
@@ -313,7 +341,7 @@
    ],
    "japan": false,
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "fdb18347cc5c9dfc",
@@ -7311,148 +7339,6 @@
    "published": "2026-10-29T09:02:52+00:00",
    "title_ja": "Weezerが14年ぶりとなるオーストラリアツアーを発表",
    "summary_ja": "Weezerが、14年ぶりとなるオーストラリアでのツアー開催を発表した。現地ファンの間で大きな話題となっている。（79文字）",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "0e1c151916cfae53",
-   "url": "https://happymag.tv/weezer-tour-australia-new-zealand",
-   "title_original": "Weezer announce tour in Australia and New Zealand -",
-   "source": "Happy Mag",
-   "image": "https://happymag.tv/wp-content/uploads/2026/10/Weezer.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-29T00:06:44+00:00",
-   "title_ja": "Weezerがオーストラリアおよびニュージーランド公演を発表",
-   "summary_ja": "Weezerがオーストラリアとニュージーランドを巡る新たなツアーの開催を正式に発表した。長年待ち望んだファンへ向けた朗報となっている。（96文字）",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "98a81540faaa6bf0",
-   "url": "https://www.impericon.com/blogs/magazine/blink-182-want-to-hit-the-studio-again-new-music-on-the-way",
-   "title_original": "Blink-182 Want to Hit the Studio Again: New Music on the Way?",
-   "source": "Impericon",
-   "image": "http://www.impericon.com/cdn/shop/articles/20231024_blinkofficialpress_2.jpg?v=1793216829",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-28T20:53:07+00:00",
-   "title_ja": "Blink-182がスタジオ入りを希望、新曲制作の可能性",
-   "summary_ja": "Blink-182が再びスタジオに入る意欲を示しており、新たな楽曲の制作が期待される状況となっている。今後の動向に注目が集まる。",
-   "category": "新曲・新作",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "05e5841253440597",
-   "url": "https://www.lawcommentary.com/articles/my-chemical-romance-dallas-cowboys-cheerleaders-costume-agreement",
-   "title_original": "My Chemical Romance Agrees to Drop Dallas Cowboys Cheerleaders Costumes",
-   "source": "Law Commentary",
-   "image": "https://lawcommentary.sfo3.cdn.digitaloceanspaces.com/.cache/articles/01M62V3D40P2HAPY0XMEK3ET6X.jpg/3f33e35035e736c5",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-28T20:26:00+00:00",
-   "title_ja": "My Chemical Romanceが衣装の変更に合意",
-   "summary_ja": "My Chemical Romanceが、ダラス・カウボーイズ・チアリーダーズの衣装に関連する問題で、衣装の変更に同意したことが伝えられている。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "9fee7e68f9fb978c",
-   "url": "https://completemusicupdate.com/my-chemical-romance-agree-to-change-dancers-costumes-after-legal-action-by-dallas-cowboys-cheerleaders",
-   "title_original": "My Chemical Romance agree to change dancers’ costumes after legal action by Dallas Cowboys Cheerleaders",
-   "source": "completemusicupdate.com",
-   "image": "https://storage.ghost.io/c/b6/e7/b6e72f7d-e916-4d62-ba8b-51d004f69097/content/images/size/w1200/2026/10/MRC-Dallas-Cowboys.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-28T16:31:54+00:00",
-   "title_ja": "MCRがチアリーダー側の法的措置を受けて衣装の変更に合意",
-   "summary_ja": "ダラス・カウボーイズ・チアリーダーズからの法的措置を受け、My Chemical Romance側がダンサーの衣装を変更することで合意した。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "f610119ff5cb2464",
-   "url": "https://www.thatericalper.com/2026/10/28/the-offspring-jimmy-eat-world-and-311-bring-rock-racing-and-motorcycle-mayhem-to-sema-fest-2026-in-las-vegas",
-   "title_original": "The Offspring, Jimmy Eat World and 311 Bring Rock, Racing and Motorcycle Mayhem to SEMA Fest 2026 in Las Vegas",
-   "source": "That Eric Alper",
-   "image": "https://www.thatericalper.com/wp-content/uploads/2026/10/sema.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-28T16:12:04+00:00",
-   "title_ja": "The OffspringらがラスベガスのSEMA Fest 2026に出演決定",
-   "summary_ja": "The OffspringやJimmy Eat Worldらが、ラスベガスで開催される音楽とモータースポーツの祭典「SEMA Fest 2026」に出演することが発表された。",
-   "category": "フェス出演",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring",
-    "Jimmy Eat World",
-    "311"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "9668818ad91d00c1",
-   "url": "https://www.iheart.com/alternate/amp/2026-10-28-my-chemical-romance-respond-to-pressure-from-dallas-cowboys-cheerleaders-amid-lawsuit",
-   "title_original": "My Chemical Romance Respond To Pressure From Dallas Cowboys Cheerleaders Amid Lawsuit",
-   "source": "iHeart",
-   "image": "https://i.iheart.com/v3/re/assets.getty/6ae213a8817d9bc345b687f6?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-28T16:02:00+00:00",
-   "title_ja": "My Chemical Romanceがダラス・カウボーイズ・チアリーダーズの訴訟に対応",
-   "summary_ja": "My Chemical Romanceが、ダラス・カウボーイズ・チアリーダーズ側からの法的圧力や訴訟の動きに対して何らかの対応を示した。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "358c031c789a5771",
-   "url": "https://100percentrock.com/2026/10/weezer-the-gathering-australia-new-zealand-tour-2027",
-   "title_original": "WEEZER: THE GATHERING AUSTRALIA + NEW ZEALAND TOUR 2027",
-   "source": "100% ROCK MAGAZINE",
-   "image": "https://100percentrock.com/wp-content/uploads/2026/10/Weezer-Australia-NZ-tour-2027-poster.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-28T15:13:21+00:00",
-   "title_ja": "Weezerが2027年にオセアニアツアーを開催",
-   "summary_ja": "Weezerがオーストラリアとニュージーランドを巡る公演を2027年に開催することを発表した。詳細は今後の発表が待たれる。",
    "category": "ライブ・ツアー",
    "band": "Weezer",
    "artists": [
