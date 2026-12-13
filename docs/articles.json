@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T13:13:39.282541+09:00",
+ "updated_at": "2026-12-14T06:14:09.927038+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -66,6 +66,7 @@
   "Clash Magazine",
   "Coachella Valley Independent",
   "Consequence",
+  "Coronado Eagle & Journal",
   "Daily Tribune",
   "Dallas News",
   "Distorted Sound Magazine -",
@@ -96,6 +97,7 @@
   "KSNV",
   "KarloBag.eu",
   "Kerrang!",
+  "LAist",
   "Lambgoat",
   "Las Vegas Review-Journal",
   "Law Commentary",
@@ -145,6 +147,7 @@
   "RAMzine",
   "RIFF Magazine",
   "RTTNews",
+  "Radio X",
   "Reckless Press",
   "Red Raven News",
   "Respect My Region",
@@ -233,51 +236,127 @@
   "매일경제",
   "조선일보"
  ],
- "count": 343,
+ "count": 342,
  "detail_count": 245,
  "digest": {
-  "headline": "Weezerの来日発表やGreen Dayの話題など直近のニュースまとめ",
+  "headline": "パンク・ロックシーンの最新動向とWeezerの来日発表まとめ",
   "points": [
    {
-    "text": "Weezerが2027年に日本や欧州などを巡るワールドツアー「The Gathering」の開催を発表したほか、The Linda Lindasと共演したイベントの最後を締めくくった。",
+    "text": "Weezerが2027年に日本や欧州などを巡るワールドツアー開催を発表したほか、The Linda Lindasと共演したイベントの模様も伝えられた。",
     "ids": [
      "fdb18347cc5c9dfc",
      "293b25ba03569f7b"
     ]
    },
    {
-    "text": "Green DayのBillie Joe Armstrongが、自身が書き上げた中で最も繊細なバラードだと語る思いがけないラブソングについて明かした。",
+    "text": "Green DayのBillie Joe Armstrongが、自身最も繊細だと語る意外なラブソングについて明かしている。",
     "ids": [
      "5f29b144a40fd2ba"
     ]
    },
    {
-    "text": "Blink-182がイギリスの大型フェス「Download Festival 2027」に初出演することが決定し、2001年当時のテレビ出演映像にもスポットが当てられている。",
+    "text": "Fall Out Boyの新曲ACESがオルタナティブ・ラジオ・チャートで第1位を獲得した。",
     "ids": [
-     "4994175b9d90f32d",
-     "1201a10bf1646c68"
+     "5e1821788b01c03c"
     ]
    },
    {
-    "text": "Fall Out Boyの楽曲「Aces」が米ビルボードのオルタナティブ・エアプレイ・チャートで1位を獲得した。",
+    "text": "Tom DeLongeがBlink-182の脱退と復帰の理由を語ったほか、各地のライブやイベント情報が報じられた。",
     "ids": [
-     "59c4c8e6e7718019"
-    ]
-   },
-   {
-    "text": "The Offspringが「Want You Bad」のライブ映像を使用した新しいリリックビデオを公開した。",
-    "ids": [
-     "d1fa9b2c590e23fc"
+     "81bafdbdc648a89e",
+     "7609c5a912630a07",
+     "de03572db954f202"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-10T13:13:46.810358+09:00",
-  "generated_at": "2026-12-13T13:13:48.352470+09:00",
-  "article_count": 11,
-  "sig": "874c9add7f41"
+  "from": "2026-12-11T06:14:48.588650+09:00",
+  "generated_at": "2026-12-14T06:14:50.070939+09:00",
+  "article_count": 10,
+  "sig": "88f3659e376d"
  },
  "items": [
+  {
+   "id": "5e1821788b01c03c",
+   "url": "https://wisevoter.com/world/us/2026/12/13/fall-out-boy-aces-alternative-radio-number-one",
+   "title_original": "Fall Out Boy's \"ACES\" Hits No. 1 on Alternative Radio Chart",
+   "source": "Wisevoter",
+   "image": "https://images.highwise.com/stories/561443-1797179326134.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-13T16:25:47+00:00",
+   "title_ja": "Fall Out Boyの新曲ACESがラジオチャート首位",
+   "summary_ja": "Fall Out Boyの楽曲「ACES」がオルタナティブ・ラジオ・チャートで第1位を獲得した。",
+   "category": "チャート・受賞",
+   "band": "Fall Out Boy",
+   "artists": [
+    "Fall Out Boy"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "81bafdbdc648a89e",
+   "url": "https://www.radiox.co.uk/features/why-did-tom-delonge-leave-blink-182-ufos",
+   "title_original": "The real reason why Tom DeLonge left Blink-182 and his journey back to the band",
+   "source": "Radio X",
+   "image": "https://images.radiox.co.uk/images/778088?width=1200&crop=16_9&signature=5U61Mo4Psz1W0AVVtfOOYLj3qYs=",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-13T16:00:00+00:00",
+   "title_ja": "Tom DeLongeが語るBlink-182脱退と復帰の理由",
+   "summary_ja": "Tom DeLongeがBlink-182を一度脱退した本当の理由と、再びバンドへ復帰するまでの道のりを明かしている。",
+   "category": "メンバー・発言",
+   "band": "Blink-182",
+   "artists": [
+    "Tom DeLonge",
+    "Blink-182"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "7609c5a912630a07",
+   "url": "https://www.coronadonewsca.com/local-events/?_evDiscoveryPath=%2Fevent%2F109081730n-the-linda-lindas-kbzt-december-to-remember",
+   "title_original": "The Linda Lindas: KBZT December to Remember",
+   "source": "Coronado Eagle & Journal",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-13T14:55:00+00:00",
+   "title_ja": "The Linda LindasがKBZTのDecember to Rememberに出演",
+   "summary_ja": "The Linda Lindasがラジオ局KBZT主催のイベント「December to Remember」に出演した。",
+   "category": "ライブ・ツアー",
+   "band": "The Linda Lindas",
+   "artists": [
+    "The Linda Lindas"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "f60660db870f0fad",
+   "url": "https://laist.com/brief/news/los-angeles-activities/linda-lindas-new-album-gotta-get-out",
+   "title_original": "The Linda Lindas",
+   "source": "LAist",
+   "image": "https://scpr.brightspotcdn.com/dims4/default/a270aa6/2147483647/strip/true/crop/4480x2352+0+278/resize/1200x630!/quality/90/?url=http%3A%2F%2Fscpr-brightspot.s3.us-west-2.amazonaws.com%2F04%2F77%2F47db95f14c4da5fd86b7bbae2126%2Fthe-linda-lindas-tour-photo-by-jaxon-whittington.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-12T20:03:00+00:00",
+   "title_ja": "ガールズパンクバンド The Linda Lindasに関する掲載記事",
+   "summary_ja": "米ロサンゼルス出身のパンクバンド、The Linda Lindasに関する情報が掲載された。詳細な抜粋内容は明かされていないものの、バンドの最新の活動や動向に期待が高まる。",
+   "category": "その他",
+   "band": "The Linda Lindas",
+   "artists": [
+    "The Linda Lindas"
+   ],
+   "japan": false,
+   "importance": 1,
+   "has_detail": true
+  },
   {
    "id": "de03572db954f202",
    "url": "https://www.theaureview.com/music/jimmy-eat-world-sydney-live-review-2026",
@@ -7245,107 +7324,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "28d7e9d161c40b81",
-   "url": "https://consequence.net/2026/10/2027-welcome-to-rockville-lineup",
-   "title_original": "2027 Welcome to Rockville Festival Features Korn, blink-182, and Faith No More",
-   "source": "Consequence",
-   "image": "https://consequence.net/wp-content/uploads/2026/10/Faith-No-More-blink-182-Korn.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-29T17:37:13+00:00",
-   "title_ja": "2027年のWelcome to Rockvilleフェス情報",
-   "summary_ja": "2027年に開催されるWelcome to Rockvilleフェスに、Blink-182やKornらが出演すると報じられた。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Korn"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "8482961370e2b2f1",
-   "url": "https://chorus.fm/news/fall-out-boy-do-chores",
-   "title_original": "Fall Out Boy Do Chores",
-   "source": "chorus.fm",
-   "image": "https://chorus.fm/wp-content/uploads/2023/01/fall-out-boy.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-29T15:02:57+00:00",
-   "title_ja": "Fall Out Boyの最新情報",
-   "summary_ja": "Fall Out Boyの動向に関するニュースが報じられています。詳細は本文をご確認ください。",
-   "category": "その他",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 1,
-   "detail_tries": 2
-  },
-  {
-   "id": "5a0c033306b90f53",
-   "url": "https://www.imdb.com/news/ni66085479",
-   "title_original": "How Dropkick Murphys Became Punk’s Loudest Anti-Trump Voice",
-   "source": "IMDb",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-29T13:33:34+00:00",
-   "title_ja": "Dropkick Murphysの反トランプ姿勢に迫る記事",
-   "summary_ja": "Dropkick Murphysがいかにしてパンクシーンにおける最も声高な反トランプのアイコンとなったのか、その歩みをIMDbが振り返っている。",
-   "category": "その他",
-   "band": "Dropkick Murphys",
-   "artists": [
-    "Dropkick Murphys"
-   ],
-   "japan": false,
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "35a4f623aca03f0e",
-   "url": "https://www.ad-hoc-news.de/unterhaltung/musik/the-offspring-play-corona-capital-in-mexico-city-on-21-november/70428338",
-   "title_original": "The Offspring play Corona Capital in Mexico City on 21 November",
-   "source": "ad-hoc-news.de",
-   "image": "https://mdb.ad-hoc-news.de/bild/bild-2403762_1920_1080.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-29T13:07:42+00:00",
-   "title_ja": "The OffspringがメキシコのCorona Capitalに出演決定",
-   "summary_ja": "The Offspringが11月21日にメキシコシティで開催される音楽フェス「Corona Capital」に出演することが決定しました。",
-   "category": "フェス出演",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "82c17a6c1f8ad35a",
-   "url": "https://www.ad-hoc-news.de/unterhaltung/musik/weezer-announced-2027-australia-tour-on-28-october-first-in-14-years/70427163",
-   "title_original": "Weezer announced 2027 Australia tour on 28 October - first in 14 years",
-   "source": "ad-hoc-news.de",
-   "image": "https://mdb.ad-hoc-news.de/bild/bild-2403837_1920_1080.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-29T09:02:52+00:00",
-   "title_ja": "Weezerが14年ぶりとなるオーストラリアツアーを発表",
-   "summary_ja": "Weezerが、14年ぶりとなるオーストラリアでのツアー開催を発表した。現地ファンの間で大きな話題となっている。（79文字）",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 4,
    "has_detail": true
   }
  ]
