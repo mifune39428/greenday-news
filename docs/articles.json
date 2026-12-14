@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T06:14:09.927038+09:00",
+ "updated_at": "2026-12-14T22:38:43.743658+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -131,7 +131,6 @@
   "NewsBreak: Local News & Alerts",
   "Newswav",
   "Noise11",
-  "Official Charts",
   "On Tap Sports Net",
   "Orlando Weekly",
   "PUNKLOID",
@@ -141,7 +140,6 @@
   "PhillyVoice",
   "Philstar Life",
   "Philstar.com",
-  "Pitchfork",
   "PopCulture.com",
   "Punknews.org",
   "RAMzine",
@@ -161,6 +159,7 @@
   "RouteNote",
   "SAYS",
   "SSBCrack",
+  "San Bernardino Sun",
   "San Francisco Bay Times",
   "San Francisco Chronicle",
   "Songfacts",
@@ -207,7 +206,6 @@
   "Vox Rebelle",
   "WDHA FM",
   "WECB",
-  "WOUB Public Media -",
   "Wall of Sound: HQ",
   "WebWire",
   "WeirdKaya",
@@ -224,7 +222,6 @@
   "deeparrival.com",
   "iHeart",
   "idobi",
-  "indienative",
   "mxdwn Music",
   "niagara-gazette.com",
   "stephanelarue.com",
@@ -236,46 +233,113 @@
   "매일경제",
   "조선일보"
  ],
- "count": 342,
- "detail_count": 245,
+ "count": 337,
+ "detail_count": 241,
  "digest": {
-  "headline": "パンク・ロックシーンの最新動向とWeezerの来日発表まとめ",
+  "headline": "Weezerが2027年ワールドツアー開催を発表",
   "points": [
    {
-    "text": "Weezerが2027年に日本や欧州などを巡るワールドツアー開催を発表したほか、The Linda Lindasと共演したイベントの模様も伝えられた。",
+    "text": "Weezerが2027年に日本や欧州などを巡るワールドツアー「The Gathering」の開催を発表した。",
     "ids": [
-     "fdb18347cc5c9dfc",
-     "293b25ba03569f7b"
+     "fdb18347cc5c9dfc"
     ]
    },
    {
-    "text": "Green DayのBillie Joe Armstrongが、自身最も繊細だと語る意外なラブソングについて明かしている。",
+    "text": "Jim AdkinsがインタビューでGreen DayとBlink-182の不仲説について言及した。",
     "ids": [
-     "5f29b144a40fd2ba"
+     "e52fe8c4287aed34"
     ]
    },
    {
-    "text": "Fall Out Boyの新曲ACESがオルタナティブ・ラジオ・チャートで第1位を獲得した。",
+    "text": "Dropkick Murphysがドラマのサウンドトラックから新曲「Dropped on My Head」を公開した。",
+    "ids": [
+     "43ddbf3146d91ecf"
+    ]
+   },
+   {
+    "text": "Fall Out Boyの楽曲「ACES」がオルタナティブ・ラジオ・チャートで第1位を獲得した。",
     "ids": [
      "5e1821788b01c03c"
     ]
    },
    {
-    "text": "Tom DeLongeがBlink-182の脱退と復帰の理由を語ったほか、各地のライブやイベント情報が報じられた。",
+    "text": "WeezerがThe Linda Lindasを迎えてホリデーソングの共演などを行うなど、イベントに出演した。",
     "ids": [
-     "81bafdbdc648a89e",
      "7609c5a912630a07",
-     "de03572db954f202"
+     "293b25ba03569f7b"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-11T06:14:48.588650+09:00",
-  "generated_at": "2026-12-14T06:14:50.070939+09:00",
-  "article_count": 10,
-  "sig": "88f3659e376d"
+  "from": "2026-12-11T22:47:50.263695+09:00",
+  "generated_at": "2026-12-14T22:49:44.632332+09:00",
+  "article_count": 13,
+  "sig": "bf4fade4dfcb"
  },
  "items": [
+  {
+   "id": "e52fe8c4287aed34",
+   "url": "https://au.rollingstone.com/music/music-news/jim-adkins-green-day-blink-182-feud-104391",
+   "title_original": "Jim Adkins on the Green Day–Blink-182 'Feud' Rumours",
+   "source": "Rolling Stone Australia",
+   "image": "https://images.thebrag.com/cdn-cgi/image/fit=crop,width=1200,height=628/https://images-r2-1.thebrag.com/rs/uploads/2024/08/blink182.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-14T03:45:45+00:00",
+   "title_ja": "Jim Adkinsが語るGreen DayとBlink-182の不仲説",
+   "summary_ja": "Jim Adkinsがインタビューで、Green DayとBlink-182の間に囁かれていた不仲の噂について言及している。",
+   "category": "メンバー・発言",
+   "band": "Green Day",
+   "artists": [
+    "Jim Adkins",
+    "Green Day",
+    "Blink-182"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "43ddbf3146d91ecf",
+   "url": "https://www.thatericalper.com/2026/12/13/celtic-punks-dropkick-murphys-soundtrack-irish-gang-drama-the-westies-with-dropped-on-my-head",
+   "title_original": "Celtic Punks Dropkick Murphys Soundtrack Irish Gang Drama The Westies With \"Dropped on My Head\"",
+   "source": "That Eric Alper",
+   "image": "https://www.thatericalper.com/wp-content/uploads/2026/12/download-2026-12-13T175828.474.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-13T22:58:54+00:00",
+   "title_ja": "Dropkick Murphysが新曲「Dropped on My Head」を公開",
+   "summary_ja": "ケルト・パンクのDropkick Murphysが、アイルランド系ギャングを描くドラマ『The Westies』のサウンドトラックから新曲をリリースした。",
+   "category": "新曲・新作",
+   "band": "Dropkick Murphys",
+   "artists": [
+    "Dropkick Murphys"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "46a8883c5a7b6108",
+   "url": "https://www.sbsun.com/2026/12/13/kroq-almost-acoustic-christmas-weezer-steals-the-show-sublime-honors-its-roots",
+   "title_original": "KROQ Almost Acoustic Christmas: Weezer steals the show, Sublime honors its roots",
+   "source": "San Bernardino Sun",
+   "image": "https://www.sbsun.com/wp-content/uploads/2026/12/TDB-L-ALMOSTACOUSTIC-1214-DK-04-1.jpg?w=6000&h=4000",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-13T21:32:46+00:00",
+   "title_ja": "KROQ主催クリスマスライブでWeezerが圧倒的なステージを披露",
+   "summary_ja": "恒例のKROQ主催イベント「Almost Acoustic Christmas」にて、Weezerが会場を沸かせる圧巻のパフォーマンスを見せた。",
+   "category": "ライブ・ツアー",
+   "band": "Weezer",
+   "artists": [
+    "Weezer",
+    "Sublime"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "5e1821788b01c03c",
    "url": "https://wisevoter.com/world/us/2026/12/13/fall-out-boy-aces-alternative-radio-number-one",
@@ -335,7 +399,28 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
+  },
+  {
+   "id": "4dd7d028d544fb8f",
+   "url": "https://www.radiorock.com.br/en/news/tom-delonge-51-blink-182-pentagon-ufo-videos",
+   "title_original": "Tom DeLonge at 51: from blink-182 to the Pentagon's UFO videos",
+   "source": "89 A Rádio Rock",
+   "image": "https://www.radiorock.com.br/api/media/file/tom-delonge-colonia-2012-a-savin-capa-1600x900.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-13T13:08:26.627000+00:00",
+   "title_ja": "51歳を迎えたTom DeLongeの軌跡を振り返る",
+   "summary_ja": "blink-182の活動からペンタゴンが公開したUFO映像の追及まで、Tom DeLongeの多岐にわたる足跡に迫る特集記事。",
+   "category": "メンバー・発言",
+   "band": "Blink-182",
+   "artists": [
+    "Tom DeLonge",
+    "Blink-182"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
   },
   {
    "id": "f60660db870f0fad",
@@ -7135,192 +7220,6 @@
    "artists": [
     "Ken Casey",
     "Dropkick Murphys"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "a66154df0fb0e773",
-   "url": "https://woub.org/2026/10/30/sonic-temple-2027-preview-iron-maiden-blink-182-lead-an-eclectic-lineup",
-   "title_original": "Sonic Temple 2027 Preview: Iron Maiden, Blink-182 Lead an Eclectic Lineup",
-   "source": "WOUB Public Media -",
-   "image": "https://woub.org/wp-content/uploads/2026/10/sonic-temple-featured.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T13:33:06+00:00",
-   "title_ja": "Sonic Temple 2027の出演者が発表",
-   "summary_ja": "2027年に開催される音楽フェス「Sonic Temple」のラインナップが発表され、Iron Maidenと共にBlink-182がヘッドライナーを務めることが明らかになった。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Iron Maiden"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "051d2366830b2b2b",
-   "url": "https://neonmusic.co.uk/misery-business-meaning",
-   "title_original": "Misery Business Meaning: Who Paramore's Hit Is About",
-   "source": "Neon Music",
-   "image": "https://neonmusic.co.uk/wp-content/uploads/2026/10/Paramore-Misery-Business-video-still.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T11:24:05+00:00",
-   "title_ja": "Paramoreの代表曲「Misery Business」の背景に迫る",
-   "summary_ja": "Paramoreの大ヒット曲「Misery Business」の歌詞や楽曲が持つ意味について解説されている。楽曲の誕生背景やメッセージ性が改めて振り返られている。",
-   "category": "その他",
-   "band": "Paramore",
-   "artists": [
-    "Paramore"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "5d4d2ec2956766ac",
-   "url": "https://www.indienative.com/2026/10/we-1192",
-   "title_original": "Weezer、1992年に録音された幻の初期音源『1192』を配信リリース！",
-   "source": "indienative",
-   "image": "https://www.indienative.com/wp-content/uploads/2026/10/weezer19921192.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-10-30T05:18:56+00:00",
-   "title_ja": "Weezer、1992年録音の幻の初期音源『1192』を配信開始",
-   "summary_ja": "Weezerが1992年にレコーディングされた貴重な初期音源『1192』をデジタルリリースした。ファン必聴のアーカイブ音源の登場となる。",
-   "category": "新曲・新作",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "4686d2114e74910c",
-   "url": "https://bluntmag.com.au/music/welcome-to-rockville-2027-lineup-blink-182-korn-faith-no-more",
-   "title_original": "Welcome To Rockville 2027 Unveils Huge Lineup Led by Blink-182, Korn and Faith No More",
-   "source": "Blunt Magazine",
-   "image": "https://images-1.bluntmag.com.au/cdn-cgi/image/f=auto,quality=80,fit=scale-down/https://images-1.bluntmag.com.au/uploads/2026/10/Untitled-design-6-2053741d40132b77c917557ac05f4f54.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T00:49:36+00:00",
-   "title_ja": "Welcome To Rockville 2027がBlink-182ら出演ラインナップ発表",
-   "summary_ja": "米音楽フェスティバル「Welcome To Rockville 2027」が出演ラインナップを発表した。Blink-182をはじめ、KornやFaith No Moreといった豪華アーティストがヘッドライナーを務める。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Korn",
-    "Faith No More"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "bffeedb711e5f281",
-   "url": "https://pitchfork.com/story/phoebe-bridgers-and-billie-eilish-are-in-my-chemical-romances-new-short-film",
-   "title_original": "Phoebe Bridgers and Billie Eilish Lend Their Voices to My Chemical Romance’s New Short Film",
-   "source": "Pitchfork",
-   "image": "https://media.pitchfork.com/photos/6ae3e1dd18f13886b80d0b03/16:9/w_1280,c_limit/unnamed%20(29).jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T00:28:52.545000+00:00",
-   "title_ja": "My Chemical Romanceの新短編映画に豪華アーティストが参加",
-   "summary_ja": "My Chemical Romanceが公開する新しい短編映画に、Phoebe BridgersやBillie Eilishが参加していることが明らかになった。",
-   "category": "映像・映画・書籍",
-   "band": "My Chemical Romance",
-   "artists": [
-    "Phoebe Bridgers",
-    "Billie Eilish",
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "60829d37f86d83e6",
-   "url": "https://chaoszine.net/after-all-we-are-all-just-kids-photo-report-of-simple-plans-show-in-zurich",
-   "title_original": "After all, we are all just kids! Photo report of Simple Plan’s show in Zurich",
-   "source": "Chaoszine",
-   "image": "https://chaoszine.net/wp-content/uploads/2026/10/simple-plan-zurich-2026-50.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T00:27:30+00:00",
-   "title_ja": "Simple Planのチューリッヒ公演を伝える写真レポート",
-   "summary_ja": "スイス・チューリッヒで開催されたSimple Planのライブの様子を、多数の写真とともに振り返るライブレポートが公開された。",
-   "category": "ライブ・ツアー",
-   "band": "Simple Plan",
-   "artists": [
-    "Simple Plan"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "89f8334bb035ebbd",
-   "url": "https://www.officialcharts.com/chart-news/my-chemical-romance-the-black-parade-uk-number-1-album",
-   "title_original": "My Chemical Romance march their way to first UK Number 1 album with The Black Parade",
-   "source": "Official Charts",
-   "image": "https://backstage.officialcharts.com/sites/default/files/2026-10/my-chemical-romance-the-black-parade-uk-number-1-album.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T00:00:00+00:00",
-   "title_ja": "MCR、初のUKアルバムチャート1位を獲得",
-   "summary_ja": "My Chemical Romanceが『The Black Parade』でキャリア初となるUKアルバムチャートのナンバーワンを成し遂げた。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "fea04b470b14ac50",
-   "url": "https://themusicuniverse.com/my-chemical-romance-launches-prelude-to-the-end-short-film",
-   "title_original": "My Chemical Romance launches ‘Prelude to the End’ short film",
-   "source": "The Music Universe",
-   "image": "https://themusicuniverse.com/wp-content/uploads/2026/10/mychemicalromancepreludefilm.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-29T23:20:59+00:00",
-   "title_ja": "My Chemical Romanceが短編映画を新たに公開",
-   "summary_ja": "My Chemical Romanceが新作の短編映画『Prelude to the End』を正式に発表し、公開されたことを伝えている。",
-   "category": "映像・映画・書籍",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "5c545f186076739d",
-   "url": "https://faroutmagazine.co.uk/at-the-height-of-green-days-fame-john-lydon-dismissed-them-as-silly-rich-fat-kids",
-   "title_original": "At the height of Green Day’s fame, John Lydon dismissed them as “silly rich fat kids”",
-   "source": "Far Out Magazine",
-   "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/02/John-Lydon-Singer-Sex-Pistols-2016-Far-Out-Magazine.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-29T22:41:39+00:00",
-   "title_ja": "全盛期のGreen Dayをジョン・ライドンが痛烈に批判",
-   "summary_ja": "Green Dayが全盛期を迎えていた頃、セックス・ピストルズのジョン・ライドンが彼らを「裕福で愚かな子どもたち」と一蹴していた話題。",
-   "category": "メンバー・発言",
-   "band": "Green Day",
-   "artists": [
-    "Green Day",
-    "John Lydon"
    ],
    "japan": false,
    "importance": 3,
