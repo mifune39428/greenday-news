@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T22:38:43.743658+09:00",
+ "updated_at": "2026-12-15T22:48:01.108142+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -46,10 +46,11 @@
   "ALT 98.7",
   "All Music Magazine UK",
   "Alternative Press",
+  "Atwood Magazine",
+  "Audacy",
   "BLABBERMOUTH.NET",
   "Backseat Mafia",
   "Berkeleyside",
-  "Big Country News |",
   "Billboard",
   "Blu-ray.com",
   "Blunt Magazine",
@@ -67,6 +68,7 @@
   "Coachella Valley Independent",
   "Consequence",
   "Coronado Eagle & Journal",
+  "Daily Kos",
   "Daily Tribune",
   "Dallas News",
   "Distorted Sound Magazine -",
@@ -93,6 +95,7 @@
   "JD Supra",
   "JamBase",
   "Jambands.com",
+  "K104.7",
   "KRFO-AM",
   "KSNV",
   "KarloBag.eu",
@@ -132,7 +135,6 @@
   "Newswav",
   "Noise11",
   "On Tap Sports Net",
-  "Orlando Weekly",
   "PUNKLOID",
   "Parade Magazine",
   "Paul Tan's Automotive News",
@@ -154,7 +156,6 @@
   "Rock News UK",
   "Rock Sound",
   "Rockum",
-  "Rolling Stone",
   "Rolling Stone Australia",
   "RouteNote",
   "SAYS",
@@ -171,13 +172,13 @@
   "SurvivorNet",
   "TVGuide.co.uk",
   "Tekedia",
-  "Texas Lifestyle Magazine",
   "That Eric Alper",
   "The 13th Floor",
   "The AU Review",
   "The Arts Shelf",
   "The Big Takeover",
   "The Charge",
+  "The Chenab Times",
   "The Desert Sun",
   "The Hofstra Chronicle",
   "The Honey POP",
@@ -227,56 +228,227 @@
   "stephanelarue.com",
   "theriffreport.co.uk",
   "upi",
+  "www.madridcitytourism.com",
   "山陽新聞",
   "映画.com",
   "激ロック",
   "매일경제",
   "조선일보"
  ],
- "count": 337,
- "detail_count": 241,
+ "count": 334,
+ "detail_count": 238,
  "digest": {
-  "headline": "Weezerが2027年ワールドツアー開催を発表",
+  "headline": "パンク・ロックシーンの最新動向とチャート席巻の3日間",
   "points": [
    {
-    "text": "Weezerが2027年に日本や欧州などを巡るワールドツアー「The Gathering」の開催を発表した。",
+    "text": "My Chemical Romanceの名盤『The Black Parade』がリリースから20年を経てBillboard 200で1位を獲得しました。",
     "ids": [
-     "fdb18347cc5c9dfc"
+     "3db89c00df8822bc"
     ]
    },
    {
-    "text": "Jim AdkinsがインタビューでGreen DayとBlink-182の不仲説について言及した。",
+    "text": "WeezerやFoo Fighters、SublimeらがKROQ主催の第35回クリスマス公演に出演し、会場を盛り上げました。",
     "ids": [
-     "e52fe8c4287aed34"
+     "0bfb34cf41500ce6",
+     "5fbe08bf5b868664",
+     "575abf24f2849b22"
     ]
    },
    {
-    "text": "Dropkick Murphysがドラマのサウンドトラックから新曲「Dropped on My Head」を公開した。",
+    "text": "Green Dayの過去の伝説的パフォーマンスやBlink-182の不仲説、Tom DeLongeの脱退と復帰に関する話題が注目を集めました。",
     "ids": [
-     "43ddbf3146d91ecf"
+     "e52fe8c4287aed34",
+     "81bafdbdc648a89e",
+     "4dd7d028d544fb8f"
     ]
    },
    {
-    "text": "Fall Out Boyの楽曲「ACES」がオルタナティブ・ラジオ・チャートで第1位を獲得した。",
+    "text": "Fall Out Boyの新曲ACESがオルタナティブ・ラジオ・チャートで第1位に輝きました。",
     "ids": [
      "5e1821788b01c03c"
     ]
    },
    {
-    "text": "WeezerがThe Linda Lindasを迎えてホリデーソングの共演などを行うなど、イベントに出演した。",
+    "text": "The Linda Lindasが政治的暴力に向き合う新曲を公開したほか、各地でのライブ出演や関連イベントの話題が報じられています。",
     "ids": [
+     "0b2988ca49dd749e",
      "7609c5a912630a07",
-     "293b25ba03569f7b"
+     "d31e9a6f419e62ca"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-11T22:47:50.263695+09:00",
-  "generated_at": "2026-12-14T22:49:44.632332+09:00",
-  "article_count": 13,
-  "sig": "bf4fade4dfcb"
+  "from": "2026-12-12T22:52:51.252976+09:00",
+  "generated_at": "2026-12-15T22:52:53.503207+09:00",
+  "article_count": 17,
+  "sig": "fd2ac3d23f75"
  },
  "items": [
+  {
+   "id": "d31e9a6f419e62ca",
+   "url": "https://www.dailykos.com/stories/2026/12/15/800141980/community/mo",
+   "title_original": "Morning Open Thread, Tuesday Dec 14th. Riot Grrrrl to The Linda Lindas to the BBC",
+   "source": "Daily Kos",
+   "image": "https://www.dailykos.com/wp-content/uploads/sites/2/2026/04/IMG_1836_6af6ed.jpeg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-15T11:30:00+00:00",
+   "title_ja": "The Linda Lindasなどを取り上げたDaily Kosの話題スレッド",
+   "summary_ja": "Daily Kosにて公開されたオープンスレッド記事において、Riot GrrrrlカルチャーやガールズバンドのThe Linda Lindas、BBCに関する話題が紹介された。",
+   "category": "その他",
+   "band": "The Linda Lindas",
+   "artists": [
+    "The Linda Lindas"
+   ],
+   "japan": false,
+   "importance": 1,
+   "has_detail": true
+  },
+  {
+   "id": "0bfb34cf41500ce6",
+   "url": "https://www.imdb.com/news/ni66154865",
+   "title_original": "Foo Fighters, Weezer Celebrate at Kroq’s 35th Almost Acoustic Christmas",
+   "source": "IMDb",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-15T10:06:52+00:00",
+   "title_ja": "WeezerやFoo FightersがKROQの第35回アコースティック公演に出演",
+   "summary_ja": "WeezerとFoo Fightersが、ラジオ局KROQ主催による第35回「Almost Acoustic Christmas」公演に参加し、イベントの開催をステージで祝った。",
+   "category": "フェス出演",
+   "band": "Weezer",
+   "artists": [
+    "Weezer",
+    "Foo Fighters"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "5fbe08bf5b868664",
+   "url": "https://thechenabtimes.com/2026/12/15/foo-fighters-weezer-and-sublime-headline-kroqs-35th-annual-almost-acoustic-christmas",
+   "title_original": "Foo Fighters, Weezer, and Sublime Headline KROQ’s 35th Annual Almost Acoustic Christmas",
+   "source": "The Chenab Times",
+   "image": "https://thechenabtimes.com/wp-content/uploads/2026/12/A-male-musician-tuning-his-guitar-on-stage-before-a-live-per.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-15T08:18:45+00:00",
+   "title_ja": "Weezer、Foo Fighters、SublimeがKROQ恒例クリスマス公演に出演",
+   "summary_ja": "第35回を迎えたKROQの恒例イベント「Almost Acoustic Christmas」にて、Weezer、Foo Fighters、Sublimeがヘッドライナーを務めた。",
+   "category": "フェス出演",
+   "band": "Weezer",
+   "artists": [
+    "Weezer",
+    "Foo Fighters",
+    "Sublime"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "560696f28c658a46",
+   "url": "https://www.madridcitytourism.com/en/whats-on/the-interrupters-primavera-tours-riviera",
+   "title_original": "The Interrupters (Primavera Tours)",
+   "source": "www.madridcitytourism.com",
+   "image": "https://cms.madridcitytourism.com/public/dam/jcr:d52a5b66-8d99-491c-9cfd-260008fd4b84",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-14T19:33:34+00:00",
+   "title_ja": "The Interruptersがプリマヴェーラ・ツアーの一環で公演を開催",
+   "summary_ja": "The Interruptersが「Primavera Tours」の一環として、スペイン・マドリードでのライブ公演を開催することが現地観光ポータルサイトにて案内された。",
+   "category": "ライブ・ツアー",
+   "band": "The Interrupters",
+   "artists": [
+    "The Interrupters"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "572ae03a195875bb",
+   "url": "https://www.madridcitytourism.com/en/whats-on/fall-out-boy-movistar-arena",
+   "title_original": "Fall Out Boy",
+   "source": "www.madridcitytourism.com",
+   "image": "https://cms.madridcitytourism.com/public/dam/jcr:169f83b0-f130-4436-9b52-0b14ca2e4528",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-14T19:33:33+00:00",
+   "title_ja": "Fall Out Boyのライブ公演情報がマドリード観光サイトに登場",
+   "summary_ja": "スペイン・マドリードの観光ポータルサイトにて、Fall Out Boyのライブ公演やツアーに関する情報が掲載され、現地でのイベント開催案内が公開されている。",
+   "category": "ライブ・ツアー",
+   "band": "Fall Out Boy",
+   "artists": [
+    "Fall Out Boy"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "0b2988ca49dd749e",
+   "url": "https://atwoodmagazine.com/lboh-the-linda-lindas-blood-on-our-hands-song-review",
+   "title_original": "The Linda Lindas Confront Political Violence and Collective Complicity on “Blood on Our Hands”",
+   "source": "Atwood Magazine",
+   "image": "https://atwoodmagazine.com/wp-content/uploads/2026/12/The-Linda-Lindas-by-Jaxon-Whittingham.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-14T17:55:51+00:00",
+   "title_ja": "The Linda Lindasが楽曲「Blood on Our Hands」で政治的暴力へ対峙",
+   "summary_ja": "The Linda Lindasが楽曲「Blood on Our Hands」を通して、政治的暴力や社会的な連帯責任といったテーマに向き合っています。力強いメッセージ性を込めた作品として注目を集めています。",
+   "category": "新曲・新作",
+   "band": "The Linda Lindas",
+   "artists": [
+    "The Linda Lindas"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "575abf24f2849b22",
+   "url": "https://www.audacy.com/national/music/backstage-at-almost-acoustic-christmas-with-foo-fighters-weezer-sublime-and-more",
+   "title_original": "Backstage at 'Almost Acoustic Christmas' with Foo Fighters, Weezer, Sublime, and more",
+   "source": "Audacy",
+   "image": "https://www.audacy.com/media-library/foo-fighters.jpg?id=68925507&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-14T16:43:33+00:00",
+   "title_ja": "Foo FightersやWeezerらが登場する「Almost Acoustic Christmas」の裏側",
+   "summary_ja": "クリスマス恒例のイベント「Almost Acoustic Christmas」のバックステージの模様が公開され、出演したFoo FightersやWeezer、Sublimeなどの裏での様子が取り上げられています。",
+   "category": "フェス出演",
+   "band": "Weezer",
+   "artists": [
+    "Foo Fighters",
+    "Weezer",
+    "Sublime"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "3db89c00df8822bc",
+   "url": "https://k1047.com/2026/12/14/my-chemical-romances-the-black-parade-hits-no-1-on-billboard-200-after-20-years",
+   "title_original": "My Chemical Romance’s ‘The Black Parade’ Hits No. 1 on Billboard 200 After 20 Years",
+   "source": "K104.7",
+   "image": "https://k1047.com/uploads/2026/12/GettyImages-1931669681-1-e1797256998232.jpg?auto=webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-14T14:19:57+00:00",
+   "title_ja": "My Chemical Romanceの『The Black Parade』が20年を経て全米1位を獲得",
+   "summary_ja": "My Chemical Romanceの名盤『The Black Parade』が、リリースから20年という節目を経て、Billboard 200アルバム・チャートで1位を獲得したことが発表されました。",
+   "category": "チャート・受賞",
+   "band": "My Chemical Romance",
+   "artists": [
+    "My Chemical Romance"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "e52fe8c4287aed34",
    "url": "https://au.rollingstone.com/music/music-news/jim-adkins-green-day-blink-182-feud-104391",
@@ -423,6 +595,27 @@
    "has_detail": true
   },
   {
+   "id": "856c0bbc94228147",
+   "url": "https://www.newsbreak.com/ippsec-308967965/5067045132373-at-germany-s-bizarre-festival-in-2001-green-day-created-one-of-their-most-legendary-live-moments-when-billie-joe-armstrong-pulled-a-fan-on-stage-and-caughtoncamera-toofunnytoscroll",
+   "title_original": "At Germany’s Bizarre Festival in 2001, Green Day created one of their most legendary live moments when Billie Joe Armstrong pulled a fan on stage and #CaughtOnCamera #TooFunnyToScroll",
+   "source": "NewsBreak: Local News & Alerts",
+   "image": "https://dcusoqhsuupgy.cloudfront.net/cover/gFvoe000_cover_with_play_icon.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-13T08:29:00+00:00",
+   "title_ja": "Green Dayが2001年のドイツのフェスでファンをステージに上げた伝説的場面",
+   "summary_ja": "2001年にドイツで開催された「Bizarre Festival」にて、Green DayのBillie Joe Armstrongが観客をステージ上に呼び寄せた伝説的なパフォーマンスが話題を呼んでいます。",
+   "category": "ライブ・ツアー",
+   "band": "Green Day",
+   "artists": [
+    "Green Day",
+    "Billie Joe Armstrong"
+   ],
+   "japan": false,
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
    "id": "f60660db870f0fad",
    "url": "https://laist.com/brief/news/los-angeles-activities/linda-lindas-new-album-gotta-get-out",
    "title_original": "The Linda Lindas",
@@ -463,6 +656,26 @@
    "japan": false,
    "importance": 3,
    "has_detail": true
+  },
+  {
+   "id": "f44506ed124e4f07",
+   "url": "https://www.newsbreak.com/ippsec-308967965/5065327764627-released-in-2004-on-american-idiot-boulevard-of-broken-dreams-by-green-day-became-one-of-the-band-s-biggest-songs-because-of-how-deeply-people-conn-firstvideochallenge-spreadthelove",
+   "title_original": "Released in 2004 on American Idiot, “Boulevard of Broken Dreams” by Green Day became one of the band’s biggest songs because of how deeply people conn #FirstVideoChallenge #SpreadTheLove",
+   "source": "NewsBreak: Local News & Alerts",
+   "image": "https://dcusoqhsuupgy.cloudfront.net/cover/wvloe000_cover_with_play_icon.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-12T06:53:14+00:00",
+   "title_ja": "Green Dayの2004年のヒット曲「Boulevard of Broken Dreams」の魅力",
+   "summary_ja": "2004年に発表されたアルバム『American Idiot』に収録されているGreen Dayの楽曲「Boulevard of Broken Dreams」は、人々の深い共感を集めたことでバンドを代表する大ヒット曲の一つとなっています。",
+   "category": "その他",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 2,
+   "detail_tries": 1
   },
   {
    "id": "416069bbd1d2d34d",
@@ -6950,279 +7163,6 @@
    ],
    "japan": false,
    "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "f703e75b0a0a3ce2",
-   "url": "https://consequence.net/2026/10/my-chemical-romance-plans-for-new-album",
-   "title_original": "My Chemical Romance Confirm Plans for New Album",
-   "source": "Consequence",
-   "image": "https://consequence.net/wp-content/uploads/2025/09/My-Chemical-Romance.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-31T12:53:59+00:00",
-   "title_ja": "My Chemical Romance、ニューアルバムのリリース計画を正式に確認",
-   "summary_ja": "My Chemical Romanceが新作アルバムのリリースに向けた具体的な計画を進めていることを正式に認めた。長年の沈黙を破る本格的な動きが始まっている。",
-   "category": "新曲・新作",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "b9498b1493b83a50",
-   "url": "https://www.kerrang.com/welcome-to-twilight-town-mall-fall-out-boy-are-teasing-something-new-album-rumours-patrick-stump-pete-wentz",
-   "title_original": "“Welcome To Twilight Town Mall”: Fall Out Boy are teasing something",
-   "source": "Kerrang!",
-   "image": "https://transforms.kerrang.com/production/images/Fall-Out-Boy-2023-promo-3.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1679658951&s=de6348f6b798e701225034d417fb5dd5",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-31T11:50:00+00:00",
-   "title_ja": "Fall Out Boyが謎の予告「Welcome To Twilight Town Mall」",
-   "summary_ja": "Fall Out Boyが新プロジェクトを示唆する匂わせティザーを公開し、「Welcome To Twilight Town Mall」という謎のキーワードがファンの間で話題となっている。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "cc34f61903dbb5cf",
-   "url": "https://www.nme.com/news/music/my-chemical-romance-gerard-way-plans-new-album-2027-touring-2028-3974719",
-   "title_original": "My Chemical Romance's Gerard Way reveals plans to make new album in 2027 and return to touring in 2028",
-   "source": "NME",
-   "image": "https://www.nme.com/wp-content/uploads/2026/10/gerard_my_chemical_romance.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-31T08:42:13+00:00",
-   "title_ja": "Gerard Wayが2027年の新作アルバム制作と2028年のツアー復帰を告白",
-   "summary_ja": "My Chemical RomanceのGerard Wayが、2027年に新たなアルバムを制作し、2028年にはツアー活動へ本格的に復帰する計画を明らかにした。",
-   "category": "新曲・新作",
-   "band": "My Chemical Romance",
-   "artists": [
-    "Gerard Way",
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "a135a529c838c8cc",
-   "url": "https://www.yahoo.com/entertainment/music/articles/fall-boy-teases-welcome-twilight-082622816.html",
-   "title_original": "Fall Out Boy teases ‘Welcome to Twilight Mall’",
-   "source": "Yahoo",
-   "image": "https://s.yimg.com/lo/mysterio/api/c9a69c702c9515e27c2b33a659b58522efc886ccb2c7d0fd51ef438187f2e2f8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnewsnation_articles_600%2F9e8c5b28ddf71643b936b69271184a5f.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-31T08:26:22+00:00",
-   "title_ja": "Fall Out Boyが新プロジェクトを匂わせる",
-   "summary_ja": "Fall Out Boyが「Welcome to Twilight Mall」と題した新たな予告やヒントをファンに向けて公開した。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "45316d3290e5cc85",
-   "url": "https://news.ssbcrack.com/my-chemical-romance-celebrates-20th-anniversary-of-the-black-parade-with-short-film-and-expanded-album-edition",
-   "title_original": "My Chemical Romance Celebrates 20th Anniversary of The Black Parade with Short Film and Expanded Album Edition",
-   "source": "SSBCrack",
-   "image": "https://news.ssbcrack.com/wp-content/uploads/2026/10/My-Chemical-Romance-Celebrates-20th-Anniversary-of-The-Black-Parade.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-31T07:43:45+00:00",
-   "title_ja": "MCRが『The Black Parade』20周年を記念",
-   "summary_ja": "My Chemical Romanceが名盤『The Black Parade』の発売20周年を記念し、短編映画の公開と拡張版アルバムのリリースを発表した。",
-   "category": "再発・記念盤",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "3fadaffb5c78731e",
-   "url": "https://themosh.net/2027-welcome-to-rockville-lineup",
-   "title_original": "Korn, Bad Omens, Pierce The Veil & Blink-182 Set To Headline 2027 Welcome To Rockville",
-   "source": "The Mosh Network",
-   "image": "http://themosh.net/wp-content/uploads/2026/10/welcometorockville2027.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T23:45:25+00:00",
-   "title_ja": "Blink-182が2027年「Welcome To Rockville」のヘッドライナーに決定",
-   "summary_ja": "2027年に開催される大規模フェス「Welcome To Rockville」のヘッドライナーが発表された。Blink-182をはじめ、Korn、Bad Omens、Pierce The Veilの出演が決定している。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Korn",
-    "Bad Omens",
-    "Pierce The Veil"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "94c9ab4670229f7f",
-   "url": "https://www.orlandoweekly.com/music/photos-the-linda-lindas-rat-utopia-experiment-and-s-m-o-p-brought-next-wave-energy-to-the-social",
-   "title_original": "Photos: The Linda Lindas, Rat Utopia Experiment and S.M.O.P. brought next-wave energy to the Social",
-   "source": "Orlando Weekly",
-   "image": "https://www.orlandoweekly.com/wp-content/uploads/2026/10/Linda-Lindas-at-the-Social-by-Jim-Leatherman_6895.jpeg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T21:26:01+00:00",
-   "title_ja": "The Linda Lindasらがフロリダ州オーランドのライブハウスで熱いステージを披露",
-   "summary_ja": "The Linda LindasがRat Utopia ExperimentやS.M.O.P.と共にオーランドのライブハウス「Social」で次世代のエネルギーに満ちた公演を開催した。",
-   "category": "ライブ・ツアー",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "e3de3296bf860293",
-   "url": "https://chorus.fm/news/fall-out-boy-tease",
-   "title_original": "Fall Out Boy Tease",
-   "source": "chorus.fm",
-   "image": "https://chorus.fm/wp-content/uploads/2023/01/fall-out-boy.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T20:43:44+00:00",
-   "title_ja": "Fall Out Boyが新たな展開を示唆するティザーを公開",
-   "summary_ja": "Fall Out Boyが新たな告知に向けたティザー動画を公開した。具体的な発表内容は明かされていないものの、バンドの今後の動きにファンからの期待と注目が集まっている。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "9696396b1286159d",
-   "url": "https://www.jambase.com/article/welcome-to-rockville-festival-lineup-2027",
-   "title_original": "Welcome To Rockville 2027 Lineup: Korn, Blink-182, Bad Omens, Pierce The Veil & More",
-   "source": "JamBase",
-   "image": "https://www.jambase.com/wp-content/uploads/2026/10/welcome-to-rockville-apex-stage-facebook-1480x832.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T19:48:05+00:00",
-   "title_ja": "Welcome To Rockville 2027の出演者が発表",
-   "summary_ja": "大規模ロックフェス「Welcome To Rockville 2027」の出演ラインナップが発表され、Blink-182らが名を連ねた。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Korn"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "18aa32eb7d1c1b9f",
-   "url": "https://texaslifestylemag.com/entertainment/music/weezer",
-   "title_original": "Weezer Brings The Gathering to Austin’s Moody Center with The Shins and Silversun Pickups",
-   "source": "Texas Lifestyle Magazine",
-   "image": "https://media.texaslifestylemag.com/wp-content/uploads/2026/10/30133451/00-Weezer-scaled.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T19:26:04+00:00",
-   "title_ja": "WeezerがオースティンのMoody Centerで公演を開催",
-   "summary_ja": "WeezerがThe ShinsやSilversun Pickupsと共に、オースティンのMoody Centerでコンサートを実施する。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer",
-    "The Shins",
-    "Silversun Pickups"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "464d0b56da26fbf1",
-   "url": "https://www.rollingstone.com/music/music-news/dropkick-murphys-ken-casey-bruce-springsteen-interview-1235650482",
-   "title_original": "Dropkick Murphys Singer Interviews Bruce Springsteen, Joan Baez, Chuck D for New Video Series",
-   "source": "Rolling Stone",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T18:49:26+00:00",
-   "title_ja": "Dropkick Murphysのボーカルが新映像シリーズでレジェンドたちと対談",
-   "summary_ja": "Dropkick Murphysのフロントマンが新たな映像シリーズを始動させ、Bruce Springsteen、Joan Baez、Chuck Dといった音楽界のレジェンドたちにインタビューを行った。",
-   "category": "映像・映画・書籍",
-   "band": "Dropkick Murphys",
-   "artists": [
-    "Dropkick Murphys",
-    "Bruce Springsteen",
-    "Joan Baez",
-    "Chuck D"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "18b5236de5b6d1ba",
-   "url": "https://www.bigcountrynewsconnection.com/the-offspring-pennywise-and-more-to-unite-for-t-s-o-l-s-mike-roche-benefit-performance",
-   "title_original": "The Offspring, Pennywise and more to unite for T.S.O.L.’s Mike Roche benefit performance",
-   "source": "Big Country News |",
-   "image": "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/2801/2026/10/30084008/shutterstock_2380638875-1320437.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T15:40:08+00:00",
-   "title_ja": "The OffspringやPennywiseらがチャリティ公演に参加",
-   "summary_ja": "T.S.O.L.のMike Rocheを支援するため、The OffspringやPennywiseをはじめとするバンドが集結し、チャリティライブを開催する。",
-   "category": "ライブ・ツアー",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring",
-    "Pennywise",
-    "Mike Roche"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "02b8899a4729ad2d",
-   "url": "https://themusicuniverse.com/dropkick-murphys-ken-casey-launches-anti-trump-all-star-interview-series",
-   "title_original": "Dropkick Murphys’ Ken Casey launches anti-Trump all-star interview series",
-   "source": "The Music Universe",
-   "image": "https://themusicuniverse.com/wp-content/uploads/2026/10/homeofthebravebackstage.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-30T15:00:24+00:00",
-   "title_ja": "Dropkick MurphysのKen Caseyが反トランプ企画を開始",
-   "summary_ja": "Dropkick MurphysのKen Caseyが、反トランプを掲げたオールスターによるインタビューシリーズを新たにスタートさせた。",
-   "category": "メンバー・発言",
-   "band": "Dropkick Murphys",
-   "artists": [
-    "Ken Casey",
-    "Dropkick Murphys"
-   ],
-   "japan": false,
-   "importance": 3,
    "has_detail": true
   }
  ]
