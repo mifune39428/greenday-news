@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T22:48:01.108142+09:00",
+ "updated_at": "2026-12-16T17:26:15.658907+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -232,58 +232,99 @@
   "山陽新聞",
   "映画.com",
   "激ロック",
+  "音楽業界総合情報サイト",
   "매일경제",
   "조선일보"
  ],
- "count": 334,
- "detail_count": 238,
+ "count": 333,
+ "detail_count": 236,
  "digest": {
-  "headline": "パンク・ロックシーンの最新動向とチャート席巻の3日間",
+  "headline": "パンクシーンの最新動向とMCRの快挙",
   "points": [
    {
-    "text": "My Chemical Romanceの名盤『The Black Parade』がリリースから20年を経てBillboard 200で1位を獲得しました。",
+    "text": "My Chemical Romanceの名盤『The Black Parade』がリリースから20年を経て全米1位を獲得した。",
     "ids": [
      "3db89c00df8822bc"
     ]
    },
    {
-    "text": "WeezerやFoo Fighters、SublimeらがKROQ主催の第35回クリスマス公演に出演し、会場を盛り上げました。",
-    "ids": [
-     "0bfb34cf41500ce6",
-     "5fbe08bf5b868664",
-     "575abf24f2849b22"
-    ]
-   },
-   {
-    "text": "Green Dayの過去の伝説的パフォーマンスやBlink-182の不仲説、Tom DeLongeの脱退と復帰に関する話題が注目を集めました。",
+    "text": "Green Dayの過去の伝説的パフォーマンスやBlink-182の不仲説、Tom DeLongeの脱退と復帰に関する話題が注目を集めた。",
     "ids": [
      "e52fe8c4287aed34",
      "81bafdbdc648a89e",
-     "4dd7d028d544fb8f"
+     "856c0bbc94228147"
     ]
    },
    {
-    "text": "Fall Out Boyの新曲ACESがオルタナティブ・ラジオ・チャートで第1位に輝きました。",
+    "text": "Fall Out BoyやHayley Williamsら250組を超えるアーティストがチケットの高額転売反対運動に参加した。",
     "ids": [
-     "5e1821788b01c03c"
+     "45706086d7542c44"
     ]
    },
    {
-    "text": "The Linda Lindasが政治的暴力に向き合う新曲を公開したほか、各地でのライブ出演や関連イベントの話題が報じられています。",
+    "text": "WeezerやFoo FightersがKROQ主催のクリスマス公演に出演し、会場を盛り上げた。",
     "ids": [
-     "0b2988ca49dd749e",
-     "7609c5a912630a07",
-     "d31e9a6f419e62ca"
+     "0bfb34cf41500ce6",
+     "5fbe08bf5b868664",
+     "46a8883c5a7b6108"
+    ]
+   },
+   {
+    "text": "The OffspringがAWAの推しアーティストTOP30で1位に選出された。",
+    "ids": [
+     "52812da30ada2c82"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-12T22:52:51.252976+09:00",
-  "generated_at": "2026-12-15T22:52:53.503207+09:00",
-  "article_count": 17,
-  "sig": "fd2ac3d23f75"
+  "from": "2026-12-13T17:26:26.419886+09:00",
+  "generated_at": "2026-12-16T17:26:29.348347+09:00",
+  "article_count": 18,
+  "sig": "f4e08a013aa3"
  },
  "items": [
+  {
+   "id": "52812da30ada2c82",
+   "url": "https://www.musicman.co.jp/business/757153",
+   "title_original": "AWA、「先週いちばん推されたアーティストTOP30」発表 The Offspringが1位",
+   "source": "音楽業界総合情報サイト",
+   "image": "",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-16T01:08:03+00:00",
+   "title_ja": "AWAの先週の推しアーティストTOP30でThe Offspringが1位を獲得",
+   "summary_ja": "音楽ストリーミングサービスAWAが発表した「先週いちばん推されたアーティストTOP30」において、The Offspringが1位に選出されたことを伝えている。",
+   "category": "チャート・受賞",
+   "band": "The Offspring",
+   "artists": [
+    "The Offspring"
+   ],
+   "japan": true,
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
+   "id": "45706086d7542c44",
+   "url": "https://recklesspress.com/news/fall-out-boy-hayley-williams-and-all-time-low-among-250-artists-uniting-to-fight-ticket-touting",
+   "title_original": "Fall Out Boy, Hayley Williams and All Time Low among 250+ artists uniting to fight ticket touting",
+   "source": "Reckless Press",
+   "image": "https://recklesspress.com/wp-content/uploads/2026/12/img_6174.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-15T15:12:28+00:00",
+   "title_ja": "Fall Out BoyやHayley Williamsらがチケット高額転売への反対運動に参加",
+   "summary_ja": "Fall Out BoyやHayley Williams、All Time Lowら250組を超えるアーティストが、チケットの不正転売や高額転売に対抗するため団結した。",
+   "category": "その他",
+   "band": "Fall Out Boy",
+   "artists": [
+    "Fall Out Boy",
+    "Hayley Williams",
+    "All Time Low"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "d31e9a6f419e62ca",
    "url": "https://www.dailykos.com/stories/2026/12/15/800141980/community/mo",
@@ -323,7 +364,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "5fbe08bf5b868664",
@@ -427,7 +468,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "3db89c00df8822bc",
@@ -613,7 +654,7 @@
    ],
    "japan": false,
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "f60660db870f0fad",
@@ -675,7 +716,7 @@
    ],
    "japan": false,
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "416069bbd1d2d34d",
@@ -7101,68 +7142,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "6fdc706ef5339751",
-   "url": "https://themosh.net/my-chemical-romance-new-album-2027-plans",
-   "title_original": "My Chemical Romance Reveal 2027 Album Plans, Reunite With The Used For Rare Live Collaborations",
-   "source": "The Mosh Network",
-   "image": "http://themosh.net/wp-content/uploads/2025/04/My-Chemical-Romance-2025.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-31T20:30:37+00:00",
-   "title_ja": "My Chemical Romanceが2027年新作アルバム発表へ",
-   "summary_ja": "My Chemical Romanceが2027年に向けて新作アルバムの計画を明かし、The Usedとの貴重なライブ共演も実現させた。",
-   "category": "新曲・新作",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance",
-    "The Used"
-   ],
-   "japan": false,
-   "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "fc40db6b759933d3",
-   "url": "https://chaoszine.net/my-chemical-romance-new-album-2027-the-used-reunion",
-   "title_original": "My Chemical Romance reveal plans for new album in 2027 and added some rarities in their setlist",
-   "source": "Chaoszine",
-   "image": "https://chaoszine.net/wp-content/uploads/2026/10/my-chemical-romance.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-31T19:22:36+00:00",
-   "title_ja": "My Chemical Romance、2027年発売の新作とセットリスト変更を予告",
-   "summary_ja": "My Chemical Romanceが2027年の新作アルバムリリース計画を明かし、ライブのセットリストにはレア曲を取り入れるサプライズもあったと報じられている。",
-   "category": "新曲・新作",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "81fd4982f44656dd",
-   "url": "https://stereogum.com/2516212/my-chemical-romance-bring-out-bert-mccracken-confirm-plans-for-new-album/news",
-   "title_original": "My Chemical Romance Bring Out Bert McCracken, Confirm Plans For New Album",
-   "source": "Stereogum",
-   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/10/IMG_0762.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-10-31T17:59:29+00:00",
-   "title_ja": "My Chemical Romance、ライブで新作を発表しBert McCrackenが共演",
-   "summary_ja": "My Chemical Romanceがライブステージで新作アルバムの計画を明かしたほか、Bert McCrackenをゲストに迎えて会場を大いに沸かせた。",
-   "category": "新曲・新作",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance",
-    "Bert McCracken"
-   ],
-   "japan": false,
-   "importance": 5,
    "has_detail": true
   }
  ]
