@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T17:26:15.658907+09:00",
+ "updated_at": "2026-12-17T05:57:07.821843+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -89,7 +89,6 @@
   "IQ Magazine",
   "Icon Vs. Icon",
   "Impericon",
-  "InMusic Blog",
   "IndulgExpress",
   "Interview Magazine",
   "JD Supra",
@@ -157,6 +156,7 @@
   "Rock Sound",
   "Rockum",
   "Rolling Stone Australia",
+  "Rolling Stone Canada",
   "RouteNote",
   "SAYS",
   "SSBCrack",
@@ -164,6 +164,7 @@
   "San Francisco Bay Times",
   "San Francisco Chronicle",
   "Songfacts",
+  "Sonic Perspectives",
   "Sortir à Paris",
   "Speaks Media",
   "Spectrum Culture",
@@ -236,53 +237,227 @@
   "매일경제",
   "조선일보"
  ],
- "count": 333,
- "detail_count": 236,
+ "count": 338,
+ "detail_count": 238,
  "digest": {
-  "headline": "パンクシーンの最新動向とMCRの快挙",
+  "headline": "Green Dayメンバーが新作語る",
   "points": [
    {
-    "text": "My Chemical Romanceの名盤『The Black Parade』がリリースから20年を経て全米1位を獲得した。",
+    "text": "Tré CoolとSara Roseがデビュー作の背景と想いを語った",
     "ids": [
-     "3db89c00df8822bc"
+     "e07e7c52429b0614"
     ]
    },
    {
-    "text": "Green Dayの過去の伝説的パフォーマンスやBlink-182の不仲説、Tom DeLongeの脱退と復帰に関する話題が注目を集めた。",
+    "text": "Jim AdkinsがGreen DayとBlink-182の不仲噂についてコメントした",
     "ids": [
-     "e52fe8c4287aed34",
-     "81bafdbdc648a89e",
-     "856c0bbc94228147"
+     "e52fe8c4287aed34"
     ]
    },
    {
-    "text": "Fall Out BoyやHayley Williamsら250組を超えるアーティストがチケットの高額転売反対運動に参加した。",
-    "ids": [
-     "45706086d7542c44"
-    ]
-   },
-   {
-    "text": "WeezerやFoo FightersがKROQ主催のクリスマス公演に出演し、会場を盛り上げた。",
-    "ids": [
-     "0bfb34cf41500ce6",
-     "5fbe08bf5b868664",
-     "46a8883c5a7b6108"
-    ]
-   },
-   {
-    "text": "The OffspringがAWAの推しアーティストTOP30で1位に選出された。",
+    "text": "The OffspringがAWAの先週の推しアーティストTOP30で首位を獲得した",
     "ids": [
      "52812da30ada2c82"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-13T17:26:26.419886+09:00",
-  "generated_at": "2026-12-16T17:26:29.348347+09:00",
-  "article_count": 18,
-  "sig": "f4e08a013aa3"
+  "from": "2026-12-14T05:58:01.598073+09:00",
+  "generated_at": "2026-12-17T05:58:28.450588+09:00",
+  "article_count": 22,
+  "sig": "2d719290230c"
  },
  "items": [
+  {
+   "id": "f9067d61b059de37",
+   "url": "https://ca.rollingstone.com/music/deryck-whibley-sum-41-fat-lip-reimagined-version",
+   "title_original": "Sum 41's \"Fat Lip\" Gets an Acoustic Reworking From Deryck Whibley",
+   "source": "Rolling Stone Canada",
+   "image": "https://ca.rollingstone.com/media-library/image.png?id=68708821&width=1200&height=600&coordinates=0%2C31%2C0%2C32",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-16T20:20:43+00:00",
+   "title_ja": "Sum 41の代表曲「Fat Lip」がアコースティック仕様に",
+   "summary_ja": "Sum 41のDeryck Whibleyがソロデビューに向けて、「Fat Lip」をアコースティック調にアレンジした新バージョンを発表した。",
+   "category": "新曲・新作",
+   "band": "Sum 41",
+   "artists": [
+    "Sum 41",
+    "Deryck Whibley"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "6f9da915b2e98e4e",
+   "url": "https://www.sonicperspectives.com/news/sum-41s-deryck-whibley-gives-fat-lip-a-strings-and-piano-rebuild-for-his-solo-debut",
+   "title_original": "SUM 41’s DERYCK WHIBLEY Gives “Fat Lip” A Strings-And-Piano Rebuild For His Solo Debut",
+   "source": "Sonic Perspectives",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-16T17:45:03+00:00",
+   "title_ja": "Deryck Whibleyが「Fat Lip」をピアノと弦楽器でセルフカバー",
+   "summary_ja": "Sum 41のDeryck Whibleyがソロデビュー作に向け、代表曲「Fat Lip」をピアノとストリングス主体で再構築して披露した。",
+   "category": "新曲・新作",
+   "band": "Sum 41",
+   "artists": [
+    "Sum 41",
+    "Deryck Whibley"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "1007350281e6520c",
+   "url": "https://www.nme.com/news/music/weezer-follow-geese-in-teaming-up-with-sub-sun-to-design-sunglasses-3979136",
+   "title_original": "Weezer follow Geese in teaming up with Sub Sun to design sunglasses",
+   "source": "NME",
+   "image": "https://www.nme.com/wp-content/uploads/2026/12/weezer@2000x1270.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-16T17:03:38+00:00",
+   "title_ja": "WeezerがSub Sunとコラボしてサングラスをデザイン",
+   "summary_ja": "WeezerがSub Sunとタッグを組み、オリジナルデザインのサングラスを制作したことが報じられている。",
+   "category": "その他",
+   "band": "Weezer",
+   "artists": [
+    "Weezer",
+    "Geese",
+    "Sub Sun"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "c84e2745c3c749e0",
+   "url": "https://www.rocknews.co.uk/deryck-whibley-fat-lip-diamond-version",
+   "title_original": "Fat Lip Diamond Version: Deryck Whibley reimagines Sum 41",
+   "source": "Rock News UK",
+   "image": "https://www.rocknews.co.uk/wp-content/uploads/2026/12/deryck-whibley-fat-lip-featured.png",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-16T15:49:12+00:00",
+   "title_ja": "Deryck WhibleyがSum 41の名曲を新解釈",
+   "summary_ja": "Sum 41のDeryck Whibleyが、「Fat Lip」の新バージョンをソロアルバム『Diamonds Of The Night: Vol. 1』からリリースした。",
+   "category": "新曲・新作",
+   "band": "Sum 41",
+   "artists": [
+    "Deryck Whibley",
+    "Sum 41"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "e8e9d0f75e54f7a7",
+   "url": "https://chaoszine.net/deryck-whibley-reinvents-sum-41s-fat-lip-for-his-debut-solo-album",
+   "title_original": "Deryck Whibley reinvents Sum 41’s “Fat Lip” for his debut solo album",
+   "source": "Chaoszine",
+   "image": "https://chaoszine.net/wp-content/uploads/2024/11/sum-41-munich-olympiahalle-2024-42-of-45.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-16T13:58:12+00:00",
+   "title_ja": "Deryck Whibleyがソロアルバムで「Fat Lip」を再構築",
+   "summary_ja": "Deryck Whibleyが自身のデビュー・ソロアルバムに向けて、Sum 41の「Fat Lip」を新たにアレンジして発表した。",
+   "category": "新曲・新作",
+   "band": "Sum 41",
+   "artists": [
+    "Deryck Whibley",
+    "Sum 41"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "f9448d55645ff8ab",
+   "url": "https://www.allmusicmagazine.co.uk/post/deryck-whibley-fat-lip-reimagined-single-and-video-out-now-sum-41-solo-album-due-19-march-2027",
+   "title_original": "Deryck Whibley 'Fat Lip' Reimagined Single And Video Out Now: Sum 41 Solo Album Due 19 March 2027",
+   "source": "All Music Magazine UK",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-16T11:52:27+00:00",
+   "title_ja": "Deryck Whibleyがソロアルバムの発売と新曲を発表",
+   "summary_ja": "Sum 41のDeryck Whibleyが、「Fat Lip」の新解釈シングルとMVを公開した。ソロアルバムは2027年3月19日に発売予定。",
+   "category": "新曲・新作",
+   "band": "Sum 41",
+   "artists": [
+    "Deryck Whibley",
+    "Sum 41"
+   ],
+   "japan": false,
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "e07e7c52429b0614",
+   "url": "https://loudwire.com/the-chin-chins-sara-rose-tre-cool-interview",
+   "title_original": "Sara Rose + Tré Cool Celebrate Debut Album From the Chin Chins — Interview",
+   "source": "Loudwire",
+   "image": "https://townsquare.media/site/366/files/2026/12/attachment-thechinchins_photo.jpg?w=1200&q=75&format=natural",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-16T11:35:10+00:00",
+   "title_ja": "Tré CoolとSara Roseがザ・チン・チンズのデビュー作を語る",
+   "summary_ja": "Green DayのTré CoolとSara Roseが、デビュー・アルバムについて語ったインタビュー。制作の背景や作品に込めた思いを明かしている。",
+   "category": "メンバー・発言",
+   "band": "Green Day",
+   "artists": [
+    "Tré Cool",
+    "Sara Rose",
+    "The Chin Chins"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "214906c3523ddea8",
+   "url": "https://chaoszine.net/dropkick-murphys-expand-their-2027-european-summer-tour-with-additional-shows",
+   "title_original": "Dropkick Murphys expand their 2027 European summer tour with additional shows",
+   "source": "Chaoszine",
+   "image": "https://chaoszine.net/wp-content/uploads/2025/10/dropkick-murphys-at-helsinki-ice-hall-25.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-16T10:25:15+00:00",
+   "title_ja": "Dropkick Murphysが2027年夏のエロパツアーを追加発表",
+   "summary_ja": "Dropkick Murphysが、2027年夏に予定しているヨーロッパツアーの追加公演を発表した。各地でさらなるステージが追加され、大規模な展開となる。",
+   "category": "ライブ・ツアー",
+   "band": "Dropkick Murphys",
+   "artists": [
+    "Dropkick Murphys"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "ccb14f3dc13ef46b",
+   "url": "https://blabbermouth.net/news/sum-41s-deryck-whibley-releases-reimagined-version-of-fat-lip-from-debut-solo-album-diamonds-of-the-night-vol-1",
+   "title_original": "SUM 41's DERYCK WHIBLEY Releases Reimagined Version Of 'Fat Lip' From Debut Solo Album 'Diamonds Of The Night: Vol. 1'",
+   "source": "BLABBERMOUTH.NET",
+   "image": "https://assets.blabbermouth.net/media/deryckwhibleynov2026press_638.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-16T10:07:42+00:00",
+   "title_ja": "Deryck Whibleyが「Fat Lip」の新バージョンを配信",
+   "summary_ja": "Deryck Whibleyがデビュー・ソロアルバム『Diamonds Of The Night: Vol. 1』より、Sum 41の代表曲「Fat Lip」の再解釈バージョンをリリースした。",
+   "category": "新曲・新作",
+   "band": "Sum 41",
+   "artists": [
+    "Deryck Whibley",
+    "Sum 41"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "52812da30ada2c82",
    "url": "https://www.musicman.co.jp/business/757153",
@@ -301,7 +476,7 @@
    ],
    "japan": true,
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "45706086d7542c44",
@@ -7063,86 +7238,6 @@
    "japan": false,
    "importance": 5,
    "detail_tries": 2
-  },
-  {
-   "id": "c69e080db68667ae",
-   "url": "https://13thfloor.co.nz/weezer-announces-weezer-the-gathering-australia-new-zealand-tour-2027-with-special-guests-third-eye-blind-fountains-of-wayne",
-   "title_original": "Weezer Announces Weezer: The Gathering Australia + NZ",
-   "source": "The 13th Floor",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-01T20:50:23+00:00",
-   "title_ja": "Weezerがオセアニア公演「The Gathering」を発表",
-   "summary_ja": "Weezerがオーストラリアとニュージーランドで開催する新たなライブツアー「Weezer: The Gathering」を発表しました。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "96d9bac6e8bf65b1",
-   "url": "https://inmusicblog.com/news/my-chemical-romance-black-parade-billboard-200-number-one",
-   "title_original": "My Chemical Romance’s The Black Parade Breaks Record for Longest Wait to Reach No. 1 on Billboard 200",
-   "source": "InMusic Blog",
-   "image": "https://i0.wp.com/inmusicblog.com/wp-content/uploads/2026/11/img_5015.jpg?fit=1200%2C800&ssl=1",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-01T20:25:44+00:00",
-   "title_ja": "MCR『The Black Parade』がビルボード初1位までの最長記録を更新",
-   "summary_ja": "My Chemical Romanceの『The Black Parade』が、ビルボード200で1位を獲得するまでにかかった最長記録を更新した。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "9265caf3bfd23daa",
-   "url": "https://loudwire.com/my-chemical-romance-2027-plans-new-album-no-shows",
-   "title_original": "My Chemical Romance Confirm 2027 Plans for New Album + ‘Probably’ No Shows",
-   "source": "Loudwire",
-   "image": "https://townsquare.media/site/366/files/2026/11/attachment-my_chemical_romance_gerard_way_louder_than_life.jpg?w=1200&q=75&format=natural",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-01T15:45:27+00:00",
-   "title_ja": "My Chemical Romanceが207年の新作制作とライブ未定を明言",
-   "summary_ja": "My Chemical Romanceが、2027年の新作アルバムに向けた制作計画を正式に認めました。一方で、その時期のライブ活動の実施はおそらく無いだろうとも語っています。",
-   "category": "新曲・新作",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "72cb82ce5b4b5a75",
-   "url": "https://www.ad-hoc-news.de/unterhaltung/musik/the-offspring-play-mexico-city-on-21-november-corona-capital/70441459",
-   "title_original": "The Offspring play Mexico City on 21 November - Corona Capital",
-   "source": "ad-hoc-news.de",
-   "image": "https://mdb.ad-hoc-news.de/bild/bild-2403802_1920_1080.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-01T12:28:29+00:00",
-   "title_ja": "The Offspringが11月21日にメキシコシティ公演を開催",
-   "summary_ja": "The Offspringが11月21日にメキシコシティで開催されるCorona Capitalに出演し、ライブを行う予定であることが明らかになった。",
-   "category": "フェス出演",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
