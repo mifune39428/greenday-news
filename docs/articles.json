@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T21:45:57.848755+09:00",
+ "updated_at": "2026-12-18T06:56:29.119109+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -44,6 +44,7 @@
   "ABS-CBN",
   "AD HOC NEWS",
   "ALT 98.7",
+  "Absolute Gadget",
   "All Music Magazine UK",
   "Alternative Press",
   "Atwood Magazine",
@@ -57,6 +58,7 @@
   "Bored Panda",
   "Boston's ROCK 92.9",
   "Britannica",
+  "Business MK",
   "CDJournal.com",
   "CNA",
   "CNA Lifestyle",
@@ -70,6 +72,7 @@
   "Coronado Eagle & Journal",
   "Daily Kos",
   "Daily Tribune",
+  "Dailyfly News",
   "Dallas News",
   "Distorted Sound Magazine -",
   "Entertainment Focus",
@@ -143,6 +146,7 @@
   "Philstar Life",
   "Philstar.com",
   "PopCulture.com",
+  "Premier Guitar",
   "Punknews.org",
   "RAMzine",
   "RIFF Magazine",
@@ -169,7 +173,6 @@
   "Speaks Media",
   "Spectrum Culture",
   "Spotlight Report",
-  "Stereogum",
   "SurvivorNet",
   "TVGuide.co.uk",
   "Tekedia",
@@ -185,7 +188,6 @@
   "The Honey POP",
   "The Hype Magazine",
   "The Indy Review",
-  "The Land",
   "The Mosh Network",
   "The Music Universe",
   "The Needle Drop",
@@ -222,6 +224,7 @@
   "buzzmusic",
   "chorus.fm",
   "deeparrival.com",
+  "https://www.totalmk.co.uk/",
   "iHeart",
   "idobi",
   "mxdwn Music",
@@ -237,52 +240,217 @@
   "매일경제",
   "조선일보"
  ],
- "count": 337,
- "detail_count": 239,
+ "count": 338,
+ "detail_count": 235,
  "digest": {
-  "headline": "パンク・ロックシーンの最新動向：注目作やチャート情報",
+  "headline": "Green Dayのマーシャル限定キャビネットや名盤チャート再浮上などが話題",
   "points": [
    {
-    "text": "Green DayのTré Coolらがザ・チン・チンズのデビュー作について語ったインタビューが公開された。",
+    "text": "MarshallがGreen DayのBillie Joe Armstrong専用に製作したシグネチャー仕様のスピーカーキャビネットが限定500台でリリースされる。",
     "ids": [
-     "e07e7c52429b0614"
+     "8ae1eb65fc69cf0d",
+     "bd81250a5cbd7cec",
+     "e23fe7df105d4143"
     ]
    },
    {
-    "text": "Sum 41のDeryck Whibleyがソロアルバム『Diamonds Of The Night: Vol. 1』より「Fat Lip」の新バージョンやセルフカバーをリリースした。",
+    "text": "Green Dayの名盤『Dookie』がUSビルボード200チャートに再びランクインを果たした。",
     "ids": [
-     "c84e2745c3c749e0",
-     "ccb14f3dc13ef46b",
-     "fe905cc9279ea0fa"
+     "1327ab70d7d90df6"
     ]
    },
    {
-    "text": "My Chemical Romanceの名盤『The Black Parade』がリリースから20年を経て全米1位を獲得した。",
+    "text": "Sum 41のDeryck Whibleyがデビュー・ソロアルバム『Diamonds Of The Night: Vol. 1』より、代表曲「Fat Lip」の再解釈バージョンをリリースした。",
     "ids": [
-     "3db89c00df8822bc"
+     "1b71632b192fddad",
+     "a409b5befa9dc258",
+     "c84e2745c3c749e0"
     ]
    },
    {
-    "text": "WeezerがWednesdayをフィーチャーした楽曲「We Might As Well Be Strangers」をリリースし、KROQのクリスマス公演にも出演した。",
+    "text": "WeezerがWednesdayをフィーチャーした楽曲「We Might As Well Be Strangers」をリリースし、KROQの第35回クリスマス公演にも出演した。",
     "ids": [
      "7021824d7c6d351a",
-     "0bfb34cf41500ce6"
+     "0bfb34cf41500ce6",
+     "5fbe08bf5b868664"
     ]
    },
    {
-    "text": "Fall Out BoyやHayley Williamsら250組を超えるアーティストがチケットの高額転売への反対運動に参加した。",
+    "text": "Fall Out BoyやHayley Williamsらがチケットの高額転売に対抗するため団結し反対運動に参加した。",
     "ids": [
      "45706086d7542c44"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-14T21:46:42.308181+09:00",
-  "generated_at": "2026-12-17T21:46:43.899328+09:00",
-  "article_count": 20,
-  "sig": "2a9125580c38"
+  "from": "2026-12-15T06:56:55.992953+09:00",
+  "generated_at": "2026-12-18T06:56:58.185252+09:00",
+  "article_count": 21,
+  "sig": "9f674fd78bee"
  },
  "items": [
+  {
+   "id": "8ae1eb65fc69cf0d",
+   "url": "https://businessmk.co.uk/articles/regional/milton-keynes/marshall-bletchley-green-day-speaker-cabinets",
+   "title_original": "Marshall’s Bletchley factory makes 500 Green Day speaker cabinets",
+   "source": "Business MK",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-17T18:12:55+00:00",
+   "title_ja": "MarshallがGreen Day仕様のスピーカーキャビネットを製造",
+   "summary_ja": "アンプメーカーのMarshallが、Green Dayのために限定500台の特製スピーカーキャビネットを製造したことが話題となっている。（98文字）",
+   "category": "その他",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
+   "id": "b6e4bc224a30ca89",
+   "url": "https://www.dailyfly.com/2026/12/17/dropkick-murphys-reveal-boston-dates-to-close-2027-st-patricks-day-tour",
+   "title_original": "Dropkick Murphys reveal Boston dates to close 2027 St. Patrick’s Day Tour",
+   "source": "Dailyfly News",
+   "image": "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/2472/2026/12/17094002/shutterstock_2660222651-1135936.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-17T17:40:02+00:00",
+   "title_ja": "Dropkick Murphys、2027年St. Patrick’s Tourのボストン公演を発表",
+   "summary_ja": "Dropkick Murphysが、2027年のセント・パックス・デイ・ツアーを締めくくる地元ボストンでの公演日程を発表した。",
+   "category": "ライブ・ツアー",
+   "band": "Dropkick Murphys",
+   "artists": [
+    "Dropkick Murphys"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "bd81250a5cbd7cec",
+   "url": "https://www.premierguitar.com/news/marshall-introduces-matching-4x12-cab-for-billie-joe-armstrong-amp-head",
+   "title_original": "Marshall Introduces Matching 4x12 Cab for Billie Joe Armstrong Amp Head",
+   "source": "Premier Guitar",
+   "image": "https://www.premierguitar.com/media-library/image.jpg?id=68892254&width=980",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-17T15:00:02+00:00",
+   "title_ja": "Marshall、Billie Joe Armstrong専用アンプ用キャビネットを発表",
+   "summary_ja": "老舗アンプブランドのMarshallが、Green DayのBillie Joe Armstrongのシグネチャーアンプヘッドに適合する専用キャビネットを発表した。（106文字）",
+   "category": "その他",
+   "band": "Green Day",
+   "artists": [
+    "Billie Joe Armstrong"
+   ],
+   "japan": false,
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
+   "id": "e23fe7df105d4143",
+   "url": "https://absolutegadget.com/2026/12/17/marshall-1960axbja-billie-joe-armstrong-cabinet-uk/36389",
+   "title_original": "Marshall builds Billie Joe Armstrong's blue cab: 1960AXBJA limited to 500 worldwide",
+   "source": "Absolute Gadget",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-17T14:33:13+00:00",
+   "title_ja": "Billie Joe Armstrongのシグネチャー仕様キャビネットが限定発売",
+   "summary_ja": "MarshallがBillie Joe Armstrongのために製作した「1960AXBJA」キャビネットが、世界限定500台でリリースされることが明らかになった。（106文字）",
+   "category": "その他",
+   "band": "Green Day",
+   "artists": [
+    "Billie Joe Armstrong"
+   ],
+   "japan": false,
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
+   "id": "c4b5c828a5ec84c9",
+   "url": "https://www.totalmk.co.uk/music/marshall-in-milton-keynes-builds-500-cabinets-for-green-days-billie-joe-armstrong",
+   "title_original": "Marshall in Milton Keynes builds 500 cabinets for Green Day's Billie Joe Armstrong",
+   "source": "https://www.totalmk.co.uk/",
+   "image": "http://www.totalmk.co.uk/assets/img/post-700x402/1797514225fd3c135a0c64d6a2066a197f803afb17.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-17T13:34:53+00:00",
+   "title_ja": "Marshall、Green DayのBillie Joe向けキャビネットを500台限定生産",
+   "summary_ja": "英ミルトン・キーンズにあるMarshallの工場にて、Green DayのBillie Joe Armstrongに向けた限定スピーカーキャビネットが500台製作された。（111文字）",
+   "category": "その他",
+   "band": "Green Day",
+   "artists": [
+    "Billie Joe Armstrong"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "1327ab70d7d90df6",
+   "url": "https://www.ad-hoc-news.de/unterhaltung/musik/green-day-re-entered-us-billboard-200-with-dookie-on-december-12/70681622",
+   "title_original": "Green Day re-entered US Billboard 200 with Dookie on December 12",
+   "source": "AD HOC NEWS",
+   "image": "https://mdb.ad-hoc-news.de/bild/bild-2403834_1200_675.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-17T08:29:43+00:00",
+   "title_ja": "Green Dayの『Dookie』がUSビルボード200に再浮上",
+   "summary_ja": "Green Dayの名盤『Dookie』が、12月12付のUSビルボード200チャートに再びランクインを果たした。",
+   "category": "チャート・受賞",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "1b71632b192fddad",
+   "url": "https://music.mxdwn.com/2026/12/16/news/deryck-whibley-shares-new-solo-rendition-of-sum-41s-fat-lip",
+   "title_original": "Deryck Whibley Shares New Solo Rendition Of Sum 41’s “Fat Lip”",
+   "source": "mxdwn Music",
+   "image": "https://music-b26f.kxcdn.com/wp-content/uploads/2022/05/Sum41_So-What-Fest_MR_20220528_004.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-17T04:02:44+00:00",
+   "title_ja": "Deryck WhibleyがSum 41の名曲「Fat Lip」のソロ新音源を公開",
+   "summary_ja": "Sum 41のDeryck Whibleyが、バンドの代表曲「Fat Lip」を新たにアコースティック調にアレンジしたソロ音源を公開した。",
+   "category": "新曲・新作",
+   "band": "Sum 41",
+   "artists": [
+    "Deryck Whibley",
+    "Sum 41"
+   ],
+   "japan": false,
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "a409b5befa9dc258",
+   "url": "https://karlobag.eu/en/music/deryck-whibley-announces-solo-album-with-12-reworked-sum-41-songs-and-a-new-acou-brkwd",
+   "title_original": "Deryck Whibley announces solo album with 12 reworked Sum 41 songs and a new acoustic version of Fat Lip",
+   "source": "KarloBag.eu",
+   "image": "https://karlobag.eu/images/upload/b6xux.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-17T03:02:56+00:00",
+   "title_ja": "Deryck Whibley、Sum 41曲の再録を含むソロアルバムを発表",
+   "summary_ja": "Sum 41のDeryck Whibleyが、Sum 41の楽曲を再構築した12曲と「Fat Lip」の新アコースティック版を収めたソロアルバムを発表した。",
+   "category": "新曲・新作",
+   "band": "Sum 41",
+   "artists": [
+    "Deryck Whibley",
+    "Sum 41"
+   ],
+   "japan": false,
+   "importance": 4,
+   "detail_tries": 1
+  },
   {
    "id": "7021824d7c6d351a",
    "url": "https://www.songfacts.com/facts/weezer/we-might-as-well-be-strangers",
@@ -299,48 +467,6 @@
    "artists": [
     "Weezer",
     "Wednesday"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "fe905cc9279ea0fa",
-   "url": "https://www.kerrang.com/check-out-deryck-whibleys-reimagined-version-of-sum-41-classic-fat-lip",
-   "title_original": "Check out Deryck Whibley’s reimagined version of Sum 41 classic, Fat Lip",
-   "source": "Kerrang!",
-   "image": "https://transforms.kerrang.com/production/images/Deryck-Whibley-of-the-pop-punk-band-Sum-41-performing-onstage-at-Download-Festival-2024-credit-Jenn-Five.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1797510151&s=455ac95eceb9046d114a70fee010457c",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-12-17T00:00:00+00:00",
-   "title_ja": "Sum 41の代表曲「Fat Lip」のセルフカバーが公開",
-   "summary_ja": "Deryck WhibleyがSum 41の名曲「Fat Lip」を新たにアレンジしたセルフカバー音源をリリースした。",
-   "category": "新曲・新作",
-   "band": "Sum 41",
-   "artists": [
-    "Deryck Whibley",
-    "Sum 41"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 1
-  },
-  {
-   "id": "71dfbcb4c4434f07",
-   "url": "https://idobi.com/news/deryck-whibley-sum-41-album-acoustic",
-   "title_original": "Deryck Whibley Reimagines Sum 41’s “Fat Lip” With Acoustic Guitar",
-   "source": "idobi",
-   "image": "https://idobi.com/assets/post/2026/11/MixCollage-18-Nov-2026-04-46-PM-8682.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-12-16T22:04:25+00:00",
-   "title_ja": "Deryck WhibleyがFat Lipのアコースティック版を公開",
-   "summary_ja": "Sum 41のDeryck Whibleyが、アコースティックギターを使って「Fat Lip」を新たにアレンジし直した音源を公開した。",
-   "category": "新曲・新作",
-   "band": "Sum 41",
-   "artists": [
-    "Deryck Whibley",
-    "Sum 41"
    ],
    "japan": false,
    "importance": 3,
@@ -7128,109 +7254,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "ca0d02848c294f33",
-   "url": "https://bluntmag.com.au/music/my-chemical-romance-first-us-number-one-black-parade",
-   "title_original": "My Chemical Romance Score First US No.1 Ahead Of Planned Return To The Studio",
-   "source": "Blunt Magazine",
-   "image": "https://images-1.bluntmag.com.au/cdn-cgi/image/f=auto,quality=80,fit=scale-down/https://images-1.bluntmag.com.au/uploads/2026/10/GettyImages-171400889-516ee1b9328dbd67d14d8931e3c5fb5a.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-02T21:47:28+00:00",
-   "title_ja": "My Chemical Romanceが初の全米1位とスタジオ復帰へ",
-   "summary_ja": "My Chemical Romanceがキャリア初の全米1位を獲得し、それに続いてスタジオへ戻る予定であることを明かした。（113文字）",
-   "category": "新曲・新作",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "5cbc9993eacbfe53",
-   "url": "https://www.thatericalper.com/2026/11/02/bruce-springsteen-joan-baez-and-chuck-d-join-dropkick-murphys-ken-casey-for-new-home-of-the-brave-backstage-series",
-   "title_original": "Bruce Springsteen, Joan Baez and Chuck D Join Dropkick Murphys' Ken Casey for New 'Home of the Brave Backstage' Series",
-   "source": "That Eric Alper",
-   "image": "https://www.thatericalper.com/wp-content/uploads/2026/11/download-24.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-02T21:20:28+00:00",
-   "title_ja": "Dropkick MurphysのKen Caseyが新番組を開始",
-   "summary_ja": "Dropkick MurphysのKen Caseyが立ち上げた新シリーズに、Bruce Springsteenらが参加する。（114文字）",
-   "category": "映像・映画・書籍",
-   "band": "Dropkick Murphys",
-   "artists": [
-    "Dropkick Murphys",
-    "Bruce Springsteen",
-    "Joan Baez",
-    "Chuck D"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "fcfc84d77f86af7c",
-   "url": "https://thelandcle.org/stories/what-the-dropkick-murphys-see-in-cleveland",
-   "title_original": "What the Dropkick Murphys see in Cleveland",
-   "source": "The Land",
-   "image": "https://d41ow8dj78e0j.cloudfront.net/wp-content/uploads/2026/11/02095651/IMG_7101-scaled.jpeg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-02T16:18:48+00:00",
-   "title_ja": "Dropkick Murphysがクリーブランドに見出す特別な魅力",
-   "summary_ja": "Dropkick Murphysのメンバーが、米クリーブランドという街に対して抱く思いや、現地で目撃・実感していることについて語っている。地域との深い結びつきがうかがえる。",
-   "category": "メンバー・発言",
-   "band": "Dropkick Murphys",
-   "artists": [
-    "Dropkick Murphys"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "e58dda4313c4ce2b",
-   "url": "https://www.newsbreak.com/web-is-jericho-1712396/4982271624802-my-chemical-romance-finally-hit-no-1-after-20-years-reveal-new-album-plans",
-   "title_original": "My Chemical Romance Finally Hit No. 1 After 20 Years & Reveal New Album Plans",
-   "source": "NewsBreak: Local News & Alerts",
-   "image": "https://img.particlenews.com/img/id/2t7YhT_1GhFFXjA00",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-02T15:59:00+00:00",
-   "title_ja": "My Chemical Romanceが結成20年で初の首位獲得と新作計画",
-   "summary_ja": "My Chemical Romanceがチャート首位を獲得し、あわせて新たなアルバムの制作計画を明らかにしている。",
-   "category": "新曲・新作",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "0b5494ca751a5a63",
-   "url": "https://stereogum.com/2516272/my-chemical-romance-land-first-1-album-with-the-black-parade-20-years-after-its-original-release/news",
-   "title_original": "My Chemical Romance Land First #1 Album With The Black Parade 20 Years After Its Original Release",
-   "source": "Stereogum",
-   "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/11/GettyImages-71763884.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-02T15:14:13+00:00",
-   "title_ja": "The Black Paradeが発売20年で初の全米1位",
-   "summary_ja": "名盤『The Black Parade』のオリジナルリリースから20年の年月を経て、My Chemical RomanceがBillboard 200で初の首位を獲得した。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 5,
    "has_detail": true
   }
  ]
