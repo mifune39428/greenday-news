@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T06:56:29.119109+09:00",
+ "updated_at": "2026-12-18T13:56:03.333339+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -240,8 +240,8 @@
   "매일경제",
   "조선일보"
  ],
- "count": 338,
- "detail_count": 235,
+ "count": 335,
+ "detail_count": 234,
  "digest": {
   "headline": "Green Dayのマーシャル限定キャビネットや名盤チャート再浮上などが話題",
   "points": [
@@ -294,7 +294,7 @@
    "url": "https://businessmk.co.uk/articles/regional/milton-keynes/marshall-bletchley-green-day-speaker-cabinets",
    "title_original": "Marshall’s Bletchley factory makes 500 Green Day speaker cabinets",
    "source": "Business MK",
-   "image": "",
+   "image": "https://businessmk.co.uk/wp-content/uploads/2026/12/marshall-green-day-cabinet.webp",
    "lang": "en",
    "region": "global",
    "published": "2026-12-17T18:12:55+00:00",
@@ -307,7 +307,7 @@
    ],
    "japan": false,
    "importance": 2,
-   "detail_tries": 1
+   "has_detail": true
   },
   {
    "id": "b6e4bc224a30ca89",
@@ -327,7 +327,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "bd81250a5cbd7cec",
@@ -347,14 +347,14 @@
    ],
    "japan": false,
    "importance": 2,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "e23fe7df105d4143",
    "url": "https://absolutegadget.com/2026/12/17/marshall-1960axbja-billie-joe-armstrong-cabinet-uk/36389",
    "title_original": "Marshall builds Billie Joe Armstrong's blue cab: 1960AXBJA limited to 500 worldwide",
    "source": "Absolute Gadget",
-   "image": "",
+   "image": "https://absolutegadget.com/wp-content/uploads/2026/12/marshall_1959BJA_lifestyle-product_01.avif",
    "lang": "en",
    "region": "global",
    "published": "2026-12-17T14:33:13+00:00",
@@ -367,7 +367,7 @@
    ],
    "japan": false,
    "importance": 2,
-   "detail_tries": 1
+   "has_detail": true
   },
   {
    "id": "c4b5c828a5ec84c9",
@@ -428,7 +428,7 @@
    ],
    "japan": false,
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "a409b5befa9dc258",
@@ -449,7 +449,7 @@
    ],
    "japan": false,
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "7021824d7c6d351a",
@@ -936,7 +936,7 @@
    "url": "https://www.coronadonewsca.com/local-events/?_evDiscoveryPath=%2Fevent%2F109081730n-the-linda-lindas-kbzt-december-to-remember",
    "title_original": "The Linda Lindas: KBZT December to Remember",
    "source": "Coronado Eagle & Journal",
-   "image": "",
+   "image": "https://bloximages.chicago2.vip.townnews.com/coronadonewsca.com/content/tncms/custom/image/be5ddb64-e660-11e7-b0aa-4ba6c0be85ba.jpg?resize=600%2C315",
    "lang": "en",
    "region": "global",
    "published": "2026-12-13T14:55:00+00:00",
@@ -7192,69 +7192,6 @@
    "japan": false,
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "1dab9e21c9c578c2",
-   "url": "https://www.vice.com/en/article/after-releasing-weezers-iconic-debut-album-in-1994-rivers-cuomo-grew-a-beard-and-went-to-harvard",
-   "title_original": "After Releasing Weezer’s Iconic Debut Album in 1994, Rivers Cuomo Grew a Beard and Went to Harvard",
-   "source": "VICE",
-   "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/Web_Photo_Editor-2026-11-02T161051.552.jpg?w=1200",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-03T02:51:07+00:00",
-   "title_ja": "WeezerのRivers Cuomoが歩んだ意外な道のり",
-   "summary_ja": "1994年のデビュー作リリース後、Rivers Cuomoはヒゲを伸ばしてハーバード大学へと進学した。（75文字）",
-   "category": "メンバー・発言",
-   "band": "Weezer",
-   "artists": [
-    "Rivers Cuomo",
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "610e71717e58be9b",
-   "url": "https://www.melodicmag.com/news/welcome-to-rockville-reveals-massive-2027-lineup-featuring-blink-182-korn-bad-omens-and-more",
-   "title_original": "Welcome to Rockville Reveals Massive 2027 Lineup Featuring blink-182, Korn, Bad Omens, and More",
-   "source": "MELODIC Magazine",
-   "image": "https://www.melodicmag.com/wp-content/uploads/2026/11/welcome-to-rockville-2027-artwork.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-03T01:59:45+00:00",
-   "title_ja": "米フェス「Welcome to Rockville 2027」にblink-182ら出演決定",
-   "summary_ja": "大型ロックフェス「Welcome to Rockville」が2027年の大規模な出演アーティストを発表し、blink-182やKornらの参加が明らかになった。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Korn",
-    "Bad Omens"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "f964ee8ebcf1cb99",
-   "url": "https://bluntmag.com.au/news/fall-out-boy-turn-their-website-into-cryptic-twilight-town-mall",
-   "title_original": "Fall Out Boy Turn Their Website Into Cryptic ‘Twilight Town Mall’",
-   "source": "Blunt Magazine",
-   "image": "https://images-1.bluntmag.com.au/cdn-cgi/image/f=auto,quality=80,fit=scale-down/https://images-1.bluntmag.com.au/uploads/2026/11/fall-out-boy-pamela-littky-2023-39f6d798675bc993b927357d763022d8.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-03T01:42:38+00:00",
-   "title_ja": "Fall Out Boyが公式ウェブサイトを「Twilight Town Mall」仕様に変更",
-   "summary_ja": "Fall Out Boyが公式サイトを神秘的な「Twilight Town Mall」というテーマへリニューアルしたことが明らかになった。今後の展開に注目が集まっている。",
-   "category": "その他",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
