@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T13:56:03.333339+09:00",
+ "updated_at": "2026-12-18T21:24:52.034043+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -240,19 +240,11 @@
   "매일경제",
   "조선일보"
  ],
- "count": 335,
+ "count": 334,
  "detail_count": 234,
  "digest": {
-  "headline": "Green Dayのマーシャル限定キャビネットや名盤チャート再浮上などが話題",
+  "headline": "Green Dayの名盤チャートインやMarshall製特製キャビネットが話題",
   "points": [
-   {
-    "text": "MarshallがGreen DayのBillie Joe Armstrong専用に製作したシグネチャー仕様のスピーカーキャビネットが限定500台でリリースされる。",
-    "ids": [
-     "8ae1eb65fc69cf0d",
-     "bd81250a5cbd7cec",
-     "e23fe7df105d4143"
-    ]
-   },
    {
     "text": "Green Dayの名盤『Dookie』がUSビルボード200チャートに再びランクインを果たした。",
     "ids": [
@@ -260,7 +252,21 @@
     ]
    },
    {
-    "text": "Sum 41のDeryck Whibleyがデビュー・ソロアルバム『Diamonds Of The Night: Vol. 1』より、代表曲「Fat Lip」の再解釈バージョンをリリースした。",
+    "text": "MarshallがGreen DayのBillie Joe Armstrongに向けて限定500台の特製スピーカーキャビネットを発表した。",
+    "ids": [
+     "8ae1eb65fc69cf0d",
+     "bd81250a5cbd7cec",
+     "e23fe7df105d4143"
+    ]
+   },
+   {
+    "text": "Green DayのTré CoolとSara Roseが、デビュー・アルバムについて制作背景などを語るインタビューが公開された。",
+    "ids": [
+     "e07e7c52429b0614"
+    ]
+   },
+   {
+    "text": "Sum 41のDeryck Whibleyがデビュー・ソロアルバム『Diamonds Of The Night: Vol. 1』を発表し、「Fat Lip」の新アコースティック版などの新解釈音源をリリースした。",
     "ids": [
      "1b71632b192fddad",
      "a409b5befa9dc258",
@@ -268,25 +274,17 @@
     ]
    },
    {
-    "text": "WeezerがWednesdayをフィーチャーした楽曲「We Might As Well Be Strangers」をリリースし、KROQの第35回クリスマス公演にも出演した。",
-    "ids": [
-     "7021824d7c6d351a",
-     "0bfb34cf41500ce6",
-     "5fbe08bf5b868664"
-    ]
-   },
-   {
-    "text": "Fall Out BoyやHayley Williamsらがチケットの高額転売に対抗するため団結し反対運動に参加した。",
+    "text": "Fall Out BoyやHayley Williamsらアーティストがチケットの高額転売に対抗するため団結した。",
     "ids": [
      "45706086d7542c44"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-15T06:56:55.992953+09:00",
-  "generated_at": "2026-12-18T06:56:58.185252+09:00",
-  "article_count": 21,
-  "sig": "9f674fd78bee"
+  "from": "2026-12-15T21:25:03.163099+09:00",
+  "generated_at": "2026-12-18T21:25:05.644854+09:00",
+  "article_count": 18,
+  "sig": "d8eb1b5a35f6"
  },
  "items": [
   {
@@ -7171,26 +7169,6 @@
    ],
    "japan": false,
    "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "7e37d1aea78b7825",
-   "url": "https://www.kerrang.com/fall-out-boy-launch-twilight-town-mall-website-new-music-teaser-patrick-stump-pete-wentz",
-   "title_original": "“Everything we have… is yours!”: Fall Out Boy have launched a Twilight Town Mall website",
-   "source": "Kerrang!",
-   "image": "https://transforms.kerrang.com/production/images/Fall-Out-Boy-2023-promo-2.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1679658954&s=08fa14016f1be75d0266fd0883afe901",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-03T12:01:00+00:00",
-   "title_ja": "Fall Out Boyが新ウェブサイトを開設",
-   "summary_ja": "Fall Out Boyが「Twilight Town Mall」と名付けられた新しいウェブサイトを立ち上げたことを発表した。（抜粋なし）",
-   "category": "その他",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 3,
    "detail_tries": 2
   }
  ]
