@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T21:24:52.034043+09:00",
+ "updated_at": "2026-12-19T06:48:07.585193+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -43,7 +43,6 @@
   "96.3 KKLZ",
   "ABS-CBN",
   "AD HOC NEWS",
-  "ALT 98.7",
   "Absolute Gadget",
   "All Music Magazine UK",
   "Alternative Press",
@@ -189,6 +188,7 @@
   "The Hype Magazine",
   "The Indy Review",
   "The Mosh Network",
+  "The Moshville Times",
   "The Music Universe",
   "The Needle Drop",
   "The Note",
@@ -230,7 +230,6 @@
   "mxdwn Music",
   "niagara-gazette.com",
   "stephanelarue.com",
-  "theriffreport.co.uk",
   "upi",
   "www.madridcitytourism.com",
   "山陽新聞",
@@ -240,19 +239,20 @@
   "매일경제",
   "조선일보"
  ],
- "count": 334,
- "detail_count": 234,
+ "count": 335,
+ "detail_count": 236,
  "digest": {
-  "headline": "Green Dayの名盤チャートインやMarshall製特製キャビネットが話題",
+  "headline": "Green Dayの最新トピックやSum 41の再録作など注目ニュース",
   "points": [
    {
-    "text": "Green Dayの名盤『Dookie』がUSビルボード200チャートに再びランクインを果たした。",
+    "text": "Green Dayの名盤『Dookie』がUSビルボード200チャートに再びランクインしたほか、Primusのステージにメンバーらが参加した映像が公開された。",
     "ids": [
+     "351a57e90a0b2395",
      "1327ab70d7d90df6"
     ]
    },
    {
-    "text": "MarshallがGreen DayのBillie Joe Armstrongに向けて限定500台の特製スピーカーキャビネットを発表した。",
+    "text": "MarshallがGreen DayのBillie Joe Armstrong専用に製作した限定キャビネットの世界限定500台でのリリースが発表された。",
     "ids": [
      "8ae1eb65fc69cf0d",
      "bd81250a5cbd7cec",
@@ -260,13 +260,7 @@
     ]
    },
    {
-    "text": "Green DayのTré CoolとSara Roseが、デビュー・アルバムについて制作背景などを語るインタビューが公開された。",
-    "ids": [
-     "e07e7c52429b0614"
-    ]
-   },
-   {
-    "text": "Sum 41のDeryck Whibleyがデビュー・ソロアルバム『Diamonds Of The Night: Vol. 1』を発表し、「Fat Lip」の新アコースティック版などの新解釈音源をリリースした。",
+    "text": "Sum 41のDeryck Whibleyがデビュー・ソロアルバム『Diamonds Of The Night: Vol. 1』を発表し、「Fat Lip」の新バージョンなどを公開した。",
     "ids": [
      "1b71632b192fddad",
      "a409b5befa9dc258",
@@ -274,19 +268,123 @@
     ]
    },
    {
-    "text": "Fall Out BoyやHayley Williamsらアーティストがチケットの高額転売に対抗するため団結した。",
+    "text": "My Chemical Romanceの代表作『The Black Parade』が発売から20年を経てチャートの1位を記録した。",
     "ids": [
-     "45706086d7542c44"
+     "bacdee2e02700c3b"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-15T21:25:03.163099+09:00",
-  "generated_at": "2026-12-18T21:25:05.644854+09:00",
-  "article_count": 18,
-  "sig": "d8eb1b5a35f6"
+  "from": "2026-12-16T06:48:23.102652+09:00",
+  "generated_at": "2026-12-19T06:48:24.495804+09:00",
+  "article_count": 22,
+  "sig": "2cf3296dbd65"
  },
  "items": [
+  {
+   "id": "351a57e90a0b2395",
+   "url": "https://www.theprp.com/2026/12/18/news/pro-shot-footage-of-primus-2026-bass-magazine-awards-set-with-metallica-tool-green-day-etc-members-released",
+   "title_original": "Pro-Shot Footage Of Primus' 2026 'Bass Magazine Awards' Set With Metallica, Tool, Green Day, Etc. Members Released",
+   "source": "The PRP",
+   "image": "https://www.theprp.com/app/uploads/2026/12/primusjustinmikelarge-1200x675.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T19:34:23+00:00",
+   "title_ja": "PrimusのBass Magazine Awardsのプロショット映像公開",
+   "summary_ja": "Primusが2026年のBass Magazine Awardsで行った、MetallicaやTool、Green Dayなどのメンバーが参加したステージのプロショット映像が公開された。",
+   "category": "映像・映画・書籍",
+   "band": "Green Day",
+   "artists": [
+    "Green Day",
+    "Primus",
+    "Metallica",
+    "Tool"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "b51899017327530e",
+   "url": "https://www.vice.com/en/article/blink-182s-original-enema-of-the-state-album-cover-accidentally-violated-the-geneva-conventions",
+   "title_original": "Blink-182's Original 'Enema of the State' Album Cover Accidentally Violated the Geneva Conventions",
+   "source": "VICE",
+   "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Blink-1821.jpg?w=1200",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T17:09:14+00:00",
+   "title_ja": "Blink-182の名盤アートワークがジュネーブ条約に違反していた",
+   "summary_ja": "Blink-182の代表作『Enema of the State』のオリジナルアルバムカバーが、偶然にもジュネーブ条約に違反していたことが話題となっている。",
+   "category": "その他",
+   "band": "Blink-182",
+   "artists": [
+    "Blink-182"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "c34385f0ce88a30f",
+   "url": "https://moshville.co.uk/feature/24-songs-of-xmas/2026/12/24-songs-of-xmas-2026-blink-182-i-wont-be-home-for-christmas",
+   "title_original": "24 Songs of Xmas 2026: Blink-182 – “I Won’t Be Home for Christmas”",
+   "source": "The Moshville Times",
+   "image": "https://moshville.co.uk/wordpress/wp-content/uploads/2026/12/Blink-182-I-Wont-Be-Home-For-Christmas.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T16:30:16+00:00",
+   "title_ja": "Blink-182のクリスマス曲「I Won’t Be Home for Christmas」",
+   "summary_ja": "クリスマス企画の一環として、Blink-182の名曲「I Won’t Be Home for Christmas」が紹介されている。",
+   "category": "その他",
+   "band": "Blink-182",
+   "artists": [
+    "Blink-182"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "eb8dfe1a1af3577c",
+   "url": "https://www.impericon.com/blogs/magazine/deryck-whibley-releases-fat-lip-diamond-version-from-his-sum-41-reimagined-album",
+   "title_original": "Deryck Whibley Releases “Fat Lip (Diamond Version)” From His Sum 41 Reimagined Album",
+   "source": "Impericon",
+   "image": "http://www.impericon.com/cdn/shop/articles/20241206_sum41live_2_9b8b133c-f8ef-4120-b33e-a47ffad6ec98.jpg?v=1797583977",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T10:00:27+00:00",
+   "title_ja": "Sum 41のDeryck Whibleyが新アレンジの「Fat Lip」を配信",
+   "summary_ja": "Sum 41のDeryck Whibleyが、再構築アルバムから「Fat Lip (Diamond Version)」をリリースした。",
+   "category": "新曲・新作",
+   "band": "Sum 41",
+   "artists": [
+    "Sum 41",
+    "Deryck Whibley"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "bacdee2e02700c3b",
+   "url": "https://www.radiorock.com.br/en/news/my-chemical-romance-the-black-parade-number-one-billboard-20-years-later",
+   "title_original": "My Chemical Romance: “The Black Parade” hits No. 1, 20 years on",
+   "source": "89 A Rádio Rock",
+   "image": "https://www.radiorock.com.br/api/media/file/mcr-gerard-way-metlife-2025-1600x900.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-17T18:19:06.602000+00:00",
+   "title_ja": "My Chemical Romanceの名盤が20年越しに1位獲得",
+   "summary_ja": "My Chemical Romanceの代表作『The Black Parade』が、発売から20年を経てチャートの1位を記録した。",
+   "category": "チャート・受賞",
+   "band": "My Chemical Romance",
+   "artists": [
+    "My Chemical Romance"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "8ae1eb65fc69cf0d",
    "url": "https://businessmk.co.uk/articles/regional/milton-keynes/marshall-bletchley-green-day-speaker-cabinets",
@@ -7088,88 +7186,6 @@
    "japan": false,
    "importance": 2,
    "has_detail": true
-  },
-  {
-   "id": "428e9ef57e02ae0d",
-   "url": "https://alt987fm.iheart.com/content/2026-11-03-my-chemical-romance-hit-no-1-on-billboard-200-with-20-year-old-album",
-   "title_original": "My Chemical Romance Hit No. 1 On 'Billboard' 200 With 20-Year-Old Album",
-   "source": "ALT 98.7",
-   "image": "https://i.iheart.com/v3/re/assets.getty/6ae9e4a13499dfd7ec20a513?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-03T20:15:21+00:00",
-   "title_ja": "My Chemical Romanceが20年前のアルバムで全米1位を獲得",
-   "summary_ja": "My Chemical Romanceの過去作がBillboard 200チャートで1位を獲得した。時を経た名盤が再び大きな注目を集め、チャートのトップに輝く快挙となった。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "482c3a99b03aa35e",
-   "url": "https://theneedledrop.com/news/fall-out-boy-fans-receive-t-shirts-in-the-mail-amid-new-album-speculation",
-   "title_original": "Fall Out Boy fans receive T-shirts in the mail amid new album speculation",
-   "source": "The Needle Drop",
-   "image": "https://theneedledrop.com/content/images/size/w1200/2026/11/FOB_Press-Image-2023---credit-Pamela-Littky_1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-03T19:59:54+00:00",
-   "title_ja": "Fall Out Boyの新アルバムを巡る憶測の中でファンにTシャツが届く",
-   "summary_ja": "Fall Out Boyの新作アルバムに関する噂が飛び交う中、ファンのもとに謎のTシャツが郵送で届いた。新譜発表への期待がさらに高まる出来事として話題を集めている。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "7c4941e81deb5f17",
-   "url": "https://www.rttnews.com/amp/3707882/blink-182-korn-among-welcome-to-rockville-2027-headliners.aspx",
-   "title_original": "Blink-182, Korn Among Welcome To Rockville 2027 Headliners",
-   "source": "RTTNews",
-   "image": "https://cdn.rttnews.com/articleimages/ustopstories/2026/november/generic1-03112026-lt.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-03T19:01:12+00:00",
-   "title_ja": "Welcome To Rockville 2027のヘッドライナー発表",
-   "summary_ja": "大規模ロックフェス「Welcome To Rockville 2027」のヘッドライナーとして、Blink-182やKornらの出演が発表された。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Korn"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "67ab9d424c9113bf",
-   "url": "https://theriffreport.co.uk/%F0%9F%8E%A4-surprised-singer-at-liverpools-cavern-club-covers-green-day-in-front-of-billie-joe-armstrong-%F0%9F%A4%AF%F0%9F%8D%80",
-   "title_original": "Surprised Singer at Liverpool's Cavern Club Covers Green Day… in Front of Billie Joe Armstrong!",
-   "source": "theriffreport.co.uk",
-   "image": "https://theriffreport.co.uk/wp-content/uploads/2026/09/7CAB571D-4AE1-41A2-999B-4EBB8DD67E65.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-03T16:29:33+00:00",
-   "title_ja": "Billie Joe Armstrong本人の前でGreen Day曲がカバーされる",
-   "summary_ja": "リヴァプールのCavern Clubで演奏していたシンガーがGreen Dayのカバーを披露したところ、客席にBillie Joe Armstrong本人がいたという出来事が発生。思いがけない本人の登場に現場は驚きに包まれた。",
-   "category": "メンバー・発言",
-   "band": "Green Day",
-   "artists": [
-    "Green Day",
-    "Billie Joe Armstrong"
-   ],
-   "japan": false,
-   "importance": 2,
-   "detail_tries": 2
   }
  ]
 }
