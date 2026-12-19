@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T13:48:57.108578+09:00",
+ "updated_at": "2026-12-19T20:47:44.254239+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -73,6 +73,7 @@
   "Daily Tribune",
   "Dailyfly News",
   "Dallas News",
+  "Decider",
   "Distorted Sound Magazine -",
   "Entertainment Focus",
   "Exclaim!",
@@ -82,7 +83,6 @@
   "Foro3D",
   "GMA Network",
   "Ghost Cult Magazine",
-  "Happy Mag",
   "Hit Channel",
   "Hockey.com",
   "Hoodline",
@@ -242,51 +242,68 @@
  "count": 332,
  "detail_count": 235,
  "digest": {
-  "headline": "Green Dayの限定キャビネット発表や名盤再浮上などパンクニュースまとめ",
+  "headline": "Green Dayの限定機材や映画配信、Sum 41の新作情報など",
   "points": [
    {
-    "text": "Green Dayのアルバム『Dookie』がUSビルボード200チャートに再浮上を果たした。",
+    "text": "Green Dayに関連して、映画Nimrodsの配信やUSビルボード200へのDookieの再浮上、Marshallによる限定キャビネットの発売などが話題となった。",
     "ids": [
-     "1327ab70d7d90df6"
-    ]
-   },
-   {
-    "text": "MarshallがGreen DayのBillie Joe Armstrong専用の特製スピーカーキャビネットを世界限定500台で発表・発売した。",
-    "ids": [
-     "8ae1eb65fc69cf0d",
-     "bd81250a5cbd7cec",
+     "fa4a521b9a228739",
+     "1327ab70d7d90df6",
      "e23fe7df105d4143"
     ]
    },
    {
-    "text": "Green DayのTré Coolらがザ・チン・チンズのデビュー作について語ったインタビューが公開されたほか、Primusのステージ映像にもメンバーが参加した。",
+    "text": "Sum 41のDeryck Whibleyがソロアルバムを発表し、代表曲Fat Lipの新アコースティック版や再構築された楽曲の音源を公開した。",
     "ids": [
-     "351a57e90a0b2395",
-     "e07e7c52429b0614"
-    ]
-   },
-   {
-    "text": "Sum 41のDeryck Whibleyが「Fat Lip」の新バージョンを含むソロアルバム『Diamonds Of The Night: Vol. 1』を発表した。",
-    "ids": [
-     "1b71632b192fddad",
      "a409b5befa9dc258",
-     "c84e2745c3c749e0"
+     "1b71632b192fddad",
+     "eb8dfe1a1af3577c"
     ]
    },
    {
-    "text": "My Chemical Romanceの『The Black Parade』が発売から20年を経てチャート1位を記録した。",
+    "text": "Bad Religionが次作アルバムに向けて15曲の新曲を準備していることや、My Chemical Romanceの名盤が20年越しに1位を記録したことが明かされた。",
     "ids": [
+     "9d39d01653587548",
      "bacdee2e02700c3b"
+    ]
+   },
+   {
+    "text": "Blink-182の代表作のカバーがジュネーブ条約に違反していた話題や、WeezerによるWednesdayを迎えた楽曲のリリースなどが報じられた。",
+    "ids": [
+     "b51899017327530e",
+     "7021824d7c6d351a"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-16T13:48:59.013143+09:00",
-  "generated_at": "2026-12-19T13:49:00.758252+09:00",
-  "article_count": 21,
-  "sig": "d3a30eeb5095"
+  "from": "2026-12-16T20:49:01.473367+09:00",
+  "generated_at": "2026-12-19T20:49:18.317469+09:00",
+  "article_count": 20,
+  "sig": "f10e38d06684"
  },
  "items": [
+  {
+   "id": "fa4a521b9a228739",
+   "url": "https://decider.com/2026/12/18/nimrods-peacock-review-stream-it-or-skip-it",
+   "title_original": "Stream It Or Skip It: ‘Nimrods’ on Peacock, a goofy Green Day comedy starring Mason Thames and Mckenna Grace",
+   "source": "Decider",
+   "image": "https://decider.com/wp-content/uploads/2026/12/MT-MG-N-pic.jpg?quality=75&strip=all&w=680&h=356&crop=1",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-19T00:00:00+00:00",
+   "title_ja": "Green Day関連のコメディ映画Nimrodsが配信",
+   "summary_ja": "Mason ThamesとMckenna Graceが出演するGreen Day関連のコメディ映画Nimrodsが、ピーコックで配信開始された。",
+   "category": "映像・映画・書籍",
+   "band": "Green Day",
+   "artists": [
+    "Green Day",
+    "Mason Thames",
+    "Mckenna Grace"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "351a57e90a0b2395",
    "url": "https://www.theprp.com/2026/12/18/news/pro-shot-footage-of-primus-2026-bass-magazine-awards-set-with-metallica-tool-green-day-etc-members-released",
@@ -305,6 +322,26 @@
     "Primus",
     "Metallica",
     "Tool"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "9d39d01653587548",
+   "url": "https://www.radiorock.com.br/en/news/bad-religion-15-songs-new-album-2027",
+   "title_original": "Bad Religion has 15 new songs written",
+   "source": "89 A Rádio Rock",
+   "image": "https://www.radiorock.com.br/api/media/file/rockbase-bad-religion-1-1600x900.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T18:16:07.642000+00:00",
+   "title_ja": "Bad Religionが新作へ向けて新曲を15曲準備",
+   "summary_ja": "Bad Religionが次作アルバムに向けて新たに15曲の楽曲を書き上げていることが明らかになった。",
+   "category": "新曲・新作",
+   "band": "Bad Religion",
+   "artists": [
+    "Bad Religion"
    ],
    "japan": false,
    "importance": 3,
@@ -7085,49 +7122,6 @@
    "band": "Fall Out Boy",
    "artists": [
     "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "b7907d70e1a099de",
-   "url": "https://routenote.com/radar/pinkpop-2027-lineup-blink-182-mumford-sons-raye-and-more",
-   "title_original": "Pinkpop 2027 Lineup: blink-182, Mumford & Sons, RAYE and More",
-   "source": "RouteNote",
-   "image": "https://routenote.com/radar/wp-content/uploads/2026/11/routenote_Pinkpop_-v_8.2_e438de5c-cad1-4da5-87ff-4fa8d56b7b6c_3.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T09:53:43+00:00",
-   "title_ja": "Pinkpop 2027の出演アーティストが明らかに",
-   "summary_ja": "欧州の大型音楽フェス「Pinkpop 2027」のラインナップが発表され、Blink-182らの出演が明らかになった。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Mumford & Sons",
-    "RAYE"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "2ebb864d540134b5",
-   "url": "https://happymag.tv/live-nation-my-chemical-romance-dallas-cowboys-cheerleaders",
-   "title_original": "Live Nation defends My Chemical Romance Dallas Cowboys Cheerleaders uniform parody -",
-   "source": "Happy Mag",
-   "image": "https://happymag.tv/wp-content/uploads/2026/11/dallascowboycheerleaders-1024x617.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T04:49:26+00:00",
-   "title_ja": "My Chemical Romance、チアリーダー制服のパロディを巡りLive Nationが弁護",
-   "summary_ja": "My Chemical Romanceのパフォーマンスにおけるダラス・カウボーイズ・チアリーダーズの制服パロディについて、Live Nationが擁護の姿勢を示した。",
-   "category": "メンバー・発言",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance",
-    "Live Nation"
    ],
    "japan": false,
    "importance": 2,
