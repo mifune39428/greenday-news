@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T20:47:44.254239+09:00",
+ "updated_at": "2026-12-20T01:52:03.720136+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -61,7 +61,6 @@
   "CDJournal.com",
   "CNA",
   "CNA Lifestyle",
-  "CelebrityAccess",
   "Chaoszine",
   "Cincinnati Enquirer",
   "CityWatch LA",
@@ -162,6 +161,7 @@
   "Rolling Stone Australia",
   "RouteNote",
   "SAYS",
+  "SPIN Magazine",
   "SSBCrack",
   "San Bernardino Sun",
   "San Francisco Bay Times",
@@ -240,48 +240,75 @@
   "조선일보"
  ],
  "count": 332,
- "detail_count": 235,
+ "detail_count": 236,
  "digest": {
-  "headline": "Green Dayの限定機材や映画配信、Sum 41の新作情報など",
+  "headline": "Green DayやSum 41などの最新ニュースをお届け",
   "points": [
    {
-    "text": "Green Dayに関連して、映画Nimrodsの配信やUSビルボード200へのDookieの再浮上、Marshallによる限定キャビネットの発売などが話題となった。",
+    "text": "Green Day関連では、2022年のRock in Rioライブ映像の公開やコメディ映画Nimrodsの配信、USビルボード200への『Dookie』再浮上があった。",
     "ids": [
+     "063196fb3397dca1",
      "fa4a521b9a228739",
-     "1327ab70d7d90df6",
+     "1327ab70d7d90df6"
+    ]
+   },
+   {
+    "text": "MarshallがGreen DayのBillie Joe Armstrong専用に製作した限定仕様のスピーカーキャビネットが世界限定500台でリリースされる。",
+    "ids": [
+     "8ae1eb65fc69cf0d",
+     "bd81250a5cbd7cec",
      "e23fe7df105d4143"
     ]
    },
    {
-    "text": "Sum 41のDeryck Whibleyがソロアルバムを発表し、代表曲Fat Lipの新アコースティック版や再構築された楽曲の音源を公開した。",
+    "text": "Sum 41のDeryck Whibleyが、バンドの代表曲を再構築したアルバムの発表や「Fat Lip」の新アコースティック版を公開した。",
     "ids": [
-     "a409b5befa9dc258",
      "1b71632b192fddad",
+     "a409b5befa9dc258",
      "eb8dfe1a1af3577c"
     ]
    },
    {
-    "text": "Bad Religionが次作アルバムに向けて15曲の新曲を準備していることや、My Chemical Romanceの名盤が20年越しに1位を記録したことが明かされた。",
+    "text": "Bad Religionが次作に向けて15曲の新曲を準備していることや、Brett Gurewitzがポッドキャストに出演したことが明らかになった。",
     "ids": [
      "9d39d01653587548",
-     "bacdee2e02700c3b"
+     "d59b49942f9c49cc"
     ]
    },
    {
-    "text": "Blink-182の代表作のカバーがジュネーブ条約に違反していた話題や、WeezerによるWednesdayを迎えた楽曲のリリースなどが報じられた。",
+    "text": "My Chemical Romanceの『The Black Parade』が発売から20年を経てチャートの1位を記録した。",
     "ids": [
-     "b51899017327530e",
-     "7021824d7c6d351a"
+     "bacdee2e02700c3b"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-16T20:49:01.473367+09:00",
-  "generated_at": "2026-12-19T20:49:18.317469+09:00",
-  "article_count": 20,
-  "sig": "f10e38d06684"
+  "from": "2026-12-17T01:52:13.856369+09:00",
+  "generated_at": "2026-12-20T01:52:15.498383+09:00",
+  "article_count": 19,
+  "sig": "f039a228dea0"
  },
  "items": [
+  {
+   "id": "063196fb3397dca1",
+   "url": "https://www.thatericalper.com/2026/12/19/watch-green-day-deliver-a-massive-20-song-performance-at-rock-in-rio-2022",
+   "title_original": "Watch Green Day Deliver A Massive 20-Song Performance At Rock In Rio 2022",
+   "source": "That Eric Alper",
+   "image": "https://www.thatericalper.com/wp-content/uploads/2026/12/download-2026-12-19T100231.841.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-19T15:02:56+00:00",
+   "title_ja": "Green Day、Rock in Rio 2022のライブ映像",
+   "summary_ja": "2022年の「Rock in Rio」でGreen Dayが披露した全20曲の迫力あるステージパフォーマンスの映像が公開された。",
+   "category": "ライブ・ツアー",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "fa4a521b9a228739",
    "url": "https://decider.com/2026/12/18/nimrods-peacock-review-stream-it-or-skip-it",
@@ -385,6 +412,27 @@
    ],
    "japan": false,
    "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "d59b49942f9c49cc",
+   "url": "https://www.spinmagazine.com/2026/12/bad-religion-brett-gurewitz-lipps-service",
+   "title_original": "Bad Religion’s Brett Gurewitz Joins ‘Lipps Service’",
+   "source": "SPIN Magazine",
+   "image": "https://static.spinmagazine.com/files/2026/12/Brett_G_LA_2025_hi_Giovanni_Reda-scaled.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T15:01:00+00:00",
+   "title_ja": "Bad ReligionのBrett Gurewitzがポッドキャストに出演",
+   "summary_ja": "Bad ReligionのBrett Gurewitzがポッドキャスト番組「Lipps Service」にゲストとして出演し、音楽キャリアやバンドの歴史について語った。",
+   "category": "メンバー・発言",
+   "band": "Bad Religion",
+   "artists": [
+    "Brett Gurewitz",
+    "Bad Religion"
+   ],
+   "japan": false,
+   "importance": 3,
    "has_detail": true
   },
   {
@@ -7083,49 +7131,6 @@
    "japan": false,
    "importance": 4,
    "detail_tries": 2
-  },
-  {
-   "id": "c38010115992711d",
-   "url": "https://celebrityaccess.com/2026/11/04/welcome-to-rockville-2027-announces-blink-182-korn-pierce-the-veil-and-bad-omens-as-headliners",
-   "title_original": "Welcome To Rockville 2027 Announces Blink-182, Korn, Pierce The Veil And Bad Omens As Headliners",
-   "source": "CelebrityAccess",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T13:30:56+00:00",
-   "title_ja": "2027年のWelcome To Rockville、Blink-182ら4組のヘッドライナーを発表",
-   "summary_ja": "2027年に開催される音楽フェス「Welcome To Rockville」のヘッドライナーが発表された。Blink-182をはじめ、Korn、Pierce The Veil、Bad Omensの4組がメインアクトとして出演することが決定している。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Korn",
-    "Pierce The Veil",
-    "Bad Omens"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "1f889ae19f6f1b2c",
-   "url": "https://rocksound.tv/news/what-are-fall-out-boy-up-to",
-   "title_original": "What Are Fall Out Boy Up To?",
-   "source": "Rock Sound",
-   "image": "https://spaces.rocksound.tv/uploads/2026/11/864870718_1661771362318977_2821468849715086445_n.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T11:58:16+00:00",
-   "title_ja": "Fall Out Boyの現在の動向を伝える特集記事",
-   "summary_ja": "現在Fall Out Boyがどのような活動を行っているのか、その動向に迫る最新の特集記事が公開されている。",
-   "category": "その他",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
   }
  ]
 }
