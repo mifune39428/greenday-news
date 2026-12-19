@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T06:48:07.585193+09:00",
+ "updated_at": "2026-12-19T13:48:57.108578+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -239,20 +239,19 @@
   "매일경제",
   "조선일보"
  ],
- "count": 335,
- "detail_count": 236,
+ "count": 332,
+ "detail_count": 235,
  "digest": {
-  "headline": "Green Dayの最新トピックやSum 41の再録作など注目ニュース",
+  "headline": "Green Dayの限定キャビネット発表や名盤再浮上などパンクニュースまとめ",
   "points": [
    {
-    "text": "Green Dayの名盤『Dookie』がUSビルボード200チャートに再びランクインしたほか、Primusのステージにメンバーらが参加した映像が公開された。",
+    "text": "Green Dayのアルバム『Dookie』がUSビルボード200チャートに再浮上を果たした。",
     "ids": [
-     "351a57e90a0b2395",
      "1327ab70d7d90df6"
     ]
    },
    {
-    "text": "MarshallがGreen DayのBillie Joe Armstrong専用に製作した限定キャビネットの世界限定500台でのリリースが発表された。",
+    "text": "MarshallがGreen DayのBillie Joe Armstrong専用の特製スピーカーキャビネットを世界限定500台で発表・発売した。",
     "ids": [
      "8ae1eb65fc69cf0d",
      "bd81250a5cbd7cec",
@@ -260,7 +259,14 @@
     ]
    },
    {
-    "text": "Sum 41のDeryck Whibleyがデビュー・ソロアルバム『Diamonds Of The Night: Vol. 1』を発表し、「Fat Lip」の新バージョンなどを公開した。",
+    "text": "Green DayのTré Coolらがザ・チン・チンズのデビュー作について語ったインタビューが公開されたほか、Primusのステージ映像にもメンバーが参加した。",
+    "ids": [
+     "351a57e90a0b2395",
+     "e07e7c52429b0614"
+    ]
+   },
+   {
+    "text": "Sum 41のDeryck Whibleyが「Fat Lip」の新バージョンを含むソロアルバム『Diamonds Of The Night: Vol. 1』を発表した。",
     "ids": [
      "1b71632b192fddad",
      "a409b5befa9dc258",
@@ -268,17 +274,17 @@
     ]
    },
    {
-    "text": "My Chemical Romanceの代表作『The Black Parade』が発売から20年を経てチャートの1位を記録した。",
+    "text": "My Chemical Romanceの『The Black Parade』が発売から20年を経てチャート1位を記録した。",
     "ids": [
      "bacdee2e02700c3b"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-16T06:48:23.102652+09:00",
-  "generated_at": "2026-12-19T06:48:24.495804+09:00",
-  "article_count": 22,
-  "sig": "2cf3296dbd65"
+  "from": "2026-12-16T13:48:59.013143+09:00",
+  "generated_at": "2026-12-19T13:49:00.758252+09:00",
+  "article_count": 21,
+  "sig": "d3a30eeb5095"
  },
  "items": [
   {
@@ -7122,66 +7128,6 @@
    "artists": [
     "My Chemical Romance",
     "Live Nation"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "668c51776049d667",
-   "url": "https://www.mensjournal.com/entertainment/22-years-ago-rancids-third-album-went-platinum",
-   "title_original": "22 Years Ago, Rancid’s Third Album Went Platinum",
-   "source": "Men's Journal",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T02:00:00+00:00",
-   "title_ja": "Rancidの3rdアルバムがプラチナ認定から22年",
-   "summary_ja": "Rancidのサードアルバムがプラチナディスクを獲得してから22年の節目を迎えたことを、過去の記録とともに振り返っている。",
-   "category": "再発・記念盤",
-   "band": "Rancid",
-   "artists": [
-    "Rancid"
-   ],
-   "japan": false,
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "e8d160657c8dae34",
-   "url": "https://www.billboard.com/media/podcasts/my-chemical-romance-reissues-billboard-200-pop-shop-podcast-1236373369",
-   "title_original": "My Chemical Romance Leads ‘Parade’ of Reissues Marching Onto Billboard 200 Albums Chart",
-   "source": "Billboard",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T00:55:26+00:00",
-   "title_ja": "My Chemical Romance、再発盤がBillboard 200にチャートイン",
-   "summary_ja": "My Chemical Romanceの再発アルバム群が、米ビルボードのアルバムチャート「Billboard 200」に新たにランクインを果たし、存在感を示している。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "6e50b056d92a064d",
-   "url": "https://faroutmagazine.co.uk/25-years-of-waiting-green-day",
-   "title_original": "25 years of ‘Waiting’: Green Day’s pop punk career crossroads",
-   "source": "Far Out Magazine",
-   "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2024/01/Green-Day-2024-Alice-Baxley-Far-Out-Magazine-F.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T00:00:00+00:00",
-   "title_ja": "Green Dayの「Waiting」から25年、ポップパンクの転換点",
-   "summary_ja": "Green Dayの楽曲「Waiting」のリリースから25年が経過し、彼らのポップパンクキャリアにおける重要な音楽的転換点として当時を振り返る。",
-   "category": "再発・記念盤",
-   "band": "Green Day",
-   "artists": [
-    "Green Day"
    ],
    "japan": false,
    "importance": 2,
