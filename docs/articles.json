@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T01:52:03.720136+09:00",
+ "updated_at": "2026-12-20T06:06:29.208525+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -239,21 +239,20 @@
   "매일경제",
   "조선일보"
  ],
- "count": 332,
+ "count": 331,
  "detail_count": 236,
  "digest": {
-  "headline": "Green DayやSum 41などの最新ニュースをお届け",
+  "headline": "Green Dayの最新映像や限定機材、パンク界の動向まとめ",
   "points": [
    {
-    "text": "Green Day関連では、2022年のRock in Rioライブ映像の公開やコメディ映画Nimrodsの配信、USビルボード200への『Dookie』再浮上があった。",
+    "text": "Green Dayの「Rock in Rio 2022」ライブ映像公開や名盤「Dookie」のビルボード200再浮上などの話題が届けられた。",
     "ids": [
      "063196fb3397dca1",
-     "fa4a521b9a228739",
      "1327ab70d7d90df6"
     ]
    },
    {
-    "text": "MarshallがGreen DayのBillie Joe Armstrong専用に製作した限定仕様のスピーカーキャビネットが世界限定500台でリリースされる。",
+    "text": "MarshallがGreen DayのBillie Joe Armstrong専用に製作した限定仕様のスピーカーキャビネットが発表された。",
     "ids": [
      "8ae1eb65fc69cf0d",
      "bd81250a5cbd7cec",
@@ -261,7 +260,7 @@
     ]
    },
    {
-    "text": "Sum 41のDeryck Whibleyが、バンドの代表曲を再構築したアルバムの発表や「Fat Lip」の新アコースティック版を公開した。",
+    "text": "Sum 41のDeryck Whibleyが、「Fat Lip」の新アコースティック版や再録曲を収めたソロアルバムを発表した。",
     "ids": [
      "1b71632b192fddad",
      "a409b5befa9dc258",
@@ -269,24 +268,17 @@
     ]
    },
    {
-    "text": "Bad Religionが次作に向けて15曲の新曲を準備していることや、Brett Gurewitzがポッドキャストに出演したことが明らかになった。",
-    "ids": [
-     "9d39d01653587548",
-     "d59b49942f9c49cc"
-    ]
-   },
-   {
-    "text": "My Chemical Romanceの『The Black Parade』が発売から20年を経てチャートの1位を記録した。",
+    "text": "My Chemical Romanceの「The Black Parade」が発売から20年を経てチャート1位を記録した。",
     "ids": [
      "bacdee2e02700c3b"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-17T01:52:13.856369+09:00",
-  "generated_at": "2026-12-20T01:52:15.498383+09:00",
-  "article_count": 19,
-  "sig": "f039a228dea0"
+  "from": "2026-12-17T06:06:36.428849+09:00",
+  "generated_at": "2026-12-20T06:06:38.595151+09:00",
+  "article_count": 18,
+  "sig": "e08a2b411147"
  },
  "items": [
   {
@@ -7111,26 +7103,6 @@
    "japan": false,
    "importance": 3,
    "has_detail": true
-  },
-  {
-   "id": "fa717826d2b23367",
-   "url": "https://www.billboard.com/music/chart-beat/my-chemical-romance-black-parade-billboard-200-number-one-1236374049",
-   "title_original": "How Big a Deal Is My Chemical Romance Scoring Its First No. 1 Album With a 20-Year-Old LP?",
-   "source": "Billboard",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-04T18:51:13+00:00",
-   "title_ja": "20年越しの首位達成：MCRの快挙が持つ意味とは",
-   "summary_ja": "発売から20年を経たMy Chemical Romanceのアルバムが、いかにして初のビルボード1位を獲得したのかその歴史的な快挙を検証する。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
   }
  ]
 }
