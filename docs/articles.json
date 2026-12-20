@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T02:06:59.249190+09:00",
+ "updated_at": "2026-12-21T06:22:39.474009+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -119,7 +119,6 @@
   "Metal Insider",
   "MojaNiderlandia.pl",
   "Music Ally",
-  "Music Connection Magazine",
   "Music and Gigs",
   "Music-News.com",
   "MusicRadar",
@@ -171,7 +170,6 @@
   "Speaks Media",
   "Spectrum Culture",
   "Spotlight Report",
-  "SurvivorNet",
   "TVGuide.co.uk",
   "Tekedia",
   "That Eric Alper",
@@ -239,21 +237,26 @@
   "매일경제",
   "조선일보"
  ],
- "count": 329,
- "detail_count": 235,
+ "count": 328,
+ "detail_count": 234,
  "digest": {
-  "headline": "Green Dayの最新映像や映画配信に加え、パンク各バンドの動静が続々到着",
+  "headline": "Green Dayの限定ギターや映画配信など、パンクシーンの最新ニュース",
   "points": [
    {
-    "text": "Green Dayは2022年のRock in Rioライブ映像公開や関連映画Nimrodsの配信、限定スピーカーキャビネットの製造が話題となっている。",
+    "text": "EpiphoneからGreen DayのBillie Joe Armstrongシグネチャーモデルとなる限定のLes Paul Juniorが発売された。",
     "ids": [
-     "063196fb3397dca1",
-     "fa4a521b9a228739",
-     "8ae1eb65fc69cf0d"
+     "c52f6824b7b15d48"
     ]
    },
    {
-    "text": "Bad Religionは次回作に向けて15曲を準備しており、2027年の発売に期待が寄せられているほか、Brett Gurewitzがポッドキャストに出演した。",
+    "text": "Green Dayに関連するコメディ映画Nimrodsがピーコックで配信が開始され、2022年のRock in Rioのライブ映像も公開された。",
+    "ids": [
+     "063196fb3397dca1",
+     "fa4a521b9a228739"
+    ]
+   },
+   {
+    "text": "Bad Religionは次作アルバムに向けて15曲を準備しており、2027年のリリースを視野に入れている。",
     "ids": [
      "526dc3b9185ae81a",
      "9d39d01653587548",
@@ -261,32 +264,47 @@
     ]
    },
    {
-    "text": "The Offspringが1月29日にアルバム『Stone Pony』をリリースすることを発表した。",
-    "ids": [
-     "050dc99f3510deac"
-    ]
-   },
-   {
-    "text": "Sum 41のDeryck Whibleyが「Fat Lip」の新たなアレンジ音源を公開した。",
+    "text": "Sum 41のDeryck Whibleyが大ヒット曲「Fat Lip」の新しいアレンジ音源を公開した。",
     "ids": [
      "069f5b1fa6e8b204",
      "eb8dfe1a1af3577c"
     ]
    },
    {
-    "text": "My Chemical Romanceの『The Black Parade』が発売から20年を経てチャートの1位を記録した。",
+    "text": "The OffspringがアルバムStone Ponyを1月29日にリリースすることが分かった。",
     "ids": [
-     "bacdee2e02700c3b"
+     "050dc99f3510deac"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-18T02:07:02.748480+09:00",
-  "generated_at": "2026-12-21T02:07:06.029209+09:00",
-  "article_count": 14,
-  "sig": "52254f3a31f1"
+  "from": "2026-12-18T06:22:47.932986+09:00",
+  "generated_at": "2026-12-21T06:22:49.293061+09:00",
+  "article_count": 12,
+  "sig": "b0b0de6129d8"
  },
  "items": [
+  {
+   "id": "c52f6824b7b15d48",
+   "url": "https://www.thatericalper.com/2026/12/20/epiphone-launches-limited-edition-billie-joe-armstrong-les-paul-junior-in-radiant-red",
+   "title_original": "Epiphone Launches Limited Edition Billie Joe Armstrong Les Paul Junior In Radiant Red",
+   "source": "That Eric Alper",
+   "image": "https://www.thatericalper.com/wp-content/uploads/2026/12/download-2026-12-20T150253.080.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-20T20:03:32+00:00",
+   "title_ja": "EpiphoneからBillie Joe Armstrongモデルの限定レスポール・ジュニアが登場",
+   "summary_ja": "Epiphoneより、Green DayのBillie Joe Armstrongシグネチャーモデルとなる限定ギター「Radiant Red」のLes Paul Juniorが発売された。鮮やかなレッドカラーが特徴のファン垂涎のアイテムとなっている。",
+   "category": "新曲・新作",
+   "band": "Green Day",
+   "artists": [
+    "Billie Joe Armstrong",
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "050dc99f3510deac",
    "url": "https://www.ad-hoc-news.de/unterhaltung/musik/the-offspring-release-stone-pony-album-on-january-29/70690948",
@@ -7025,47 +7043,6 @@
    "band": "My Chemical Romance",
    "artists": [
     "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "eb37faffa5d37f5e",
-   "url": "https://www.survivornet.com/articles/from-a-stage-3-lung-cancer-diagnosis-to-recording-with-his-son-green-days-jason-freese-51-celebrates-his-teens-first-album-credit-performance",
-   "title_original": "Green Day’s Jason Freese Celebrates Son's First Album Credit After Lung Cancer",
-   "source": "SurvivorNet",
-   "image": "https://assets.survivornet.com/wp-content/uploads/2025/08/21135730/Jason-Freese-1200x630.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T20:36:39+00:00",
-   "title_ja": "Green DayのJason Freese、肺がんを経て息子の初アルバム参加を祝福",
-   "summary_ja": "Green Dayのサポートメンバーとして知られるJason Freeseが、自身が肺がんを経験したのち、息子の作品参加と初となるアルバムクレジットの獲得を祝福しました。",
-   "category": "メンバー・発言",
-   "band": "Green Day",
-   "artists": [
-    "Jason Freese",
-    "Green Day"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "d55bcdf5eccb7b20",
-   "url": "https://www.musicconnection.com/gotta-get-out-by-the-linda-lindas",
-   "title_original": "\"Gotta Get Out\" By The Linda Lindas via Reprise Records",
-   "source": "Music Connection Magazine",
-   "image": "https://www.musicconnection.com/wp-content/uploads/2026/10/The-Linda-Lindas-Gotta-Get-Out-e1792777918937.jpeg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T17:31:32+00:00",
-   "title_ja": "The Linda LindasがReprise Recordsより新曲「Gotta Get Out」を公開",
-   "summary_ja": "The Linda LindasがReprise Recordsを通じて楽曲「Gotta Get Out」をリリースした。注目のバンドが放つ新たな音源に関するニュースをお届けする。",
-   "category": "新曲・新作",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
    ],
    "japan": false,
    "importance": 3,
