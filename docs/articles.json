@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T06:06:29.208525+09:00",
+ "updated_at": "2026-12-20T13:38:10.230552+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -50,7 +50,6 @@
   "Audacy",
   "BLABBERMOUTH.NET",
   "Backseat Mafia",
-  "Berkeleyside",
   "Billboard",
   "Blu-ray.com",
   "Blunt Magazine",
@@ -239,46 +238,45 @@
   "매일경제",
   "조선일보"
  ],
- "count": 331,
- "detail_count": 236,
+ "count": 329,
+ "detail_count": 235,
  "digest": {
-  "headline": "Green Dayの最新映像や限定機材、パンク界の動向まとめ",
+  "headline": "Green Dayの最新映像や限定機材情報、パンク各バンドの動き",
   "points": [
    {
-    "text": "Green Dayの「Rock in Rio 2022」ライブ映像公開や名盤「Dookie」のビルボード200再浮上などの話題が届けられた。",
+    "text": "Green Dayは2022年の「Rock in Rio」ライブ映像が公開されたほか、『Dookie』がUSビルボード200に再浮上した。",
     "ids": [
      "063196fb3397dca1",
      "1327ab70d7d90df6"
     ]
    },
    {
-    "text": "MarshallがGreen DayのBillie Joe Armstrong専用に製作した限定仕様のスピーカーキャビネットが発表された。",
+    "text": "Green Day関連では、コメディ映画Nimrodsの配信開始や、MarshallによるBillie Joe Armstrong専用キャビネットの限定500台発売が話題となった。",
     "ids": [
+     "fa4a521b9a228739",
      "8ae1eb65fc69cf0d",
-     "bd81250a5cbd7cec",
      "e23fe7df105d4143"
     ]
    },
    {
-    "text": "Sum 41のDeryck Whibleyが、「Fat Lip」の新アコースティック版や再録曲を収めたソロアルバムを発表した。",
+    "text": "Bad Religionは次作アルバムへ向けて15曲を準備しており、2027年の発売を視野に入れている。",
     "ids": [
-     "1b71632b192fddad",
-     "a409b5befa9dc258",
-     "eb8dfe1a1af3577c"
+     "526dc3b9185ae81a",
+     "9d39d01653587548"
     ]
    },
    {
-    "text": "My Chemical Romanceの「The Black Parade」が発売から20年を経てチャート1位を記録した。",
+    "text": "My Chemical Romanceの『The Black Parade』が発売から20年を経てチャートの1位を記録した。",
     "ids": [
      "bacdee2e02700c3b"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-17T06:06:36.428849+09:00",
-  "generated_at": "2026-12-20T06:06:38.595151+09:00",
-  "article_count": 18,
-  "sig": "e08a2b411147"
+  "from": "2026-12-17T13:38:34.054333+09:00",
+  "generated_at": "2026-12-20T13:38:35.412696+09:00",
+  "article_count": 16,
+  "sig": "2239499f1fd2"
  },
  "items": [
   {
@@ -425,6 +423,27 @@
    ],
    "japan": false,
    "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "526dc3b9185ae81a",
+   "url": "https://blabbermouth.net/news/brett-gurewitz-says-bad-religion-has-15-songs-written-for-next-album-hopes-for-2027-release",
+   "title_original": "BRETT GUREWITZ Says BAD RELIGION Has 15 Songs Written For Next Album, Hopes For 2027 Release",
+   "source": "BLABBERMOUTH.NET",
+   "image": "https://assets.blabbermouth.net/media/brettgurewitzlippsdec2026_638.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-18T11:48:28+00:00",
+   "title_ja": "Bad Religionの次作に向けて15曲が準備中、2027年発売に期待",
+   "summary_ja": "Brett Gurewitzによると、Bad Religionは次回作に向けてすでに15曲を書き上げており、2027年のリリースを視野に入れているという。",
+   "category": "新曲・新作",
+   "band": "Bad Religion",
+   "artists": [
+    "Brett Gurewitz",
+    "Bad Religion"
+   ],
+   "japan": false,
+   "importance": 4,
    "has_detail": true
   },
   {
@@ -7038,67 +7057,6 @@
    "band": "Weezer",
    "artists": [
     "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "a7938812773ae5fc",
-   "url": "https://www.berkeleyside.org/2026/11/04/billie-joe-armstrong-pinhead-gunpowder-gilman-green-day",
-   "title_original": "Billie Joe Armstrong’s band (no, not that one) returns to 924 Gilman this week",
-   "source": "Berkeleyside",
-   "image": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/11/GreenDayKeytoPinoleEG043.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T00:53:00+00:00",
-   "title_ja": "Billie Joe Armstrongの別バンドがGilmanへ",
-   "summary_ja": "Billie Joe Armstrongが参加する別バンドが、今週おなじみのライブハウス924 Gilmanに戻ってステージに立つことが報じられています。",
-   "category": "ライブ・ツアー",
-   "band": "Green Day",
-   "artists": [
-    "Billie Joe Armstrong"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "62f8ddc8e44b1ec6",
-   "url": "https://www.kerrang.com/2000trees-announces-new-found-glory-headlining-20th-anniversary-2027-reuben-reunion-creeper-the-menzingers-fever-333-upcote-farm",
-   "title_original": "2000trees announces New Found Glory as first headliner for 20th anniversary alongside Reuben reunion and more",
-   "source": "Kerrang!",
-   "image": "https://transforms.kerrang.com/production/images/2026/11/2000trees-2027-first-wave-poster-1.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1793884779&s=74731173ae757ad0e4c49fb6b7ef2a25",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T00:00:00+00:00",
-   "title_ja": "2000treesフェス、20周年のヘッドライナー第1弾にNew Found Gloryを発表",
-   "summary_ja": "20周年を迎える「2000trees」フェスが、第1弾ヘッドライナーとしてNew Found Gloryを発表した。さらにReubenの再結成ステージなどの出演も同時に決まっている。",
-   "category": "フェス出演",
-   "band": "New Found Glory",
-   "artists": [
-    "New Found Glory",
-    "Reuben"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "f61b665ee9d6b115",
-   "url": "https://faroutmagazine.co.uk/2009-song-billie-joe-armstrong-tortured-himself-to-write",
-   "title_original": "The 2009 song Billie Joe Armstrong “tortured” himself to write: “Nobody understands”",
-   "source": "Far Out Magazine",
-   "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2024/01/Billie-Joe-Armstrong-Green-Day-Singer-Musician-Far-Out-Magazine.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T00:00:00+00:00",
-   "title_ja": "Billie Joeが苦悩して書き上げた2009年の楽曲",
-   "summary_ja": "Billie Joe Armstrongが誰も理解してくれないと苦悩しながら作り上げた、2009年発表の楽曲にまつわるエピソードが明かされています。",
-   "category": "メンバー・発言",
-   "band": "Green Day",
-   "artists": [
-    "Billie Joe Armstrong"
    ],
    "japan": false,
    "importance": 3,
