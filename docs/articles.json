@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T13:38:10.230552+09:00",
+ "updated_at": "2026-12-20T20:55:07.633593+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -220,6 +220,7 @@
   "Your Valley",
   "ad-hoc-news.de",
   "amass",
+  "antiMusic",
   "buzzmusic",
   "chorus.fm",
   "deeparrival.com",
@@ -241,44 +242,70 @@
  "count": 329,
  "detail_count": 235,
  "digest": {
-  "headline": "Green Dayの最新映像や限定機材情報、パンク各バンドの動き",
+  "headline": "Green Dayの関連情報や各バンドの動向をお届け",
   "points": [
    {
-    "text": "Green Dayは2022年の「Rock in Rio」ライブ映像が公開されたほか、『Dookie』がUSビルボード200に再浮上した。",
+    "text": "Green Dayは2022年のRock in Rioライブ映像が公開されたほか、関連映画の配信やMarshallによる限定キャビネットの発売など多彩な話題が報じられています。",
     "ids": [
      "063196fb3397dca1",
-     "1327ab70d7d90df6"
-    ]
-   },
-   {
-    "text": "Green Day関連では、コメディ映画Nimrodsの配信開始や、MarshallによるBillie Joe Armstrong専用キャビネットの限定500台発売が話題となった。",
-    "ids": [
      "fa4a521b9a228739",
-     "8ae1eb65fc69cf0d",
      "e23fe7df105d4143"
     ]
    },
    {
-    "text": "Bad Religionは次作アルバムへ向けて15曲を準備しており、2027年の発売を視野に入れている。",
+    "text": "Bad Religionは次作アルバムに向けて15曲を準備しており、2027年の発売に期待が寄せられています。",
     "ids": [
      "526dc3b9185ae81a",
      "9d39d01653587548"
     ]
    },
    {
-    "text": "My Chemical Romanceの『The Black Parade』が発売から20年を経てチャートの1位を記録した。",
+    "text": "The Offspringが1月29日にアルバム『Stone Pony』をリリースすることを発表しました。",
+    "ids": [
+     "050dc99f3510deac"
+    ]
+   },
+   {
+    "text": "Sum 41のDeryck Whibleyが代表曲「Fat Lip」の新しいアレンジ音源を公開しました。",
+    "ids": [
+     "069f5b1fa6e8b204",
+     "eb8dfe1a1af3577c"
+    ]
+   },
+   {
+    "text": "My Chemical Romanceの代表作『The Black Parade』が発売から20年を経てチャートの1位を記録しました。",
     "ids": [
      "bacdee2e02700c3b"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-17T13:38:34.054333+09:00",
-  "generated_at": "2026-12-20T13:38:35.412696+09:00",
-  "article_count": 16,
-  "sig": "2239499f1fd2"
+  "from": "2026-12-17T20:57:02.750816+09:00",
+  "generated_at": "2026-12-20T20:57:04.052999+09:00",
+  "article_count": 17,
+  "sig": "7a825b996352"
  },
  "items": [
+  {
+   "id": "050dc99f3510deac",
+   "url": "https://www.ad-hoc-news.de/unterhaltung/musik/the-offspring-release-stone-pony-album-on-january-29/70690948",
+   "title_original": "The Offspring release Stone Pony album on January 29",
+   "source": "AD HOC NEWS",
+   "image": "https://mdb.ad-hoc-news.de/bild/bild-2403779_1200_675.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-20T09:10:25+00:00",
+   "title_ja": "The Offspringがアルバム『Stone Pony』を1月29日にリリースへ",
+   "summary_ja": "The Offspringが、アルバム『Stone Pony』を1月29日にリリースすることが分かった。作品の具体的な仕様や収録内容については、今後の詳細な続報が期待される。",
+   "category": "新曲・新作",
+   "band": "The Offspring",
+   "artists": [
+    "The Offspring"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "063196fb3397dca1",
    "url": "https://www.thatericalper.com/2026/12/19/watch-green-day-deliver-a-massive-20-song-performance-at-rock-in-rio-2022",
@@ -294,6 +321,27 @@
    "band": "Green Day",
    "artists": [
     "Green Day"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "069f5b1fa6e8b204",
+   "url": "https://www.antimusic.com/news/26/r1218hear_sum_41s_deryck_whibley_reimagine_fat_lip.shtml",
+   "title_original": "Hear Sum 41's Deryck Whibley Reimagine 'Fat Lip'",
+   "source": "antiMusic",
+   "image": "https://www.antimusic.com/news/photos/26/12/18/deryck-whibley.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-19T03:41:18+00:00",
+   "title_ja": "Sum 41のDeryck Whibleyが代表曲「Fat Lip」の新たなアレンジ音源を公開",
+   "summary_ja": "Sum 41のフロントマンであるDeryck Whibleyが、バンドの大ヒット曲「Fat Lip」を新たに再解釈した音源を公開した。原曲とは一味違うアプローチが楽曲に新鮮な光を当てている。",
+   "category": "新曲・新作",
+   "band": "Sum 41",
+   "artists": [
+    "Sum 41",
+    "Deryck Whibley"
    ],
    "japan": false,
    "importance": 3,
@@ -7017,46 +7065,6 @@
    "band": "The Linda Lindas",
    "artists": [
     "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "fe267f856ce5922a",
-   "url": "https://rocksound.tv/features/live-review-my-chemical-romance-strip-things-back-and-soar-at-special-hollywood-show",
-   "title_original": "LIVE REVIEW: My Chemical Romance Strip Things Back And Soar At Special Hollywood Show",
-   "source": "Rock Sound",
-   "image": "https://spaces.rocksound.tv/uploads/2026/11/XH21179-Enhanced-NR-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T10:45:44+00:00",
-   "title_ja": "My Chemical Romanceがハリウッドで特別公演を開催、ライブレポ公開",
-   "summary_ja": "My Chemical Romanceがハリウッドで開催したスペシャルライブのレビュー記事。ステージ装飾を削ぎ落としたシンプルな構成でありながら、圧倒的なパフォーマンスで観客を魅了した公演の模様を伝えている。",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "41aa08eb9ad8eedd",
-   "url": "https://www.ad-hoc-news.de/unterhaltung/musik/weezer-play-kroq-s-35th-annual-christmas-in-inglewood-on-12-december/70462793",
-   "title_original": "Weezer play KROQ’s 35th annual Christmas in Inglewood on 12 December",
-   "source": "ad-hoc-news.de",
-   "image": "https://mdb.ad-hoc-news.de/bild/bild-2403836_1920_1080.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T10:38:36+00:00",
-   "title_ja": "Weezerが12月12日開催のKROQクリスマスイベントに出演決定",
-   "summary_ja": "Weezerが12月12日にイングルウッドで開催される「KROQ’s 35th annual Christmas」に出演することが決まった。年末の恒例イベントでパフォーマンスを披露する予定となっている。",
-   "category": "フェス出演",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
    ],
    "japan": false,
    "importance": 3,
