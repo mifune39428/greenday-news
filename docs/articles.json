@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T14:04:26.552097+09:00",
+ "updated_at": "2026-12-21T23:49:46.505972+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -63,7 +63,6 @@
   "Chaoszine",
   "Cincinnati Enquirer",
   "CityWatch LA",
-  "Clash Magazine",
   "Coachella Valley Independent",
   "Consequence",
   "Coronado Eagle & Journal",
@@ -118,14 +117,12 @@
   "Men's Journal",
   "Metal Insider",
   "MojaNiderlandia.pl",
-  "Music Ally",
   "Music and Gigs",
   "Music-News.com",
   "MusicRadar",
   "MyNewsLA.com",
   "NHL.com",
   "NME",
-  "NME Japan",
   "NST Online",
   "Neon Music",
   "New Noise Magazine",
@@ -157,7 +154,6 @@
   "Rock Sound",
   "Rockum",
   "Rolling Stone Australia",
-  "RouteNote",
   "SAYS",
   "SPIN Magazine",
   "SSBCrack",
@@ -229,6 +225,7 @@
   "stephanelarue.com",
   "upi",
   "www.madridcitytourism.com",
+  "www.wecb.fm",
   "山陽新聞",
   "映画.com",
   "激ロック",
@@ -236,53 +233,127 @@
   "매일경제",
   "조선일보"
  ],
- "count": 325,
- "detail_count": 232,
+ "count": 323,
+ "detail_count": 230,
  "digest": {
-  "headline": "Green Dayの限定ギターや映画配信など、パンクシーンの最新ニュース",
+  "headline": "Green Day関連の新機材や映像など最新ニュースが続々",
   "points": [
    {
-    "text": "EpiphoneからGreen DayのBillie Joe Armstrongシグネチャーモデルとなる限定のLes Paul Juniorが発売された。",
+    "text": "Green DayのBillie Joe Armstrongモデルの限定レスポール・ジュニアがEpiphoneから発売されたほか、Marshallからも限定シグネチャーキャビネットが発表された。",
     "ids": [
+     "46c7b56ec04b7fb9",
      "c52f6824b7b15d48"
     ]
    },
    {
-    "text": "Green Dayに関連するコメディ映画Nimrodsがピーコックで配信が開始され、2022年のRock in Rioのライブ映像も公開された。",
+    "text": "Green Dayの2022年Rock in Rioライブ映像の公開や、関連コメディ映画Nimrodsの配信がスタートした。",
     "ids": [
      "063196fb3397dca1",
      "fa4a521b9a228739"
     ]
    },
    {
-    "text": "Bad Religionは次作アルバムに向けて15曲を準備しており、2027年のリリースを視野に入れている。",
+    "text": "The Interruptersが新曲と共に新作のリリースを発表し、The Offspringもアルバムを1月29日にリリース予定であると分かった。",
     "ids": [
-     "526dc3b9185ae81a",
-     "9d39d01653587548",
-     "d59b49942f9c49cc"
+     "003fa9fb37283dfc",
+     "050dc99f3510deac"
     ]
    },
    {
-    "text": "Sum 41のDeryck Whibleyが大ヒット曲「Fat Lip」の新しいアレンジ音源を公開した。",
+    "text": "Sum 41のDeryck Whibleyによる代表曲の新アレンジ音源公開や、Bad Religionの新作に向けた15曲の準備が明らかになった。",
     "ids": [
      "069f5b1fa6e8b204",
-     "eb8dfe1a1af3577c"
-    ]
-   },
-   {
-    "text": "The OffspringがアルバムStone Ponyを1月29日にリリースすることが分かった。",
-    "ids": [
-     "050dc99f3510deac"
+     "9d39d01653587548"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-18T06:22:47.932986+09:00",
-  "generated_at": "2026-12-21T06:22:49.293061+09:00",
-  "article_count": 12,
-  "sig": "b0b0de6129d8"
+  "from": "2026-12-18T23:50:04.181655+09:00",
+  "generated_at": "2026-12-21T23:50:05.854938+09:00",
+  "article_count": 14,
+  "sig": "7cea9d84c2e4"
  },
  "items": [
+  {
+   "id": "46c7b56ec04b7fb9",
+   "url": "https://wrat.com/2026/12/21/marshall-unveils-limited-edition-baby-blue-cabinet-to-complete-billie-joe-armstrong-signature-stack",
+   "title_original": "Marshall Unveils Limited-Edition Baby-Blue Cabinet to Complete Billie Joe Armstrong Signature Stack",
+   "source": "95.9 The RAT",
+   "image": "https://wrat.com/uploads/2026/12/GettyImages-2260337888-e1797859251368.jpg?auto=webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-21T13:27:16+00:00",
+   "title_ja": "Billie Joe Armstrongの限定シグネチャーキャビネットが発売",
+   "summary_ja": "MarshallからBillie Joe Armstrongのシグネチャーモデルとなる、限定カラーのベイビールー・キャビネットが発表されました。",
+   "category": "新曲・新作",
+   "band": "Green Day",
+   "artists": [
+    "Billie Joe Armstrong"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "c8eab28812864944",
+   "url": "https://karlobag.eu/en/music/dropkick-murphys-in-barcelona-2027-celtic-punk-rock-concert-at-razzmatazz-follow-8lk2w",
+   "title_original": "Dropkick Murphys in Barcelona 2027 - Celtic punk rock concert at Razzmatazz following Resurrection Fest",
+   "source": "KarloBag.eu",
+   "image": "https://karlobag.eu/images/upload/d5j6l.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-21T10:08:14+00:00",
+   "title_ja": "Dropkick Murphysが2027年バルセロナ公演を発表",
+   "summary_ja": "Dropkick Murphysが Resurrection Fest に続いて、2027年にスペイン・バルセロナのRazzmatazzでコンサートを開催することを発表しました。",
+   "category": "ライブ・ツアー",
+   "band": "Dropkick Murphys",
+   "artists": [
+    "Dropkick Murphys"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "003fa9fb37283dfc",
+   "url": "https://www.wecb.fm/the-interrupters-announce-album-with-harboring-vengeance",
+   "title_original": "The Interrupters announce album with “Harboring Vengeance”",
+   "source": "www.wecb.fm",
+   "image": "https://www.wecb.fm/wp-content/uploads/2026/12/The-Interrupters-announce-album-with-Harboring-Vengeance.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-21T09:27:22+00:00",
+   "title_ja": "The Interruptersが新曲「Harboring Vengeance」と共に新作を発表",
+   "summary_ja": "The Interruptersが新曲「Harboring Vengeance」を引っ提げ、新たなアルバムのリリースを発表しました。",
+   "category": "新曲・新作",
+   "band": "その他",
+   "artists": [
+    "The Interrupters"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "30fc734dba658c60",
+   "url": "https://www.imdb.com/fr/name/nm0035626/mediaviewer/rm1476802304",
+   "title_original": "Billie Joe Armstrong",
+   "source": "IMDb",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-21T06:08:59+00:00",
+   "title_ja": "Billie Joe ArmstrongのIMDbページ情報",
+   "summary_ja": "Green DayのフロントマンであるBillie Joe Armstrongに関する映画や音楽などのデータベース情報が掲載されています。",
+   "category": "その他",
+   "band": "Green Day",
+   "artists": [
+    "Billie Joe Armstrong"
+   ],
+   "japan": false,
+   "importance": 1,
+   "detail_tries": 1
+  },
   {
    "id": "c52f6824b7b15d48",
    "url": "https://www.thatericalper.com/2026/12/20/epiphone-launches-limited-edition-billie-joe-armstrong-les-paul-junior-in-radiant-red",
@@ -6857,131 +6928,6 @@
    "band": "Weezer",
    "artists": [
     "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "b66c0cc2d458edf1",
-   "url": "https://www.clashmusic.com/live/live-report-my-chemical-romances-halloween-show-at-the-hollywood-bowl",
-   "title_original": "Live Report: My Chemical Romance’s Halloween Show At The Hollywood Bowl",
-   "source": "Clash Magazine",
-   "image": "https://www.clashmusic.com/wp-content/uploads/2026/11/MCR_BOWL_NIGHTFIVE-DEFLORIO-PRESS-6-scaled.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T11:54:22+00:00",
-   "title_ja": "My Chemical Romanceがハリウッド・ボウルで開催したハロウィン公演",
-   "summary_ja": "My Chemical Romanceがハリウッド・ボウルで行ったハロウィンライブの模様をレポート。特別な演出や会場の熱気が伝わるステージ内容となっている。",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "d5dcea2325251627",
-   "url": "https://musically.com/2026/11/06/my-chemical-romance-tops-billboard-charts-with-20th-anniversary-reissue",
-   "title_original": "My Chemical Romance tops Billboard charts with 20th anniversary reissue",
-   "source": "Music Ally",
-   "image": "https://musically.com/wp-content/uploads/2026/11/news-stories-images-4x3-10.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T11:12:50+00:00",
-   "title_ja": "My Chemical Romanceの20周年再発盤がビルボードチャート首位を獲得",
-   "summary_ja": "My Chemical Romanceがリリースした作品の20周年記念再発盤が、ビルボードチャートで首位を獲得した。アニバーサリー作品として大きな注目を集め、長年のファンだけでなく新たな層からも高い支持を得ている。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "3a85ee81167b01c2",
-   "url": "https://routenote.com/radar/graspop-metal-meeting-2027-lineup-blink-182-evanescence-faith-no-more-and-more",
-   "title_original": "Graspop Metal Meeting 2027 Lineup: blink-182, Evanescence, Faith No More and More",
-   "source": "RouteNote",
-   "image": "https://routenote.com/radar/wp-content/uploads/2026/11/routenote_Graspop_Metal_-v_8.2_325a9d02-dcc6-4870-9f46-a4506087a027_0.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T10:12:49+00:00",
-   "title_ja": "Graspop Metal Meeting 2027にblink-182ら出演決定",
-   "summary_ja": "大型フェス「Graspop Metal Meeting 2027」のラインナップが発表された。blink-182をはじめ、EvanescenceやFaith No Moreといった注目のアーティストたちが名を連ねている。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "blink-182",
-    "Evanescence",
-    "Faith No More"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "88f8ed0fe51ef55d",
-   "url": "https://www.cdjournal.com/main/news/the-interrupters/130948",
-   "title_original": "ジ・インタラプターズ、新作アルバム『BATTLE SCARS』のリリースを発表",
-   "source": "CDJournal.com",
-   "image": "https://www.cdjournal.com/image/jacket/large/Z3/Z348014079.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-06T07:15:00+00:00",
-   "title_ja": "The Interruptersが新作アルバム『BATTLE SCARS』のリリースを発表",
-   "summary_ja": "スカパンク・バンドのThe Interruptersが、新作アルバム『BATTLE SCARS』のアナウンスを行いました。待望の新作リリースに向けて今後の続報に注目が集まります。",
-   "category": "新曲・新作",
-   "band": "The Interrupters",
-   "artists": [
-    "The Interrupters"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "652ddb9747e1d0ac",
-   "url": "https://nme-jp.com/news/174092",
-   "title_original": "ジ・インタラプターズ、新作のリリースを発表＆新曲“Back From The Dead”がビデオと共に公開",
-   "source": "NME Japan",
-   "image": "https://nme-jp.com/nmesite/wp-content/uploads/2026/10/TheInterrupters_JimmyFontaine_9_26_260260-1_HiRes-1-1.jpg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-06T07:00:40+00:00",
-   "title_ja": "The Interruptersが新作発表、新曲「Back From The Dead」MVも解禁",
-   "summary_ja": "The Interruptersが、新作のリリースを発表すると同時に新曲「Back From The Dead」のミュージックビデオを解禁しました。新作への期待が高まる発表となっています。",
-   "category": "新曲・新作",
-   "band": "The Interrupters",
-   "artists": [
-    "The Interrupters"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "57b9bf6041f105df",
-   "url": "https://lambgoat.com/news/55745/fall-out-boy-the-offspring-good-charlotte-and-the-story-so-far-tour-rumored",
-   "title_original": "FALL OUT BOY, THE OFFSPRING, GOOD CHARLOTTE, and THE STORY SO FAR tour rumored",
-   "source": "Lambgoat",
-   "image": "https://lambgoat.com/cdn/2026/fall-out-boy-26-20261006101417.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T05:44:00+00:00",
-   "title_ja": "Fall Out Boy、The Offspring、Good Charlotte等の合同ツアーの噂が浮上",
-   "summary_ja": "Fall Out Boy、The Offspring、Good Charlotte、The Story So Farによるツアーの噂が報じられています。公式な詳細は明らかになっていませんが、注目を集めています。",
-   "category": "ライブ・ツアー",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy",
-    "The Offspring",
-    "Good Charlotte",
-    "The Story So Far"
    ],
    "japan": false,
    "importance": 3,
