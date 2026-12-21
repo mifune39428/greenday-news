@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T06:22:39.474009+09:00",
+ "updated_at": "2026-12-21T14:04:26.552097+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -226,7 +226,6 @@
   "iHeart",
   "idobi",
   "mxdwn Music",
-  "niagara-gazette.com",
   "stephanelarue.com",
   "upi",
   "www.madridcitytourism.com",
@@ -237,8 +236,8 @@
   "매일경제",
   "조선일보"
  ],
- "count": 328,
- "detail_count": 234,
+ "count": 325,
+ "detail_count": 232,
  "digest": {
   "headline": "Green Dayの限定ギターや映画配信など、パンクシーンの最新ニュース",
   "points": [
@@ -6987,66 +6986,6 @@
    "japan": false,
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "a56c17d45385e3ca",
-   "url": "https://www.noise11.com/news/the-interrupters-battle-scars-20261106",
-   "title_original": "The Interrupters Announce Fifth Album Battle Scars, Share Back From The Dead Video",
-   "source": "Noise11",
-   "image": "https://i0.wp.com/www.noise11.com/wp/wp-content/uploads/2026/11/The-Interceptors-photo-by-Jimmy-Fontaine.jpg?fit=147%2C220&ssl=1",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T04:25:06+00:00",
-   "title_ja": "The Interrupters、5作目の新作と新曲MVを発表",
-   "summary_ja": "The Interruptersが通算5枚目となるニューアルバム『Battle Scars』を発表した。あわせて、収録曲「Back From The Dead」のミュージックビデオも公開されている。",
-   "category": "新曲・新作",
-   "band": "The Interrupters",
-   "artists": [
-    "The Interrupters"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "afd71d3fe411f299",
-   "url": "https://www.kerrang.com/fall-out-boy-dropping-new-single-aces-monday-new-music-new-album-twilight-town-mall-patrick-stump-pete-wentz",
-   "title_original": "Fall Out Boy are dropping a new song, ACES, on Monday",
-   "source": "Kerrang!",
-   "image": "https://transforms.kerrang.com/production/images/Fall-Out-Boy-2023-promo-1.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1679658953&s=cecc7ffd16f55e03d531588c36919f2f",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T00:00:00+00:00",
-   "title_ja": "Fall Out Boy、新曲「ACES」を月曜日にリリースへ",
-   "summary_ja": "Fall Out Boyが新曲「ACES」を月曜日にリリースすると発表した。直近の動向とあわせて、ファン待望の新音源解禁となる。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "aa6a95b5d75773fb",
-   "url": "https://www.niagara-gazette.com/news/how-my-chemical-romances-the-black-parade-hit-no-1-in-the-us-20-years/article_3c3d3d93-13b0-4c84-ac9b-adf16f7b4dc8.html",
-   "title_original": "How My Chemical Romance's 'The Black Parade' hit No. 1 in the US, 20 years later",
-   "source": "niagara-gazette.com",
-   "image": "https://bloximages.chicago2.vip.townnews.com/niagara-gazette.com/content/tncms/assets/v3/editorial/5/fd/5fd915da-215e-4a0b-a0c8-33065e145b07/6aea8f7ade079.image.jpg?crop=1024%2C538%2C0%2C72",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-05T23:00:00+00:00",
-   "title_ja": "My Chemical Romance『The Black Parade』が20年越しに全米1位を獲得した経緯",
-   "summary_ja": "My Chemical Romanceのアルバム『The Black Parade』が、リリースから20年を経て全米チャートで1位を獲得した背景について解説しています。長年愛される名盤が再び首位に立った要因を取り上げています。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
