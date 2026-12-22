@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T22:48:30.921310+09:00",
+ "updated_at": "2026-12-23T07:54:47.999331+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -128,7 +128,6 @@
   "NewsBreak: Local News & Alerts",
   "Newswav",
   "Noise11",
-  "On Tap Sports Net",
   "PUNKLOID",
   "Parade Magazine",
   "Paul Tan's Automotive News",
@@ -229,21 +228,20 @@
   "매일경제",
   "조선일보"
  ],
- "count": 312,
- "detail_count": 225,
+ "count": 309,
+ "detail_count": 223,
  "digest": {
-  "headline": "Green DayやMCRなどの最新情報を総まとめ",
+  "headline": "Green Day関連製品やMCRの共演など新着ニュース",
   "points": [
    {
-    "text": "Green DayのBillie Joe Armstrong関連では、限定キャビネットやシグネチャーモデルのギターが発表されたほか、過去のライブ映像も公開された。",
+    "text": "Green DayのBillie Joe Armstrongに関連し、Marshallの限定シグネチャーキャビネットやEpiphoneの限定レスポール・ジュニアが発売された。",
     "ids": [
      "46c7b56ec04b7fb9",
-     "c52f6824b7b15d48",
-     "063196fb3397dca1"
+     "c52f6824b7b15d48"
     ]
    },
    {
-    "text": "My Chemical RomanceのFrank Ieroが、年末の大型テレビ特別番組におけるThe Smashing Pumpkinsのパフォーマンスに参加することが決定した。",
+    "text": "My Chemical RomanceのFrank Ieroが、年末の大型テレビ特別番組におけるThe Smashing Pumpkinsのパフォーマンスに特別出演することが決定した。",
     "ids": [
      "fd8dd8025724b8ab",
      "2fc0796ef4534b48",
@@ -251,25 +249,29 @@
     ]
    },
    {
-    "text": "The Interruptersが新曲と共に新作アルバムのリリースを発表し、Sum 41のDeryck Whibleyは代表曲の新しいMVを公開した。",
+    "text": "The Interruptersが新曲「Harboring Vengeance」と共に新作アルバムのリリースを発表した。",
     "ids": [
-     "003fa9fb37283dfc",
+     "003fa9fb37283dfc"
+    ]
+   },
+   {
+    "text": "Sum 41のDeryck Whibleyが、代表曲「Fat Lip」を新たにアレンジしたバージョンのミュージックビデオを公開した。",
+    "ids": [
      "b1258e9639f02d18"
     ]
    },
    {
-    "text": "The Offspringが1月29日にアルバム『Stone Pony』をリリースすることを発表し、Dropkick Murphysは2027年のバルセロナ公演を発表した。",
+    "text": "The Offspringがアルバム『Stone Pony』を1月29日にリリースすることを発表した。",
     "ids": [
-     "050dc99f3510deac",
-     "c8eab28812864944"
+     "050dc99f3510deac"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-19T22:49:00.342871+09:00",
-  "generated_at": "2026-12-22T22:49:01.921276+09:00",
-  "article_count": 11,
-  "sig": "d8d9c9867717"
+  "from": "2026-12-20T07:54:53.610732+09:00",
+  "generated_at": "2026-12-23T07:54:55.070479+09:00",
+  "article_count": 10,
+  "sig": "73c1b3723816"
  },
  "items": [
   {
@@ -6650,66 +6652,6 @@
    "japan": false,
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "db8fa3d6b36401af",
-   "url": "https://www.mensjournal.com/news/my-chemical-romance-dominates-3-additional-billboard-charts-at-no-1-with-reissue-of-seminal-2006-album",
-   "title_original": "My Chemical Romance Dominates 3 Additional Billboard Charts at No. 1 With Reissue of Seminal 2006 Album",
-   "source": "Men's Journal",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-07T20:57:38+00:00",
-   "title_ja": "My Chemical Romance、2006年の名盤再発で米ビルボード3部門を制覇",
-   "summary_ja": "My Chemical Romanceが2006年に発表した代表的アルバムの再発盤が、米ビルボードの追加3部門チャートで1位を獲得した。リリースから年月が経った現在も根強い人気を示している。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "a89deda881eb5cf5",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/chemical-romance-dominates-3-additional-205738262.html",
-   "title_original": "My Chemical Romance Dominates 3 Additional Billboard Charts at No. 1 With 'The Black Parade' Reissue",
-   "source": "Yahoo",
-   "image": "https://s.yimg.com/lo/mysterio/api/105be9144ceb31471eee8d3cf8c83f48d24ec33ba60f87d47e592d514cd80749/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmen_s_journal_718%2F59fd7b599be342d6d4a78dfe3a8f54e5.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-07T20:57:38+00:00",
-   "title_ja": "MCRの『The Black Parade』リイシュー盤が3つのチャートで首位",
-   "summary_ja": "My Chemical Romanceの『The Black Parade』リイシュー盤が、Billboardの3つの追加チャートで1位を獲得した。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "a9a4a600936724e5",
-   "url": "https://ontapsportsnet.com/pop-culture/fall-out-boy-rumored-for-stadium-tour-ahead-of-single-release",
-   "title_original": "Fall Out Boy Rumored for Stadium Tour Ahead of Single Release",
-   "source": "On Tap Sports Net",
-   "image": "https://ontapsportsnet.com/wp-content/uploads/2026/11/2018-09-26T093618Z_509737511_MT1USATODAY11318778_RTRMADP_3_BASSIST-PETE-WENTZ-RIGHT-AND-VOCALIST-RHYTHM-GUITARIST-scaled-e1794031034227.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-07T18:43:16+00:00",
-   "title_ja": "Fall Out Boyに新曲リリースとスタジアムツアーの噂が浮上",
-   "summary_ja": "Fall Out Boyが新シングルをリリースし、それに続いてスタジアムツアーを開催するという噂が流れている。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
