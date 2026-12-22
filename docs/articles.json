@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T23:49:46.505972+09:00",
+ "updated_at": "2026-12-22T09:19:12.149368+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -96,7 +96,6 @@
   "Jambands.com",
   "K104.7",
   "KRFO-AM",
-  "KSNV",
   "KarloBag.eu",
   "Kerrang!",
   "LAist",
@@ -106,7 +105,6 @@
   "Loud Hailer Magazine",
   "Louder",
   "Loudwire",
-  "Luminate",
   "MELODIC Magazine",
   "MLB.com",
   "MUSIC SCENE MEDIA",
@@ -190,7 +188,6 @@
   "The Prospector – Assayer of Student Opinion.",
   "The Rock Revival",
   "The Scotsman",
-  "The State Times",
   "The Straits Times",
   "Tuko News",
   "UK Festival Guides",
@@ -233,47 +230,95 @@
   "매일경제",
   "조선일보"
  ],
- "count": 323,
- "detail_count": 230,
+ "count": 313,
+ "detail_count": 225,
  "digest": {
-  "headline": "Green Day関連の新機材や映像など最新ニュースが続々",
+  "headline": "Green Dayのシグネチャー機材やライブ映像など最新情報が続々",
   "points": [
    {
-    "text": "Green DayのBillie Joe Armstrongモデルの限定レスポール・ジュニアがEpiphoneから発売されたほか、Marshallからも限定シグネチャーキャビネットが発表された。",
+    "text": "Green DayのBillie Joe Armstrong関連で、限定シグネチャーキャビネットやEpiphoneの限定レスポール・ジュニアが発売されたほか、Rock in Rio 2022のライブ映像が公開された。",
     "ids": [
      "46c7b56ec04b7fb9",
-     "c52f6824b7b15d48"
+     "c52f6824b7b15d48",
+     "063196fb3397dca1"
     ]
    },
    {
-    "text": "Green Dayの2022年Rock in Rioライブ映像の公開や、関連コメディ映画Nimrodsの配信がスタートした。",
+    "text": "Sum 41のDeryck Whibleyが、バンドの代表曲である「Fat Lip」を新たにアレンジした音源とミュージックビデオを公開した。",
     "ids": [
-     "063196fb3397dca1",
-     "fa4a521b9a228739"
+     "b1258e9639f02d18",
+     "069f5b1fa6e8b204"
     ]
    },
    {
-    "text": "The Interruptersが新曲と共に新作のリリースを発表し、The Offspringもアルバムを1月29日にリリース予定であると分かった。",
+    "text": "The Interruptersが新曲「Harboring Vengeance」と共に新たなアルバムのリリースを発表した。",
     "ids": [
-     "003fa9fb37283dfc",
+     "003fa9fb37283dfc"
+    ]
+   },
+   {
+    "text": "The Offspringが1月29日にアルバム『Stone Pony』をリリースすることを発表した。",
+    "ids": [
      "050dc99f3510deac"
     ]
    },
    {
-    "text": "Sum 41のDeryck Whibleyによる代表曲の新アレンジ音源公開や、Bad Religionの新作に向けた15曲の準備が明らかになった。",
+    "text": "My Chemical RomanceのFrank IeroがThe Smashing Pumpkinsの年越しライブに参加することが決定した。",
     "ids": [
-     "069f5b1fa6e8b204",
-     "9d39d01653587548"
+     "2fc0796ef4534b48"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-18T23:50:04.181655+09:00",
-  "generated_at": "2026-12-21T23:50:05.854938+09:00",
-  "article_count": 14,
-  "sig": "7cea9d84c2e4"
+  "from": "2026-12-19T09:19:29.103532+09:00",
+  "generated_at": "2026-12-22T09:19:31.155902+09:00",
+  "article_count": 10,
+  "sig": "0ea339f211d8"
  },
  "items": [
+  {
+   "id": "2fc0796ef4534b48",
+   "url": "https://music.mxdwn.com/2026/12/21/news/the-smashing-pumpkins-to-be-joined-by-my-chemical-romances-frank-iero-for-dick-clarks-new-years-rockin-eve-performance",
+   "title_original": "The Smashing Pumpkins To Be Joined By My Chemical Romance’s Frank Iero For Dick Clark’s New Year’s Ro...",
+   "source": "mxdwn Music",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-21T21:36:02+00:00",
+   "title_ja": "The Smashing Pumpkinsの年越しライブにFrank Ieroが参加",
+   "summary_ja": "The Smashing Pumpkinsが、年末のカウントダウン特番のパフォーマンスでMy Chemical RomanceのギタリストであるFrank Ieroを迎えることが決定した。",
+   "category": "ライブ・ツアー",
+   "band": "My Chemical Romance",
+   "artists": [
+    "The Smashing Pumpkins",
+    "Frank Iero",
+    "My Chemical Romance"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "b1258e9639f02d18",
+   "url": "https://newnoisemagazine.com/news-deryck-whibley-releases-video-for-reimagined-version-of-sum-41s-fat-lip",
+   "title_original": "News: Deryck Whibley Releases Video for Reimagined Version of Sum 41’s ‘Fat Lip’",
+   "source": "New Noise Magazine",
+   "image": "https://newnoisemagazine.com/wp-content/uploads/2026/11/deryck-whibley-sum-41-solo-header-2026-travis-shinn.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-21T15:50:45+00:00",
+   "title_ja": "Sum 41のデリック・ウィブリー、名曲の映像公開",
+   "summary_ja": "Sum 41のDeryck Whibleyが、バンドの代表曲である「Fat Lip」を新たにアレンジしたバージョンのミュージックビデオを公開した。",
+   "category": "新曲・新作",
+   "band": "Sum 41",
+   "artists": [
+    "Deryck Whibley",
+    "Sum 41"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "46c7b56ec04b7fb9",
    "url": "https://wrat.com/2026/12/21/marshall-unveils-limited-edition-baby-blue-cabinet-to-complete-billie-joe-armstrong-signature-stack",
@@ -312,7 +357,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "003fa9fb37283dfc",
@@ -352,7 +397,7 @@
    ],
    "japan": false,
    "importance": 1,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "c52f6824b7b15d48",
@@ -6688,250 +6733,6 @@
    "japan": false,
    "importance": 4,
    "has_detail": true
-  },
-  {
-   "id": "8ed1cd522c7b0454",
-   "url": "https://bluntmag.com.au/music/the-interrupters-battle-scars-back-from-the-dead",
-   "title_original": "The Interrupters Announce ‘Battle Scars’ As Aimee Opens Up About Sobriety",
-   "source": "Blunt Magazine",
-   "image": "https://images-1.bluntmag.com.au/cdn-cgi/image/f=auto,quality=80,fit=scale-down/https://images-1.bluntmag.com.au/uploads/2026/11/Untitled-design-34-51176cb9003f9cb274f993929ae8e1b9.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T23:25:28+00:00",
-   "title_ja": "The Interruptersが新曲発表とエイミーの禁酒について語る",
-   "summary_ja": "The Interruptersが新曲「Battle Scars」を発表するとともに、ボーカルのエイミーが自身の禁酒生活の経験について率直に語った。苦難を乗り越えて制作された背景が明かされている。",
-   "category": "メンバー・発言",
-   "band": "その他",
-   "artists": [
-    "The Interrupters"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "9e192b6fa0d5914c",
-   "url": "https://recklesspress.com/news/blink-182s-take-off-your-pants-and-jacket-reaches-highest-uk-rock-metal-chart-position-in-25-years",
-   "title_original": "blink-182’s ‘Take Off Your Pants and Jacket’ Reaches Highest UK Rock & Metal Chart Position in 25 Years",
-   "source": "Reckless Press",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T21:47:16+00:00",
-   "title_ja": "blink-182の過去作が全英ロックチャートで25年ぶりの高順位",
-   "summary_ja": "blink-182の名作『Take Off Your Pants and Jacket』が、全英ロック＆メタル・アルバムチャートにおいて過去25年間で最高位を記録した。",
-   "category": "チャート・受賞",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "429b817bd0fe8978",
-   "url": "https://luminatedata.com/blog/the-black-parade-sweeps-physical-earning-my-chemical-romance-its-first-billboard-200-no-1",
-   "title_original": "'The Black Parade' Sweeps Physical, Earning My Chemical Romance Its First Billboard 200 No. 1",
-   "source": "Luminate",
-   "image": "https://luminatedata.com/wp-content/uploads/2026/09/Luminate-Vinyl-Blog-Hero.png.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T20:49:40+00:00",
-   "title_ja": "MCRの『The Black Parade』がフィジカル売上で初の全米1位",
-   "summary_ja": "My Chemical Romanceの『The Black Parade』がフィジカル盤の売上を大きく伸ばし、バンドにとって初となるビルボード200の首位を獲得した。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "7aadb905bfbe3ad2",
-   "url": "https://www.billboard.com/music/features/weezer-hilary-duff-billboard-live-music-summit-2026-1236375529",
-   "title_original": "Weezer, Hilary Duff and More Set for Billboard Live Music Summit 2026: WHAT TO EXPECT",
-   "source": "Billboard",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T20:47:17+00:00",
-   "title_ja": "Weezerらがビルボード・ライブ・ミュージック・サミット2026に出演決定",
-   "summary_ja": "2026年に開催されるビルボード・ライブ・ミュージック・サミットに、WeezerやHilary Duffらの出演が決定した。イベントの見どころや詳細が伝えられている。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer",
-    "Hilary Duff"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "6ae70a9594350054",
-   "url": "https://theneedledrop.com/news/fall-out-boy-announces-first-new-single-in-three-years-rumore2027-stadium-tour-with-the-offspring",
-   "title_original": "Fall Out Boy announce first new single in three years, rumored 2027 stadium tour with The Offspring",
-   "source": "The Needle Drop",
-   "image": "https://theneedledrop.com/content/images/size/w1200/2026/11/FOB_Press-Image-2023---credit-Pamela-Littky_1-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T20:10:48+00:00",
-   "title_ja": "Fall Out Boyが3年ぶりの新曲発表、ツアーの噂も",
-   "summary_ja": "Fall Out Boyが3年ぶりとなる新シングルを発表した。また、The Offspringとの共催による2027年のスタジアムツアー開催の噂も浮上しており、今後の動向に注目が集まっている。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy",
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "a20a966d51af3d44",
-   "url": "https://news3lv.com/news/local/the-offspring-to-ring-in-2027-with-new-years-eve-show-at-the-venetian-in-las-vegas",
-   "title_original": "The Offspring to ring in 2027 with New Year’s Eve show at The Venetian in Las Vegas",
-   "source": "KSNV",
-   "image": "https://news3lv.com/resources/media2/16x9/1200/1320/0x63/90/01200fee-8a49-460e-b77c-eae0b58adc59-Static_Digital_1200x800_TheOffspring_2026_Regional_VenetianLasVegas_1231.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T19:15:14+00:00",
-   "title_ja": "The Offspring、ラスベガスで大晦日のカウントダウンライブを開催決定",
-   "summary_ja": "The Offspringが、2027年の幕開けを祝してラスベガスのThe Venetianで大晦日の特別公演を行う。",
-   "category": "ライブ・ツアー",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "725c22f7b13cf905",
-   "url": "https://www.kerrang.com/is-there-a-fall-out-boy-announcement-coming-on-monday",
-   "title_original": "Is there a Fall Out Boy announcement coming on Monday?",
-   "source": "Kerrang!",
-   "image": "https://transforms.kerrang.com/production/images/Fall-Out-Boy-2023-promo-1.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1679658953&s=cecc7ffd16f55e03d531588c36919f2f",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T17:50:00+00:00",
-   "title_ja": "Fall Out Boyが月曜日に何らかの発表を行う可能性が浮上",
-   "summary_ja": "Kerrang!誌は、Fall Out Boyが月曜日に何らかの公式発表を行うのではないかという見方を報じている。現時点で発表の詳細は明らかにされていないが、ファンやメディアの間で注目が集まっている。",
-   "category": "その他",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "8e25c658b2b230b2",
-   "url": "https://chorus.fm/news/new-fall-out-boy-single-on-monday",
-   "title_original": "New Fall Out Boy Single on Monday",
-   "source": "chorus.fm",
-   "image": "https://chorus.fm/wp-content/uploads/2017/04/fall-out-boy-2.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T17:38:20+00:00",
-   "title_ja": "Fall Out Boyが月曜日に新シングルをリリースへ",
-   "summary_ja": "chorus.fmによると、Fall Out Boyが月曜日に新しいシングルを発表することが判明した。新曲のタイトルや詳しい内容は明かされていないものの、ファンの期待が高まっている。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "04df570e81335084",
-   "url": "https://riffmagazine.com/album-reviews/the-chin-chins-hellcat",
-   "title_original": "ALBUM REVIEW: The Green Day multiverse expands with The Chin Chins’ ‘Hellcat’",
-   "source": "RIFF Magazine",
-   "image": "https://riffmedia.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/11/06061155/Chin-Chins-Shane-Pase-e1793974397423.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T17:24:16+00:00",
-   "title_ja": "The Chin Chinsの新作『Hellcat』のアルバムレビューが掲載",
-   "summary_ja": "RIFF MagazineがThe Chin Chinsのニューアルバム『Hellcat』のレビューを掲載した。Green Dayに関連する音楽的な作品世界がさらに広がりを見せていると評されている。",
-   "category": "新曲・新作",
-   "band": "Green Day",
-   "artists": [
-    "Green Day",
-    "The Chin Chins"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "1f5a797a5317b03c",
-   "url": "https://thestatetimes.com/2026/11/06/dallas-cowboy-cheerleaders-sue-my-chemical-romance-over-concert-stunt",
-   "title_original": "Dallas Cowboy Cheerleaders Sue My Chemical Romance Over Concert Stunt",
-   "source": "The State Times",
-   "image": "https://thestatetimes.com/wp-content/uploads/2026/11/MCR.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T16:00:00+00:00",
-   "title_ja": "My Chemical Romanceがライブ演出を巡り訴訟を起こされる",
-   "summary_ja": "My Chemical Romanceが、コンサート内で行われたパフォーマンス演出を理由に、ダラス・カウボーイズのチアリーダー側から提訴されたことが海外メディアで報じられた。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance",
-    "Dallas Cowboy Cheerleaders"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "a95c3778604f1893",
-   "url": "https://chorus.fm/news/the-offspring-oi-to-the-world",
-   "title_original": "The Offspring – “Oi to the World!”",
-   "source": "chorus.fm",
-   "image": "https://chorus.fm/wp-content/uploads/2016/07/offspring.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T15:18:28+00:00",
-   "title_ja": "The Offspringがカバー曲「Oi to the World!」を公開",
-   "summary_ja": "The Offspringが「Oi to the World!」を新たに公開した。バンドの持ち味であるエネルギッシュなサウンドが存分に発揮されたナンバーとなっている。",
-   "category": "新曲・新作",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "6759fcef9b698efc",
-   "url": "https://www.billboard.com/p/weezer-billboard-cover-story-live-music-summit",
-   "title_original": "How Is Weezer ‘Killing It’ in Arenas, 30 Years In? (Hint: Gen Z Loves Them, Too)",
-   "source": "Billboard",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-06T15:04:15+00:00",
-   "title_ja": "デビュー30年のWeezerがアリーナで大成功を収める理由とは Z世代の支持も獲得",
-   "summary_ja": "デビューから30年が経過した現在も、Weezerがアリーナ規模の会場で成功を収め続けている背景を解説する記事。往年のファンだけでなくZ世代を中心とした若い世代からも絶大な支持を獲得しており、大規模なツアーで大きな存在感を示している。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
   }
  ]
 }
