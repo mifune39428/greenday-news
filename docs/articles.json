@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T09:19:12.149368+09:00",
+ "updated_at": "2026-12-22T22:48:30.921310+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -220,7 +220,6 @@
   "idobi",
   "mxdwn Music",
   "stephanelarue.com",
-  "upi",
   "www.madridcitytourism.com",
   "www.wecb.fm",
   "山陽新聞",
@@ -230,13 +229,13 @@
   "매일경제",
   "조선일보"
  ],
- "count": 313,
+ "count": 312,
  "detail_count": 225,
  "digest": {
-  "headline": "Green Dayのシグネチャー機材やライブ映像など最新情報が続々",
+  "headline": "Green DayやMCRなどの最新情報を総まとめ",
   "points": [
    {
-    "text": "Green DayのBillie Joe Armstrong関連で、限定シグネチャーキャビネットやEpiphoneの限定レスポール・ジュニアが発売されたほか、Rock in Rio 2022のライブ映像が公開された。",
+    "text": "Green DayのBillie Joe Armstrong関連では、限定キャビネットやシグネチャーモデルのギターが発表されたほか、過去のライブ映像も公開された。",
     "ids": [
      "46c7b56ec04b7fb9",
      "c52f6824b7b15d48",
@@ -244,44 +243,62 @@
     ]
    },
    {
-    "text": "Sum 41のDeryck Whibleyが、バンドの代表曲である「Fat Lip」を新たにアレンジした音源とミュージックビデオを公開した。",
+    "text": "My Chemical RomanceのFrank Ieroが、年末の大型テレビ特別番組におけるThe Smashing Pumpkinsのパフォーマンスに参加することが決定した。",
     "ids": [
-     "b1258e9639f02d18",
-     "069f5b1fa6e8b204"
+     "fd8dd8025724b8ab",
+     "2fc0796ef4534b48",
+     "1d194921123e7114"
     ]
    },
    {
-    "text": "The Interruptersが新曲「Harboring Vengeance」と共に新たなアルバムのリリースを発表した。",
+    "text": "The Interruptersが新曲と共に新作アルバムのリリースを発表し、Sum 41のDeryck Whibleyは代表曲の新しいMVを公開した。",
     "ids": [
-     "003fa9fb37283dfc"
+     "003fa9fb37283dfc",
+     "b1258e9639f02d18"
     ]
    },
    {
-    "text": "The Offspringが1月29日にアルバム『Stone Pony』をリリースすることを発表した。",
+    "text": "The Offspringが1月29日にアルバム『Stone Pony』をリリースすることを発表し、Dropkick Murphysは2027年のバルセロナ公演を発表した。",
     "ids": [
-     "050dc99f3510deac"
-    ]
-   },
-   {
-    "text": "My Chemical RomanceのFrank IeroがThe Smashing Pumpkinsの年越しライブに参加することが決定した。",
-    "ids": [
-     "2fc0796ef4534b48"
+     "050dc99f3510deac",
+     "c8eab28812864944"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-19T09:19:29.103532+09:00",
-  "generated_at": "2026-12-22T09:19:31.155902+09:00",
-  "article_count": 10,
-  "sig": "0ea339f211d8"
+  "from": "2026-12-19T22:49:00.342871+09:00",
+  "generated_at": "2026-12-22T22:49:01.921276+09:00",
+  "article_count": 11,
+  "sig": "d8d9c9867717"
  },
  "items": [
+  {
+   "id": "fd8dd8025724b8ab",
+   "url": "https://www.antimusic.com/news/26/r1222my_chemical_romances_frank_iero_to_join_the_smashing_pumpkins_for_dick_clarks_new_years_rockin_eve_performance.shtml",
+   "title_original": "My Chemical Romance's Frank Iero To Join The Smashing Pumpkins For Dick Clark's New Year's Rockin' Eve Performance",
+   "source": "antiMusic",
+   "image": "https://www.antimusic.com/news/photos/26/12/22/smashing-pumpkins.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-22T03:39:57+00:00",
+   "title_ja": "My Chemical RomanceのFrank Ieroが特別出演へ",
+   "summary_ja": "My Chemical RomanceのFrank Ieroが、年末の大型テレビ特別番組「Dick Clark's New Year's Rockin' Eve」でのThe Smashing Pumpkinsのパフォーマンスに参加することが決定した。",
+   "category": "メンバー・発言",
+   "band": "My Chemical Romance",
+   "artists": [
+    "Frank Iero",
+    "The Smashing Pumpkins"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "2fc0796ef4534b48",
    "url": "https://music.mxdwn.com/2026/12/21/news/the-smashing-pumpkins-to-be-joined-by-my-chemical-romances-frank-iero-for-dick-clarks-new-years-rockin-eve-performance",
    "title_original": "The Smashing Pumpkins To Be Joined By My Chemical Romance’s Frank Iero For Dick Clark’s New Year’s Ro...",
    "source": "mxdwn Music",
-   "image": "",
+   "image": "https://music-b26f.kxcdn.com/wp-content/uploads/2022/09/Smashing_Pumpkins_AKF_08012018_8-e1533588884452.jpg",
    "lang": "en",
    "region": "global",
    "published": "2026-12-21T21:36:02+00:00",
@@ -296,7 +313,28 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
+  },
+  {
+   "id": "1d194921123e7114",
+   "url": "https://www.theprp.com/2026/12/21/news/the-smashing-pumpkins-enlist-my-chemical-romances-frank-iero-for-dick-clarks-new-years-rockin-eve-performance",
+   "title_original": "The Smashing Pumpkins Enlist My Chemical Romance's Frank Iero For 'Dick Clark's New Year's Rockin' Eve' Performance",
+   "source": "The PRP",
+   "image": "https://www.theprp.com/app/uploads/2026/06/thesmashingpumpkinslarge-1200x675.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-21T18:58:24+00:00",
+   "title_ja": "Frank IeroがSmashing Pumpkinsと共演へ",
+   "summary_ja": "The Smashing Pumpkinsの年末テレビ特番のパフォーマンスに、My Chemical RomanceのFrank Ieroが参加することが発表された。スペシャルな編成でのステージ披露が予定されている。",
+   "category": "ライブ・ツアー",
+   "band": "My Chemical Romance",
+   "artists": [
+    "Frank Iero",
+    "The Smashing Pumpkins"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "b1258e9639f02d18",
@@ -6671,67 +6709,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "c78e58d9e62ebf78",
-   "url": "https://www.upi.com/Entertainment_News/Music/2026/11/07/chemical-romance-black-parade-album-chart/9251794053900",
-   "title_original": "My Chemical Romance's 'The Black Parade' tops U.S. album chart",
-   "source": "upi",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-07T12:38:52+00:00",
-   "title_ja": "My Chemical Romanceの名盤が全米アルバムチャート首位",
-   "summary_ja": "My Chemical Romanceの代表作『The Black Parade』が、米国のアルバムチャートで1位を獲得しました。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "269aacde59ac837a",
-   "url": "https://ramzine.co.uk/news/the-interrupters-announce-battle-scars-with-travis-barker",
-   "title_original": "The Interrupters Announce Battle Scars With Travis Barker",
-   "source": "RAMzine",
-   "image": "https://ramzine.co.uk/wp-content/uploads/2026/11/image001.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-07T10:48:32+00:00",
-   "title_ja": "The InterruptersがTravis Barkerを迎えた新曲を発表",
-   "summary_ja": "The Interruptersが、Blink-182のTravis Barkerをフィーチャーした新曲「Battle Scars」をリリースすることを発表した。注目コラボの実現により、ファンの間で大きな期待を集めている。",
-   "category": "新曲・新作",
-   "band": "その他",
-   "artists": [
-    "The Interrupters",
-    "Travis Barker"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "13fc70a4789e8d2b",
-   "url": "https://hoodline.com/2026/11/the-offspring-to-blast-into-2027-with-new-year-s-eve-show-at-the-venetian",
-   "title_original": "The Offspring to Blast Into 2027 With New Year's Eve Show at The Venetian",
-   "source": "Hoodline",
-   "image": "https://img.hoodline.com/2026/11/the-offspring-to-blast-into-2027-with-new-year-s-eve-show-at-the-venetian.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-07T01:05:59+00:00",
-   "title_ja": "The Offspring、大晦日にベネチアンで年越しライブを開催",
-   "summary_ja": "The Offspringが、2027年の幕開けに向けてザ・ベネチアンで特別なニューイヤーズ・イブ・コンサートを開催することを発表した。年末の大きなステージでどのようなパフォーマンスを見せるのか注目が集まっている。",
-   "category": "ライブ・ツアー",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 4,
    "has_detail": true
   }
  ]
