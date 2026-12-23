@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T07:54:47.999331+09:00",
+ "updated_at": "2026-12-23T14:42:19.886357+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -191,6 +191,7 @@
   "Tuko News",
   "UK Festival Guides",
   "Ubisoft",
+  "Ultimate Guitar",
   "V13 Media",
   "VICE",
   "Variety India",
@@ -228,20 +229,33 @@
   "매일경제",
   "조선일보"
  ],
- "count": 309,
- "detail_count": 223,
+ "count": 313,
+ "detail_count": 226,
  "digest": {
-  "headline": "Green Day関連製品やMCRの共演など新着ニュース",
+  "headline": "Green Dayのシグネチャー機材登場や各バンドの新曲・ライブ情報が続々",
   "points": [
    {
-    "text": "Green DayのBillie Joe Armstrongに関連し、Marshallの限定シグネチャーキャビネットやEpiphoneの限定レスポール・ジュニアが発売された。",
+    "text": "Green DayのBillie Joe Armstrongに関連し、Marshallの限定シグネチャーキャビネットとEpiphoneの限定レスポール・ジュニアが発表された。",
     "ids": [
      "46c7b56ec04b7fb9",
      "c52f6824b7b15d48"
     ]
    },
    {
-    "text": "My Chemical RomanceのFrank Ieroが、年末の大型テレビ特別番組におけるThe Smashing Pumpkinsのパフォーマンスに特別出演することが決定した。",
+    "text": "Fall Out Boyが新曲「ACES」を発表し、その楽曲の持つ魅力や反逆精神に満ちたアンセムとしての側面が注目を集めている。",
+    "ids": [
+     "01e315f6a09b2311"
+    ]
+   },
+   {
+    "text": "Sum 41のDeryck WhibleyがBruce Springsteenからのインスピレーションを受けて代表曲Fat Lipを新たに再解釈し、MVを公開した。",
+    "ids": [
+     "55357f4488daca40",
+     "b1258e9639f02d18"
+    ]
+   },
+   {
+    "text": "My Chemical RomanceのFrank Ieroが、年末の大型テレビ特別番組でのThe Smashing Pumpkinsのパフォーマンスに参加することが決定した。",
     "ids": [
      "fd8dd8025724b8ab",
      "2fc0796ef4534b48",
@@ -249,31 +263,103 @@
     ]
    },
    {
-    "text": "The Interruptersが新曲「Harboring Vengeance」と共に新作アルバムのリリースを発表した。",
+    "text": "The Offspringがアルバム『Stone Pony』を1月29日にリリースすることを発表し、The Interruptersも新曲と共に新作を発表した。",
     "ids": [
+     "050dc99f3510deac",
      "003fa9fb37283dfc"
-    ]
-   },
-   {
-    "text": "Sum 41のDeryck Whibleyが、代表曲「Fat Lip」を新たにアレンジしたバージョンのミュージックビデオを公開した。",
-    "ids": [
-     "b1258e9639f02d18"
-    ]
-   },
-   {
-    "text": "The Offspringがアルバム『Stone Pony』を1月29日にリリースすることを発表した。",
-    "ids": [
-     "050dc99f3510deac"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-20T07:54:53.610732+09:00",
-  "generated_at": "2026-12-23T07:54:55.070479+09:00",
-  "article_count": 10,
-  "sig": "73c1b3723816"
+  "from": "2026-12-20T14:42:31.945879+09:00",
+  "generated_at": "2026-12-23T14:42:33.637387+09:00",
+  "article_count": 15,
+  "sig": "87089cbc6d0f"
  },
  "items": [
+  {
+   "id": "01e315f6a09b2311",
+   "url": "https://atwoodmagazine.com/foba-fall-out-boy-aces-song-review",
+   "title_original": "“You’re Wild Like Me”: Fall Out Boy Bet on the Unknown in “ACES,” an Exhilarating, Defiant Anthem",
+   "source": "Atwood Magazine",
+   "image": "https://atwoodmagazine.com/wp-content/uploads/2026/12/Fall-Out-Boy-by-Pamela-Littky.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-23T01:15:28+00:00",
+   "title_ja": "Fall Out Boyの新曲「ACES」が持つ魅力に迫る",
+   "summary_ja": "Fall Out Boyが放った新曲「ACES」について、未知の領域に挑むようなスリルと反逆精神に満ちたアンセムとしてその楽曲の魅力を紐解いている。",
+   "category": "新曲・新作",
+   "band": "Fall Out Boy",
+   "artists": [
+    "Fall Out Boy"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "272da3db73d6abe4",
+   "url": "https://www.ultimate-guitar.com/articles/features/this-was-the-toughest-and-scariest-early-hardcore-band-bad-religions-brett-gurewitz-says-everyone-was-afraid-190120",
+   "title_original": "This Was the 'Toughest' and 'Scariest' Early Hardcore Band, Bad Religion's Brett Gurewitz Says: 'Everyone Was Afraid'",
+   "source": "Ultimate Guitar",
+   "image": "https://www.ultimate-guitar.com/static/article/news/0/190120_0_wide_ver1797957147.jpg@1200",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-22T16:32:27+00:00",
+   "title_ja": "Bad ReligionのBrett Gurewitzが語る初期ハードコア",
+   "summary_ja": "Bad ReligionのBrett Gurewitzが、当時最もタフで恐れられていた初期のハードコアバンドについて言及している。誰もが恐れをなしたそのバンドの存在を振り返る。",
+   "category": "メンバー・発言",
+   "band": "Bad Religion",
+   "artists": [
+    "Bad Religion",
+    "Brett Gurewitz"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "dc7bd15e49878e78",
+   "url": "https://www.sortiraparis.com/ja/pari-no-midokoro/konsato-ongaku-sai/articles/358541-blink-182-2027niannipari-ra-defansu-arinade-gong-yan-qian-zuoha-shui",
+   "title_original": "2027年、ラ・デファンス・アリーナで開催されるBlink-182のコンサート：前座は誰？",
+   "source": "Sortir à Paris",
+   "image": "https://cdn.sortiraparis.com/images/80/1665/1124890-sum-41-en-concert-a-paris-la-defense-arena-quelle-est-la-premiere-partie.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-22T16:20:09+00:00",
+   "title_ja": "2027年ラ・デファンス・アリーナでのBlink-182公演",
+   "summary_ja": "2027年にパリのラ・デファンス・アリーナで開催されるBlink-182のコンサートについて、注目のオープニングアクトが誰になるのかを伝えている。",
+   "category": "ライブ・ツアー",
+   "band": "Blink-182",
+   "artists": [
+    "Blink-182"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "55357f4488daca40",
+   "url": "https://www.thatericalper.com/2026/12/22/deryck-whibley-reimagines-sum-41s-fat-lip-with-a-little-inspiration-from-bruce-springsteen",
+   "title_original": "Deryck Whibley Reimagines Sum 41’s “Fat Lip” With A Little Inspiration From Bruce Springsteen",
+   "source": "That Eric Alper",
+   "image": "https://www.thatericalper.com/wp-content/uploads/2026/12/download-2026-12-22T110425.426.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-22T16:05:12+00:00",
+   "title_ja": "Sum 41のDeryck WhibleyがFat Lipを再解釈",
+   "summary_ja": "Sum 41のDeryck Whibleyが、Bruce Springsteenからのインスピレーションを受けて代表曲Fat Lipを新たに再解釈して制作したことを明かした。",
+   "category": "新曲・新作",
+   "band": "Sum 41",
+   "artists": [
+    "Deryck Whibley",
+    "Sum 41",
+    "Bruce Springsteen"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "fd8dd8025724b8ab",
    "url": "https://www.antimusic.com/news/26/r1222my_chemical_romances_frank_iero_to_join_the_smashing_pumpkins_for_dick_clarks_new_years_rockin_eve_performance.shtml",
@@ -459,6 +545,26 @@
    "japan": false,
    "importance": 3,
    "has_detail": true
+  },
+  {
+   "id": "17646b296f83c642",
+   "url": "https://riffmagazine.com/album-reviews/bad-religion-age-of-unreason",
+   "title_original": "ALBUM REVIEW: Bad Religion’s ‘Age of Unreason’ fights ignorance with hooky skate punk",
+   "source": "RIFF Magazine",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-20T19:05:00+00:00",
+   "title_ja": "Bad Religionの『Age of Unreason』アルバムレビュー",
+   "summary_ja": "Bad Religionのアルバム『Age of Unreason』について、キャッチーなスケートパンクで無知に立ち向かう作品として評価するレビュー記事。",
+   "category": "新曲・新作",
+   "band": "Bad Religion",
+   "artists": [
+    "Bad Religion"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "050dc99f3510deac",
@@ -6632,26 +6738,6 @@
    "japan": false,
    "importance": 3,
    "has_detail": true
-  },
-  {
-   "id": "820d8fe1469c466e",
-   "url": "https://www.billboard.com/music/music-news/simple-plan-new-generation-fans-chuck-comeau-interview-1236368697",
-   "title_original": "Simple Plan Are Meeting a Whole New Generation of Fans, 25 Years In",
-   "source": "Billboard",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-08T03:46:52+00:00",
-   "title_ja": "Simple Plan、デビューから25年で新たなファン層を獲得",
-   "summary_ja": "結成25周年を迎えたSimple Planが、若い世代のファンから支持を集め、新たなファン層を広げていることを報じている。",
-   "category": "その他",
-   "band": "Simple Plan",
-   "artists": [
-    "Simple Plan"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
   }
  ]
 }
