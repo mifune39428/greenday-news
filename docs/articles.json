@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T14:42:19.886357+09:00",
+ "updated_at": "2026-12-23T22:30:02.413836+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -80,10 +80,12 @@
   "Foro3D",
   "GMA Network",
   "Ghost Cult Magazine",
+  "Guitar World",
   "Hit Channel",
   "Hockey.com",
   "Hoodline",
   "Horror Cult Films",
+  "Howl.link",
   "IMDb",
   "INQUIRER.net USA",
   "IQ Magazine",
@@ -218,6 +220,7 @@
   "https://www.totalmk.co.uk/",
   "iHeart",
   "idobi",
+  "indienative",
   "mxdwn Music",
   "stephanelarue.com",
   "www.madridcitytourism.com",
@@ -229,54 +232,141 @@
   "매일경제",
   "조선일보"
  ],
- "count": 313,
- "detail_count": 226,
+ "count": 317,
+ "detail_count": 227,
  "digest": {
-  "headline": "Green Dayのシグネチャー機材登場や各バンドの新曲・ライブ情報が続々",
+  "headline": "パンク・ロック界の最新ニュース：Green Day関連製品やMCRの共演情報など",
   "points": [
    {
-    "text": "Green DayのBillie Joe Armstrongに関連し、Marshallの限定シグネチャーキャビネットとEpiphoneの限定レスポール・ジュニアが発表された。",
+    "text": "Green DayのBillie Joe ArmstrongモデルとなるMarshallの限定シグネチャーキャビネットや、Epiphoneの限定レスポール・ジュニアが発売された。",
     "ids": [
      "46c7b56ec04b7fb9",
      "c52f6824b7b15d48"
     ]
    },
    {
-    "text": "Fall Out Boyが新曲「ACES」を発表し、その楽曲の持つ魅力や反逆精神に満ちたアンセムとしての側面が注目を集めている。",
+    "text": "My Chemical Romanceのギタリストが、Smashing Pumpkinsの大晦日公演や年末のテレビ特別番組に代役や参加として出演することが決定した。",
     "ids": [
-     "01e315f6a09b2311"
+     "2eaf6be5d5bad0a4",
+     "fd8dd8025724b8ab",
+     "2fc0796ef4534b48"
     ]
    },
    {
-    "text": "Sum 41のDeryck WhibleyがBruce Springsteenからのインスピレーションを受けて代表曲Fat Lipを新たに再解釈し、MVを公開した。",
+    "text": "Fall Out Boyが新曲「ACES」を発表したほか、The Interruptersも新曲と共に新作アルバムのリリースを明らかにした。",
+    "ids": [
+     "01e315f6a09b2311",
+     "003fa9fb37283dfc"
+    ]
+   },
+   {
+    "text": "Sum 41のDeryck Whibleyが代表曲「Fat Lip」を新たに再解釈し、アレンジバージョンとしてミュージックビデオを公開した。",
     "ids": [
      "55357f4488daca40",
      "b1258e9639f02d18"
     ]
    },
    {
-    "text": "My Chemical RomanceのFrank Ieroが、年末の大型テレビ特別番組でのThe Smashing Pumpkinsのパフォーマンスに参加することが決定した。",
+    "text": "WeezerがNikki Monningerをゲストに迎えて披露した「We Might As Well Be Strangers」のライブ映像および作品が公開された。",
     "ids": [
-     "fd8dd8025724b8ab",
-     "2fc0796ef4534b48",
-     "1d194921123e7114"
-    ]
-   },
-   {
-    "text": "The Offspringがアルバム『Stone Pony』を1月29日にリリースすることを発表し、The Interruptersも新曲と共に新作を発表した。",
-    "ids": [
-     "050dc99f3510deac",
-     "003fa9fb37283dfc"
+     "d1c2036aecc9fc9f",
+     "268d430d2d650baa"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-20T14:42:31.945879+09:00",
-  "generated_at": "2026-12-23T14:42:33.637387+09:00",
-  "article_count": 15,
-  "sig": "87089cbc6d0f"
+  "from": "2026-12-20T22:32:01.883745+09:00",
+  "generated_at": "2026-12-23T22:32:06.810563+09:00",
+  "article_count": 19,
+  "sig": "283b94e75aea"
  },
  "items": [
+  {
+   "id": "2eaf6be5d5bad0a4",
+   "url": "https://www.guitarworld.com/artists/guitarists/frank-iero-smashing-pumpkins",
+   "title_original": "Smashing Pumpkins tap My Chemical Romance guitarist to step in for James Iha and Kiki Wong at NYE show",
+   "source": "Guitar World",
+   "image": "https://cdn.mos.cms.futurecdn.net/QW8CBVhP8myDMgop8ipXpF-1200-80.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-23T12:23:49+00:00",
+   "title_ja": "Smashing Pumpkinsの大晦日公演にMy Chemical Romanceのギタリストが代役出演",
+   "summary_ja": "Smashing Pumpkinsが、大晦日公演にてJames IhaとKiki Wongの代役としてMy Chemical Romanceのギタリストを起用することが明らかになった。",
+   "category": "ライブ・ツアー",
+   "band": "My Chemical Romance",
+   "artists": [
+    "Smashing Pumpkins",
+    "My Chemical Romance",
+    "James Iha",
+    "Kiki Wong"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "99e491bb73fe9dbb",
+   "url": "https://karlobag.eu/en/music/deryck-whibley-joins-the-offspring-as-guitarist-for-las-vegas-new-year-s-eve-sho-b24jv",
+   "title_original": "Deryck Whibley Joins The Offspring as Guitarist for Las Vegas New Year's Eve Show in 2026",
+   "source": "KarloBag.eu",
+   "image": "https://karlobag.eu/images/upload/lin7a.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-23T12:14:35+00:00",
+   "title_ja": "Deryck WhibleyがThe Offspringのラスベガス大晦日公演にギタリストとして参加",
+   "summary_ja": "2026年の大晦日にアメリカ・ラスベガスで開催されるThe Offspringの公演に、Deryck Whibleyがギタリストとして参加することが決定した。",
+   "category": "ライブ・ツアー",
+   "band": "The Offspring",
+   "artists": [
+    "Deryck Whibley",
+    "The Offspring"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "d1c2036aecc9fc9f",
+   "url": "https://www.indienative.com/2026/12/2w8879",
+   "title_original": "Weezer、Nikki Monninger を迎えた「We Might As Well Be Strangers」のライブ映像を公開！",
+   "source": "indienative",
+   "image": "https://www.indienative.com/wp-content/uploads/2026/12/weezernikki-monninger-we-might-a.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-23T05:06:13+00:00",
+   "title_ja": "WeezerがNikki Monninger参加の「We Might As Well Be Strangers」ライブ映像公開",
+   "summary_ja": "Weezerが、Nikki Monningerをゲストに迎えてパフォーマンスを行った「We Might As Well Be Strangers」のライブ映像を新たに公開した。",
+   "category": "映像・映画・書籍",
+   "band": "Weezer",
+   "artists": [
+    "Weezer",
+    "Nikki Monninger"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "268d430d2d650baa",
+   "url": "https://t.co/LtEKBK9mRJ",
+   "title_original": "Weezer - We Might As Well Be Strangers (ft. Nikki Monninger) (Live at Apple Music Radio)",
+   "source": "Howl.link",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-23T05:00:24+00:00",
+   "title_ja": "WeezerがApple Music Radioでの「We Might As Well Be Strangers」ライブを公開",
+   "summary_ja": "WeezerがApple Music Radioにて、Nikki Monningerをゲストに迎えて披露した「We Might As Well Be Strangers」のライブパフォーマンス作品が公開された。",
+   "category": "新曲・新作",
+   "band": "Weezer",
+   "artists": [
+    "Weezer",
+    "Nikki Monninger"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "01e315f6a09b2311",
    "url": "https://atwoodmagazine.com/foba-fall-out-boy-aces-song-review",
@@ -316,7 +406,27 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
+  },
+  {
+   "id": "11c47bdeca88482f",
+   "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/358541-blink-182-in-concert-at-paris-la-defense-arena-in-2027-who-is-the-opening-act",
+   "title_original": "Blink-182 in concert at La Défense Arena in 2027: who is the opening act?",
+   "source": "Sortir à Paris",
+   "image": "https://cdn.sortiraparis.com/images/80/1665/1124890-sum-41-en-concert-a-paris-la-defense-arena-quelle-est-la-premiere-partie.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-22T16:20:09+00:00",
+   "title_ja": "Blink-182の2027年パリ公演、オープニングアクトに関する情報が公開",
+   "summary_ja": "2027年にフランスのラ・デファンス・アリーナで開催されるBlink-182のコンサートについて、オープニングアクトを務めるアーティストの情報が話題を呼んでいる。",
+   "category": "ライブ・ツアー",
+   "band": "Blink-182",
+   "artists": [
+    "Blink-182"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "dc7bd15e49878e78",
@@ -551,7 +661,7 @@
    "url": "https://riffmagazine.com/album-reviews/bad-religion-age-of-unreason",
    "title_original": "ALBUM REVIEW: Bad Religion’s ‘Age of Unreason’ fights ignorance with hooky skate punk",
    "source": "RIFF Magazine",
-   "image": "",
+   "image": "https://riffmedia.s3.us-east-2.amazonaws.com/wp-content/uploads/2019/05/28230024/bad-religion.jpg",
    "lang": "en",
    "region": "global",
    "published": "2026-12-20T19:05:00+00:00",
@@ -564,7 +674,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "050dc99f3510deac",
@@ -6716,28 +6826,6 @@
    "japan": false,
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "562f446fa712c41b",
-   "url": "https://www.nme.com/news/music/blink-182-mark-hoppus-jimmy-eat-world-a-praise-chorus-hollywood-bowl-3975382",
-   "title_original": "Watch Blink-182's Mark Hoppus join Jimmy Eat World for 'A Praise Chorus' at The Hollywood Bowl",
-   "source": "NME",
-   "image": "https://www.nme.com/wp-content/uploads/2026/11/Michael_Tullberg_Sergione_Infuso.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-08T10:35:36+00:00",
-   "title_ja": "Blink-182のMark HoppusがJimmy Eat Worldのライブに客演",
-   "summary_ja": "Blink-182のMark Hoppusが、ハリウッド・ボウルで開催されたJimmy Eat Worldのステージにゲスト参加した。楽曲「A Praise Chorus」をともに演奏した様子が話題を呼んでいる。",
-   "category": "ライブ・ツアー",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Mark Hoppus",
-    "Jimmy Eat World"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
