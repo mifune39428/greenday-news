@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T22:30:02.413836+09:00",
+ "updated_at": "2026-12-24T07:45:59.479532+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -74,6 +74,7 @@
   "Distorted Sound Magazine -",
   "Entertainment Focus",
   "Exclaim!",
+  "Expats.cz",
   "FACT Magazines",
   "FOX5 Vegas",
   "Far Out Magazine",
@@ -153,12 +154,12 @@
   "Rock Sound",
   "Rockum",
   "Rolling Stone Australia",
+  "RouteNote",
   "SAYS",
   "SPIN Magazine",
   "SSBCrack",
   "San Bernardino Sun",
   "San Francisco Bay Times",
-  "San Francisco Chronicle",
   "Song Meanings at Songfacts",
   "Songfacts",
   "Sortir à Paris",
@@ -229,23 +230,31 @@
   "映画.com",
   "激ロック",
   "音楽業界総合情報サイト",
-  "매일경제",
-  "조선일보"
+  "매일경제"
  ],
- "count": 317,
- "detail_count": 227,
+ "count": 319,
+ "detail_count": 230,
  "digest": {
-  "headline": "パンク・ロック界の最新ニュース：Green Day関連製品やMCRの共演情報など",
+  "headline": "パンク・ロック界の最新ニュース：ここ3日の動向まとめ",
   "points": [
    {
-    "text": "Green DayのBillie Joe ArmstrongモデルとなるMarshallの限定シグネチャーキャビネットや、Epiphoneの限定レスポール・ジュニアが発売された。",
+    "text": "The Offspringの大晦日ラスベガス公演に、Sum 41のDeryck Whibleyがギタリストとして参加することが決定した。",
     "ids": [
-     "46c7b56ec04b7fb9",
-     "c52f6824b7b15d48"
+     "056970070ed61555",
+     "18ef5562d9571a60",
+     "99e491bb73fe9dbb"
     ]
    },
    {
-    "text": "My Chemical Romanceのギタリストが、Smashing Pumpkinsの大晦日公演や年末のテレビ特別番組に代役や参加として出演することが決定した。",
+    "text": "Blink-182が出演する2027年のRock for Peopleやパリ公演、チェコ公演に向けた情報が続々と公開されている。",
+    "ids": [
+     "36a75c13da61dc23",
+     "8a073c3ad9f7eaf6",
+     "11c47bdeca88482f"
+    ]
+   },
+   {
+    "text": "The Smashing Pumpkinsの大晦日公演および年末特番に、My Chemical Romanceのギタリストが代役出演することが明らかになった。",
     "ids": [
      "2eaf6be5d5bad0a4",
      "fd8dd8025724b8ab",
@@ -253,34 +262,107 @@
     ]
    },
    {
-    "text": "Fall Out Boyが新曲「ACES」を発表したほか、The Interruptersも新曲と共に新作アルバムのリリースを明らかにした。",
+    "text": "MarshallからGreen DayのBillie Joe Armstrongによる限定シグネチャーキャビネットが発表された。",
     "ids": [
-     "01e315f6a09b2311",
-     "003fa9fb37283dfc"
-    ]
-   },
-   {
-    "text": "Sum 41のDeryck Whibleyが代表曲「Fat Lip」を新たに再解釈し、アレンジバージョンとしてミュージックビデオを公開した。",
-    "ids": [
-     "55357f4488daca40",
-     "b1258e9639f02d18"
-    ]
-   },
-   {
-    "text": "WeezerがNikki Monningerをゲストに迎えて披露した「We Might As Well Be Strangers」のライブ映像および作品が公開された。",
-    "ids": [
-     "d1c2036aecc9fc9f",
-     "268d430d2d650baa"
+     "46c7b56ec04b7fb9"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-20T22:32:01.883745+09:00",
-  "generated_at": "2026-12-23T22:32:06.810563+09:00",
-  "article_count": 19,
-  "sig": "283b94e75aea"
+  "from": "2026-12-21T07:46:30.670565+09:00",
+  "generated_at": "2026-12-24T07:46:31.941849+09:00",
+  "article_count": 21,
+  "sig": "f2b2659bcbf0"
  },
  "items": [
+  {
+   "id": "18ef5562d9571a60",
+   "url": "https://www.noise11.com/news/deryck-whibley-offspring-las-vegas-20261224",
+   "title_original": "Deryck Whibley Joins The Offspring For New Year’s Eve Show In Las Vegas",
+   "source": "Noise11",
+   "image": "https://i0.wp.com/www.noise11.com/wp/wp-content/uploads/2016/08/Noise11-Facebook-logo.gif?fit=274%2C274&ssl=1",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-23T22:34:08+00:00",
+   "title_ja": "The Offspringのラスベガス公演にDeryck Whibleyが参加",
+   "summary_ja": "大晦日にラスベガスで開催されるThe Offspringのライブに、Sum 41のDeryck Whibleyが参加することが明らかになった。",
+   "category": "ライブ・ツアー",
+   "band": "The Offspring",
+   "artists": [
+    "The Offspring",
+    "Deryck Whibley",
+    "Sum 41"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "056970070ed61555",
+   "url": "https://www.vice.com/en/article/the-offspring-recruit-sum-41-frontman-for-new-years-eve-show-amid-guitarists-health-issues",
+   "title_original": "The Offspring Recruit Sum 41 Frontman for New Year’s Eve Show Amid Guitarist’s Health Issues",
+   "source": "VICE",
+   "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/The-Offspring3.jpg?w=1200",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-23T18:20:19+00:00",
+   "title_ja": "The Offspringが大晦日公演でSum 41のボーカルを起用",
+   "summary_ja": "ギタリストの健康上の理由から、The Offspringが大晦日のライブにSum 41のフロントマンを迎えてパフォーマンスを行う。",
+   "category": "ライブ・ツアー",
+   "band": "The Offspring",
+   "artists": [
+    "The Offspring",
+    "Sum 41",
+    "Deryck Whibley"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "8a073c3ad9f7eaf6",
+   "url": "https://www.expats.cz/czech-news/article/jennifer-lopez-adela-and-blink-182-who-s-coming-to-czechia-in-2027",
+   "title_original": "Jennifer Lopez, Adéla and Blink-182: Who's coming to Czechia in 2027?",
+   "source": "Expats.cz",
+   "image": "https://www.expats.cz/images/publishing/articles/2026/12/1280_650/oscar-gonzalez-fuentes-shutterstockcom-ravdm.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-23T16:58:00+00:00",
+   "title_ja": "Blink-182が2027年のチェコ公演に向けて予定",
+   "summary_ja": "2027年にチェコ共和国を訪れるアーティストの一組として、Blink-182の名前が挙がっている。",
+   "category": "ライブ・ツアー",
+   "band": "Blink-182",
+   "artists": [
+    "Blink-182",
+    "Jennifer Lopez"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "36a75c13da61dc23",
+   "url": "https://routenote.com/radar/rock-for-people-2027-lineup-iggy-pop-blink-182-faith-no-more-and-parkway-drive",
+   "title_original": "Rock for People 2027 Lineup: Iggy Pop, blink-182, Faith No More and Parkway Drive",
+   "source": "RouteNote",
+   "image": "https://routenote.com/radar/wp-content/uploads/2026/12/routenote_Rock_for_People_2027_Lineup_Iggy_Pop_blink-182_Fait_9aa71071-f041-4a63-b3b8-78d77ec81c76_3.png",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-23T14:03:33+00:00",
+   "title_ja": "Rock for People 2027の出演アーティストが発表",
+   "summary_ja": "音楽フェスティバル「Rock for People 2027」のラインナップが発表され、blink-182やIggy Popらの出演が明らかになった。",
+   "category": "フェス出演",
+   "band": "Blink-182",
+   "artists": [
+    "blink-182",
+    "Iggy Pop",
+    "Faith No More",
+    "Parkway Drive"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
   {
    "id": "2eaf6be5d5bad0a4",
    "url": "https://www.guitarworld.com/artists/guitarists/frank-iero-smashing-pumpkins",
@@ -302,7 +384,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "99e491bb73fe9dbb",
@@ -323,7 +405,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "d1c2036aecc9fc9f",
@@ -365,7 +447,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "01e315f6a09b2311",
@@ -6785,47 +6867,6 @@
    "japan": false,
    "importance": 5,
    "has_detail": true
-  },
-  {
-   "id": "7b3d088eac982186",
-   "url": "https://www.sfchronicle.com/entertainment/music/article/pinhead-gunpowder-concert-sf-22455115.php",
-   "title_original": "Billie Joe Armstrong reunites with Pinhead Gunpowder for rare sold-out S.F. show",
-   "source": "San Francisco Chronicle",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-08T22:18:25+00:00",
-   "title_ja": "Billie Joe ArmstrongがPinhead Gunpowderでサンフランシスコ公演を開催",
-   "summary_ja": "Billie Joe ArmstrongがサイドプロジェクトのPinhead Gunpowderを率いて、サンフランシスコで貴重なソールドアウト公演を行った。チケットは即完売となり、ファン熱狂のステージが繰り広げられた。",
-   "category": "ライブ・ツアー",
-   "band": "Green Day",
-   "artists": [
-    "Billie Joe Armstrong",
-    "Pinhead Gunpowder"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "50610d3730a52944",
-   "url": "https://www.chosun.com/english/travel-food-en/2026/11/09/NZEXJ22K75HWZAYDGQLQ5MY6EI",
-   "title_original": "My Chemical Romance Returns to South Korea, Reaches No. 1",
-   "source": "조선일보",
-   "image": "https://www.chosun.com/resizer/v2/6YTGAGKX35EJXLNA7PNISFRAPI.jpg?auth=7ada99ee9ca972c37e43561a198e65d8b7bd88231010d23c13347648643d8366&width=1170&height=614&focal=483,717",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-08T15:39:36.554000+00:00",
-   "title_ja": "My Chemical Romanceが韓国公演を行いチャート1位を獲得",
-   "summary_ja": "韓国を訪れたMy Chemical Romanceがライブを行い、現地でチャートの1位を獲得する快挙を成し遂げた。アジアでの根強い人気を改めて証明している。（41文字）",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
   }
  ]
 }
