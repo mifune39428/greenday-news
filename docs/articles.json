@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T22:38:14.837133+09:00",
+ "updated_at": "2026-12-25T07:40:37.730333+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -51,11 +51,11 @@
   "Audacy",
   "BLABBERMOUTH.NET",
   "Backseat Mafia",
+  "Berkeleyside",
   "Billboard",
   "Blu-ray.com",
   "Blunt Magazine",
   "Bored Panda",
-  "Boston's ROCK 92.9",
   "Britannica",
   "Business MK",
   "CDJournal.com",
@@ -77,10 +77,10 @@
   "Exclaim!",
   "Expats.cz",
   "FACT Magazines",
-  "FOX5 Vegas",
   "Far Out Magazine",
   "Foro3D",
   "GMA Network",
+  "Gearnews.com",
   "Ghost Cult Magazine",
   "Guitar World",
   "Hit Channel",
@@ -91,7 +91,6 @@
   "IMDb",
   "INQUIRER.net USA",
   "IQ Magazine",
-  "Icon Vs. Icon",
   "Impericon",
   "IndulgExpress",
   "Interview Magazine",
@@ -174,7 +173,6 @@
   "The 13th Floor",
   "The AU Review",
   "The Arts Shelf",
-  "The Big Takeover",
   "The Charge",
   "The Chenab Times",
   "The Desert Sun",
@@ -210,7 +208,6 @@
   "Wisevoter",
   "X-Press Magazine",
   "Yahoo",
-  "Yahoo News UK",
   "Yahoo!ニュース",
   "Your Valley",
   "ad-hoc-news.de",
@@ -233,55 +230,161 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 319,
- "detail_count": 229,
+ "count": 317,
+ "detail_count": 228,
  "digest": {
-  "headline": "パンク・ロック界の年末年始に向けた豪華な客演や最新情報をお届け",
+  "headline": "パンク・ロック界の最新動向と年末の特別企画まとめ",
   "points": [
    {
-    "text": "The Offspringの大晦日ラスベガス公演に、Sum 41のDeryck Whibleyがギタリストとして参加することが決定した。",
+    "text": "Green Dayの初期を支えたバークレーの老舗パンク会場が40周年を迎え、名盤Dookieに関連する特製機材も登場しました。",
     "ids": [
+     "346dcd768910c8dd",
+     "1d265272eaaa0bc7"
+    ]
+   },
+   {
+    "text": "The Offspringの大晦日ラスベガス公演に、健康上の理由で不在となるNoodlesの代役としてSum 41のDeryck Whibleyが参加します。",
+    "ids": [
+     "bca1ef06836dfcc1",
      "056970070ed61555",
-     "18ef5562d9571a60",
-     "99e491bb73fe9dbb"
+     "4042a76dcd9ca37b"
     ]
    },
    {
-    "text": "The Smashing Pumpkinsの大晦日特番ライブに、My Chemical RomanceのFrank Ieroが参加する。",
+    "text": "Bad Religionが新作アルバムに向けて15曲を書き下ろし、初期ハードコアについての回想や学術書籍の発売予定も伝えられています。",
     "ids": [
-     "fd8dd8025724b8ab",
-     "2fc0796ef4534b48",
-     "1d194921123e7114"
+     "ecbb59a48419f30c",
+     "272da3db73d6abe4",
+     "3dffea53a0493749"
     ]
    },
    {
-    "text": "Blink-182やIggy Popらが「Rock for People 2027」のラインナップに発表された。",
+    "text": "Blink-182はRock for People 2027やチェコ公演への出演が予定され、パリ公演の情報も公開されています。",
     "ids": [
-     "36a75c13da61dc23"
+     "36a75c13da61dc23",
+     "8a073c3ad9f7eaf6",
+     "11c47bdeca88482f"
     ]
    },
    {
-    "text": "Fall Out Boyが反逆精神に満ちた新曲「ACES」をリリースし、その楽曲の魅力に迫る情報が公開された。",
+    "text": "WeezerはNikki Monningerをゲストに迎えたライブ映像を公開し、Fall Out Boyは新曲ACESの魅力を伝えています。",
     "ids": [
-     "01e315f6a09b2311"
-    ]
-   },
-   {
-    "text": "WeezerがNikki Monningerを迎えて披露したライブパフォーマンスの映像が公開された。",
-    "ids": [
+     "01e315f6a09b2311",
      "d1c2036aecc9fc9f",
-     "268d430d2d650baa",
-     "631b1c8405fa0b98"
+     "268d430d2d650baa"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-21T22:38:22.807644+09:00",
-  "generated_at": "2026-12-24T22:38:24.634254+09:00",
-  "article_count": 20,
-  "sig": "59c2f1bcff0c"
+  "from": "2026-12-22T07:40:51.523591+09:00",
+  "generated_at": "2026-12-25T07:40:53.496162+09:00",
+  "article_count": 22,
+  "sig": "5f9d3c7af7b0"
  },
  "items": [
+  {
+   "id": "346dcd768910c8dd",
+   "url": "https://www.berkeleyside.org/2026/12/24/924-gilman",
+   "title_original": "The Berkeley punk club that launched Green Day is still cool — even at age 40",
+   "source": "Berkeleyside",
+   "image": "https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/08/924-Gilman-Natera-4.jpg?fit=1600%2C1066&ssl=1",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-24T17:00:00+00:00",
+   "title_ja": "Green Dayを輩出したバークレーのパンク会場が40周年に",
+   "summary_ja": "Green Dayのキャリアの初期を支えたバークレーの老舗パンククラブが、40周年を迎えた現在も変わらぬ魅力を放っていると報じられています。",
+   "category": "その他",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "3dffea53a0493749",
+   "url": "https://newnoisemagazine.com/news-new-book-bad-religion-punk-politics-philosophy-due-in-2027",
+   "title_original": "News: Academic Book on Bad Religion Slated for 2027 Release",
+   "source": "New Noise Magazine",
+   "image": "https://newnoisemagazine.com/wp-content/uploads/2026/12/bad-religion-book-cover-.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-24T15:50:54+00:00",
+   "title_ja": "Bad Religionに関する学術書籍が2027年に発売予定",
+   "summary_ja": "Bad Religionをテーマにした学術的な書籍が、2027年の出版に向けて制作されていることが明らかになりました。",
+   "category": "映像・映画・書籍",
+   "band": "Bad Religion",
+   "artists": [
+    "Bad Religion"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "ecbb59a48419f30c",
+   "url": "https://newnoisemagazine.com/news-bad-religion-have-15-songs-written-for-a-new-album",
+   "title_original": "News: Bad Religion Have 15 Songs Written For a New Album",
+   "source": "New Noise Magazine",
+   "image": "https://newnoisemagazine.com/wp-content/uploads/2026/12/116910631_10159944110972004_3202329899119442643_n.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-24T15:50:29+00:00",
+   "title_ja": "Bad Religionが新作アルバムに向けて15曲を書き下ろし",
+   "summary_ja": "Bad Religionが次回作に向けた新曲をすでに15曲書き上げていることが伝えられました。今後の動向に注目が集まります。",
+   "category": "新曲・新作",
+   "band": "Bad Religion",
+   "artists": [
+    "Bad Religion"
+   ],
+   "japan": false,
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "4d85cf2fe06fdf1c",
+   "url": "https://www.antimusic.com/news/26/r1224my_chemical_romance_expand_danger_days_the_true_lives_of_the_fabulous_killjoys_2026_in_review.shtml",
+   "title_original": "My Chemical Romance Expand 'Danger Days: The True Lives of the Fabulous Killjoys' (2026 In Review)",
+   "source": "antiMusic",
+   "image": "https://www.antimusic.com/news/photos/26/12/24/my-chemical-romance.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-24T15:21:15+00:00",
+   "title_ja": "My Chemical Romanceが『Danger Days』を拡張",
+   "summary_ja": "2026年の回顧として、My Chemical Romanceの名盤『Danger Days: The True Lives of the Fabulous Killjoys』の拡張に関するニュースが伝えられています。",
+   "category": "再発・記念盤",
+   "band": "My Chemical Romance",
+   "artists": [
+    "My Chemical Romance"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "bca1ef06836dfcc1",
+   "url": "https://www.guitarworld.com/artists/guitarists/the-offspring-recruit-deryck-whibley-to-fill-in-for-noodles",
+   "title_original": "The Offspring recruit Sum 41 frontman Deryck Whibley to fill in for Noodles amid health issues",
+   "source": "Guitar World",
+   "image": "https://cdn.mos.cms.futurecdn.net/peoVbhRQk5xyAGnwn8AsER-1920-80.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-24T14:11:15+00:00",
+   "title_ja": "The Offspring、Noodlesの体調不良でDeryck Whibleyが参加",
+   "summary_ja": "The Offspringは健康上の問題で不在となるNoodlesの代役として、Sum 41のフロントマンであるDeryck Whibleyを迎えることを発表した。",
+   "category": "メンバー・発言",
+   "band": "The Offspring",
+   "artists": [
+    "The Offspring",
+    "Sum 41",
+    "Deryck Whibley",
+    "Noodles"
+   ],
+   "japan": false,
+   "importance": 4,
+   "detail_tries": 1
+  },
   {
    "id": "4042a76dcd9ca37b",
    "url": "https://nme-jp.com/news/175611",
@@ -388,27 +491,6 @@
    ],
    "japan": false,
    "importance": 2,
-   "detail_tries": 1
-  },
-  {
-   "id": "7ba1f52294fc4fe8",
-   "url": "https://chorus.fm/news/deryck-whibley-to-play-with-the-offspring",
-   "title_original": "Deryck Whibley to Play With The Offspring",
-   "source": "chorus.fm",
-   "image": "https://chorus.fm/wp-content/uploads/2016/07/offspring.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-12-23T16:26:46+00:00",
-   "title_ja": "Deryck WhibleyがThe Offspringのステージへ参加",
-   "summary_ja": "Deryck WhibleyがThe Offspringのライブに参加して演奏することを、音楽メディアのchorus.fmが短く報じている。",
-   "category": "ライブ・ツアー",
-   "band": "The Offspring",
-   "artists": [
-    "Deryck Whibley",
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 3,
    "detail_tries": 2
   },
   {
@@ -538,6 +620,26 @@
    ],
    "japan": false,
    "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "1d265272eaaa0bc7",
+   "url": "https://www.gearnews.com/guitar-journal-dookie-4x12-cab-more",
+   "title_original": "Guitar Journal: Dookie 4×12 Cab & More!",
+   "source": "Gearnews.com",
+   "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/Guitar-Journal-Dookie-4x12-Cab-More.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-22T18:00:00+00:00",
+   "title_ja": "Green DayのDookie仕様4×12キャビネットなどが登場",
+   "summary_ja": "Green Dayの名盤「Dookie」に関連するギター機材として、特製の4×12キャビネットをはじめとする新アイテムの情報が公開された。",
+   "category": "再発・記念盤",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 2,
    "has_detail": true
   },
   {
@@ -6733,148 +6835,6 @@
    ],
    "japan": false,
    "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "642a14969ae0f09e",
-   "url": "https://bigtakeover.com/concerts/the-linda-lindas-la-rosa-tucson-az-november-5-2026",
-   "title_original": "The Linda Lindas - La Rosa - Tucson, AZ - November 5, 2026",
-   "source": "The Big Takeover",
-   "image": "https://bigtakeover.com/images/38511.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T20:58:20+00:00",
-   "title_ja": "The Linda Lindas、アリゾナ州ツーソン公演の様子",
-   "summary_ja": "2026年11月5日にアリゾナ州ツーソンで行われたThe Linda Lindasのライブに関するレポート記事。",
-   "category": "ライブ・ツアー",
-   "band": "The Linda Lindas",
-   "artists": [
-    "The Linda Lindas"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "6dd7fad9a6fc9034",
-   "url": "https://www.fox5vegas.com/2026/11/09/offspring-perform-new-years-eve-concert-venetian-theatre",
-   "title_original": "The Offspring to perform New Year’s Eve concert at The Venetian Theatre",
-   "source": "FOX5 Vegas",
-   "image": "https://gray-kvvu-prod.gtv-cdn.com/resizer/v2/4D6VKRE3JNF6XNHSANHN5AGGKU.jpg?auth=37d7312846234ab5431da7af1e4b23178b3baf586aa33516fb85b5b9f93aed5a&width=1200&height=600&smart=true",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T18:17:50.642000+00:00",
-   "title_ja": "The Offspringが大晦日にラスベガスで公演",
-   "summary_ja": "The Offspringがザ・ベネチアン・シアターにて、大晦日を記念した特別なコンサートを開催することを発表した。年越しを盛り上げる注目のライブとなる。",
-   "category": "ライブ・ツアー",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "2d37d511598e59ee",
-   "url": "https://chorus.fm/news/mark-hoppus-performs-with-jimmy-eat-world",
-   "title_original": "Mark Hoppus Performs With Jimmy Eat World",
-   "source": "chorus.fm",
-   "image": "https://chorus.fm/wp-content/uploads/2016/04/mark.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T15:56:35+00:00",
-   "title_ja": "Mark HoppusがJimmy Eat Worldのステージに登場",
-   "summary_ja": "blink-182のMark HoppusがJimmy Eat Worldのライブにゲスト出演し、共演を果たしました。",
-   "category": "ライブ・ツアー",
-   "band": "Blink-182",
-   "artists": [
-    "Mark Hoppus",
-    "Jimmy Eat World"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "d7f251f3bcfbb053",
-   "url": "https://rock929rocks.com/2026/11/09/why-weezers-gathering-tour-is-more-than-just-another-rock-concert",
-   "title_original": "Why Weezer’s ‘Gathering Tour’ Is More Than Just Another Rock Concert",
-   "source": "Boston's ROCK 92.9",
-   "image": "https://rock929rocks.com/uploads/2026/11/GettyImages-2296003529.jpg?auto=webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T14:51:23+00:00",
-   "title_ja": "Weezerの「Gathering Tour」が持つ特別な意味とは",
-   "summary_ja": "Weezerが開催している「Gathering Tour」について、単なるロックコンサートに留まらないその魅力と背景に迫ります。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "2143ed23e8d6f4a1",
-   "url": "https://uk.news.yahoo.com/why-fall-boy-fans-convinced-144734130.html",
-   "title_original": "Why Fall Out Boy fans are convinced a UK tour is coming to these three cities",
-   "source": "Yahoo News UK",
-   "image": "https://s.yimg.com/lo/mysterio/api/7a5a44861c50692fd3c56fb30c30e87dc3b7f04744bcdc2b95872ab5ea477532/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_577%2F8572618563d5c5ec4331dfec31ebe17c.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T14:47:34+00:00",
-   "title_ja": "Fall Out Boyのファンがイギリスの3都市でのツアーを確信する理由",
-   "summary_ja": "Fall Out Boyのファンが、イギリス国内の3つの都市で近日中にライブが行われると確信しているその根拠を報じています。",
-   "category": "ライブ・ツアー",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "c766f0d513747447",
-   "url": "https://www.punkloid.com/news/the-offspring-oi-to-the-world",
-   "title_original": "The Offspring、The Vandalsのクリスマスソング「Oi To The World!」をカバー！",
-   "source": "PUNKLOID",
-   "image": "https://www.punkloid.com/wp-content/uploads/2026/11/Oi-To-The-World-·-The-Offspring.jpeg",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-09T14:29:39+00:00",
-   "title_ja": "The OffspringがThe Vandalsのクリスマス曲をカバー",
-   "summary_ja": "The Offspringが、The Vandalsによるクリスマスの名曲「Oi To The World!」を新たにカバーしてリリースしました。",
-   "category": "新曲・新作",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring",
-    "The Vandals"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "4793833292cb83c6",
-   "url": "https://www.iconvsicon.com/2026/11/09/fall-out-boy-2027-north-american-tour",
-   "title_original": "FALL OUT BOY Announces Dates For 2027 “Twilight of The Punks” World Tour",
-   "source": "Icon Vs. Icon",
-   "image": "https://i0.wp.com/www.iconvsicon.com/wp-content/uploads/2026/11/Fall-Out-Boy-2026.jpeg?fit=1280%2C854&ssl=1",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T13:49:09+00:00",
-   "title_ja": "Fall Out Boyが2027年ツアーの日程を公開",
-   "summary_ja": "Fall Out Boyが、2027年にスタートする「Twilight of The Punks」ワールドツアーの具体的な日程を発表した。",
-   "category": "ライブ・ツアー",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 4,
    "has_detail": true
   }
  ]
