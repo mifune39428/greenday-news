@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T07:45:59.479532+09:00",
+ "updated_at": "2026-12-24T14:45:03.422845+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -233,12 +233,18 @@
   "매일경제"
  ],
  "count": 319,
- "detail_count": 230,
+ "detail_count": 229,
  "digest": {
-  "headline": "パンク・ロック界の最新ニュース：ここ3日の動向まとめ",
+  "headline": "パンク・ロックシーンの最新ニュースまとめ",
   "points": [
    {
-    "text": "The Offspringの大晦日ラスベガス公演に、Sum 41のDeryck Whibleyがギタリストとして参加することが決定した。",
+    "text": "MarshallからGreen DayのBillie Joe Armstrongの限定シグネチャーキャビネットが発表されました。",
+    "ids": [
+     "46c7b56ec04b7fb9"
+    ]
+   },
+   {
+    "text": "The Offspringの大晦日ラスベガス公演に、Sum 41のDeryck Whibleyがギタリストとして参加することが決定しました。",
     "ids": [
      "056970070ed61555",
      "18ef5562d9571a60",
@@ -246,15 +252,7 @@
     ]
    },
    {
-    "text": "Blink-182が出演する2027年のRock for Peopleやパリ公演、チェコ公演に向けた情報が続々と公開されている。",
-    "ids": [
-     "36a75c13da61dc23",
-     "8a073c3ad9f7eaf6",
-     "11c47bdeca88482f"
-    ]
-   },
-   {
-    "text": "The Smashing Pumpkinsの大晦日公演および年末特番に、My Chemical Romanceのギタリストが代役出演することが明らかになった。",
+    "text": "Smashing Pumpkinsの大晦日公演および年末特番に、My Chemical Romanceのギタリストが代役・参加することが明らかになりました。",
     "ids": [
      "2eaf6be5d5bad0a4",
      "fd8dd8025724b8ab",
@@ -262,17 +260,26 @@
     ]
    },
    {
-    "text": "MarshallからGreen DayのBillie Joe Armstrongによる限定シグネチャーキャビネットが発表された。",
+    "text": "Blink-182が出演するRock for People 2027のラインナップが発表され、チェコやパリでの公演情報も公開されました。",
     "ids": [
-     "46c7b56ec04b7fb9"
+     "36a75c13da61dc23",
+     "8a073c3ad9f7eaf6",
+     "11c47bdeca88482f"
+    ]
+   },
+   {
+    "text": "Fall Out Boyの新曲「ACES」や、The Interruptersの新曲と新作アルバムのリリース情報が発表されました。",
+    "ids": [
+     "01e315f6a09b2311",
+     "003fa9fb37283dfc"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-21T07:46:30.670565+09:00",
-  "generated_at": "2026-12-24T07:46:31.941849+09:00",
-  "article_count": 21,
-  "sig": "f2b2659bcbf0"
+  "from": "2026-12-21T14:45:11.344899+09:00",
+  "generated_at": "2026-12-24T14:45:12.885646+09:00",
+  "article_count": 22,
+  "sig": "e5a31951d893"
  },
  "items": [
   {
@@ -335,6 +342,27 @@
    "artists": [
     "Blink-182",
     "Jennifer Lopez"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 2
+  },
+  {
+   "id": "7ba1f52294fc4fe8",
+   "url": "https://chorus.fm/news/deryck-whibley-to-play-with-the-offspring",
+   "title_original": "Deryck Whibley to Play With The Offspring",
+   "source": "chorus.fm",
+   "image": "https://chorus.fm/wp-content/uploads/2016/07/offspring.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-23T16:26:46+00:00",
+   "title_ja": "Deryck WhibleyがThe Offspringのステージへ参加",
+   "summary_ja": "Deryck WhibleyがThe Offspringのライブに参加して演奏することを、音楽メディアのchorus.fmが短く報じている。",
+   "category": "ライブ・ツアー",
+   "band": "The Offspring",
+   "artists": [
+    "Deryck Whibley",
+    "The Offspring"
    ],
    "japan": false,
    "importance": 3,
@@ -6847,26 +6875,6 @@
    "japan": false,
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "fa3eb0f01731d3da",
-   "url": "https://faroutmagazine.co.uk/after-13-years-my-chemical-romance-is-making-a-new-album",
-   "title_original": "After 13 years, My Chemical Romance is making a new album. So what the hell should we expect?",
-   "source": "Far Out Magazine",
-   "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/After-13-years-My-Chemical-Romance-is-making-a-new-album.-So-what-the-hell-should-we-expect-Far-Out-Magazine.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T01:00:00+00:00",
-   "title_ja": "My Chemical Romanceが13年ぶりの新作アルバムを制作中",
-   "summary_ja": "My Chemical Romanceが約13年ぶりとなる待望の新しいアルバムの制作に入ったことが報じられた。長年の沈黙を破る新作に向けて、ファンやメディアの間で大きな期待と様々な予想が高まっている。",
-   "category": "新曲・新作",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 5,
-   "has_detail": true
   }
  ]
 }
