@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T14:45:03.422845+09:00",
+ "updated_at": "2026-12-24T22:38:14.837133+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -46,6 +46,7 @@
   "Absolute Gadget",
   "All Music Magazine UK",
   "Alternative Press",
+  "AppleInsider",
   "Atwood Magazine",
   "Audacy",
   "BLABBERMOUTH.NET",
@@ -124,6 +125,7 @@
   "MyNewsLA.com",
   "NHL.com",
   "NME",
+  "NME Japan",
   "NST Online",
   "Neon Music",
   "New Noise Magazine",
@@ -189,7 +191,6 @@
   "The Press",
   "The Prospector – Assayer of Student Opinion.",
   "The Rock Revival",
-  "The Scotsman",
   "The Straits Times",
   "Tuko News",
   "UK Festival Guides",
@@ -235,16 +236,10 @@
  "count": 319,
  "detail_count": 229,
  "digest": {
-  "headline": "パンク・ロックシーンの最新ニュースまとめ",
+  "headline": "パンク・ロック界の年末年始に向けた豪華な客演や最新情報をお届け",
   "points": [
    {
-    "text": "MarshallからGreen DayのBillie Joe Armstrongの限定シグネチャーキャビネットが発表されました。",
-    "ids": [
-     "46c7b56ec04b7fb9"
-    ]
-   },
-   {
-    "text": "The Offspringの大晦日ラスベガス公演に、Sum 41のDeryck Whibleyがギタリストとして参加することが決定しました。",
+    "text": "The Offspringの大晦日ラスベガス公演に、Sum 41のDeryck Whibleyがギタリストとして参加することが決定した。",
     "ids": [
      "056970070ed61555",
      "18ef5562d9571a60",
@@ -252,36 +247,63 @@
     ]
    },
    {
-    "text": "Smashing Pumpkinsの大晦日公演および年末特番に、My Chemical Romanceのギタリストが代役・参加することが明らかになりました。",
+    "text": "The Smashing Pumpkinsの大晦日特番ライブに、My Chemical RomanceのFrank Ieroが参加する。",
     "ids": [
-     "2eaf6be5d5bad0a4",
      "fd8dd8025724b8ab",
-     "2fc0796ef4534b48"
+     "2fc0796ef4534b48",
+     "1d194921123e7114"
     ]
    },
    {
-    "text": "Blink-182が出演するRock for People 2027のラインナップが発表され、チェコやパリでの公演情報も公開されました。",
+    "text": "Blink-182やIggy Popらが「Rock for People 2027」のラインナップに発表された。",
     "ids": [
-     "36a75c13da61dc23",
-     "8a073c3ad9f7eaf6",
-     "11c47bdeca88482f"
+     "36a75c13da61dc23"
     ]
    },
    {
-    "text": "Fall Out Boyの新曲「ACES」や、The Interruptersの新曲と新作アルバムのリリース情報が発表されました。",
+    "text": "Fall Out Boyが反逆精神に満ちた新曲「ACES」をリリースし、その楽曲の魅力に迫る情報が公開された。",
     "ids": [
-     "01e315f6a09b2311",
-     "003fa9fb37283dfc"
+     "01e315f6a09b2311"
+    ]
+   },
+   {
+    "text": "WeezerがNikki Monningerを迎えて披露したライブパフォーマンスの映像が公開された。",
+    "ids": [
+     "d1c2036aecc9fc9f",
+     "268d430d2d650baa",
+     "631b1c8405fa0b98"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-21T14:45:11.344899+09:00",
-  "generated_at": "2026-12-24T14:45:12.885646+09:00",
-  "article_count": 22,
-  "sig": "e5a31951d893"
+  "from": "2026-12-21T22:38:22.807644+09:00",
+  "generated_at": "2026-12-24T22:38:24.634254+09:00",
+  "article_count": 20,
+  "sig": "59c2f1bcff0c"
  },
  "items": [
+  {
+   "id": "4042a76dcd9ca37b",
+   "url": "https://nme-jp.com/news/175611",
+   "title_original": "SUM 41のデリック・ウィブリー、大晦日のオフスプリングのライヴでヌードルズの代役を務めることに",
+   "source": "NME Japan",
+   "image": "https://nme-jp.com/nmesite/wp-content/uploads/2026/12/DeryckWhibley2026-1.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-24T09:00:31+00:00",
+   "title_ja": "Sum 41のデリック、オフスプリングのライブに登場へ",
+   "summary_ja": "Sum 41のデリック・ウィブリーが、大晦日に開催されるThe Offspringのライブでヌードルズの代役を務めることが決定した。",
+   "category": "ライブ・ツアー",
+   "band": "Sum 41",
+   "artists": [
+    "Sum 41",
+    "The Offspring",
+    "Deryck Whibley"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "18ef5562d9571a60",
    "url": "https://www.noise11.com/news/deryck-whibley-offspring-las-vegas-20261224",
@@ -348,6 +370,27 @@
    "detail_tries": 2
   },
   {
+   "id": "631b1c8405fa0b98",
+   "url": "https://appleinsider.com/articles/26/12/23/weezers-live-performance-on-zane-lowes-show-is-now-on-apple-music",
+   "title_original": "Weezer's live performance on Zane Lowe's show is now on Apple Music",
+   "source": "AppleInsider",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-23T16:45:00+00:00",
+   "title_ja": "WeezerのApple Music出演ライブ映像が公開",
+   "summary_ja": "Zane Loweの番組で披露されたWeezerのライブパフォーマンスが、Apple Musicで配信開始となった。",
+   "category": "ライブ・ツアー",
+   "band": "Weezer",
+   "artists": [
+    "Weezer",
+    "Zane Lowe"
+   ],
+   "japan": false,
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
    "id": "7ba1f52294fc4fe8",
    "url": "https://chorus.fm/news/deryck-whibley-to-play-with-the-offspring",
    "title_original": "Deryck Whibley to Play With The Offspring",
@@ -366,7 +409,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "36a75c13da61dc23",
@@ -6833,48 +6876,6 @@
    "japan": false,
    "importance": 4,
    "has_detail": true
-  },
-  {
-   "id": "816152197cf632f6",
-   "url": "https://www.scotsman.com/whats-on/fall-out-boy-tour-2027-uk-glasgow-hydro-possible-locations-dates-announcement-9338127",
-   "title_original": "Fall Out Boy Tour 2027: Fall Out Boy tease Glasgow gig - every rumoured venue & what we know so far",
-   "source": "The Scotsman",
-   "image": "https://www.scotsman.com/jpim-static/image/2026/11/09/9/15/Fall-Out-Boy-twilight-of-the-punks-2027-uk-glasgow-tour-tease.jpeg?width=1200&auto=webp&quality=75&trim=0,1,0,0&crop=",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T10:01:20+00:00",
-   "title_ja": "Fall Out Boyが2027年ツアーでグラスゴー公演を予告",
-   "summary_ja": "Fall Out Boyが2027年のツアーにおいてグラスゴーでの公演を示唆しており、現時点で噂されている会場などの情報が報じられています。",
-   "category": "ライブ・ツアー",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "19c4d089781b5694",
-   "url": "https://music.mxdwn.com/2026/11/08/news/jimmy-eat-world-invite-blink-182s-mark-hoppus-onstage-for-performance-of-a-praise-chorus-at-la-show",
-   "title_original": "Jimmy Eat World Invite Blink-182’s Mark Hoppus Onstage For Performance Of “A Praise Chorus” At LA Show",
-   "source": "mxdwn Music",
-   "image": "https://music-b26f.kxcdn.com/wp-content/uploads/2026/06/Jimmy-Eat-World_NS_20261706_101.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T06:44:42+00:00",
-   "title_ja": "Jimmy Eat WorldのLA公演にMark Hoppusがゲスト参加",
-   "summary_ja": "ロサンゼルスで行われたJimmy Eat Worldのライブに、Blink-182のMark Hoppusがステージに登場して「A Praise Chorus」を共演しました。",
-   "category": "ライブ・ツアー",
-   "band": "Jimmy Eat World",
-   "artists": [
-    "Jimmy Eat World",
-    "Mark Hoppus",
-    "Blink-182"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
   }
  ]
 }
