@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T14:35:27.135155+09:00",
+ "updated_at": "2026-12-25T22:28:34.939627+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -56,7 +56,6 @@
   "Blu-ray.com",
   "Blunt Magazine",
   "Bored Panda",
-  "Britannica",
   "Business MK",
   "CDJournal.com",
   "CNA",
@@ -118,7 +117,6 @@
   "Metal Insider",
   "MojaNiderlandia.pl",
   "Music and Gigs",
-  "Music-News.com",
   "MusicRadar",
   "MyNewsLA.com",
   "NHL.com",
@@ -166,7 +164,6 @@
   "Speaks Media",
   "Spectrum Culture",
   "Spotlight Report",
-  "TVGuide.co.uk",
   "Tekedia",
   "That Eric Alper",
   "The 13th Floor",
@@ -227,48 +224,39 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 314,
+ "count": 311,
  "detail_count": 225,
  "digest": {
-  "headline": "パンク界の最新動向：大晦日ライブの代役発表とレジェンドの動き",
+  "headline": "パンクシーンの最新動向：オフスプリングの大晦日公演ほか",
   "points": [
    {
-    "text": "The Offspringの大晦日公演にて、体調不良のNoodlesの代役としてSum 41のDeryck Whibleyが参加します。また、Smashing Pumpkinsの公演にもMy Chemical RomanceのFrank Ieroが代役として出演します。",
+    "text": "The Offspringの大晦日ラスベガス公演に、健康上の理由で不在となるNoodlesの代役としてSum 41のDeryck Whibleyが参加する。",
     "ids": [
      "bca1ef06836dfcc1",
      "056970070ed61555",
-     "d0a5964beb25a405"
+     "99e491bb73fe9dbb"
     ]
    },
    {
-    "text": "Green Dayに関連して、キャリア初期を支えたバークレーのパンク会場が40周年を迎え、名盤「Dookie」仕様の4×12キャビネットなどの新アイテム情報も公開されました。",
+    "text": "Green Dayの初期を支えたバークレーの老舗パンク会場が40周年を迎えたほか、Dookie仕様のギター機材などの情報が公開された。",
     "ids": [
      "346dcd768910c8dd",
      "1d265272eaaa0bc7"
     ]
    },
    {
-    "text": "Bad Religionが新作に向けて15曲を書き下ろし、2027年にはバンドをテーマにした学術書籍も発売予定。Brett Gurewitzは初期ハードコアの記憶を語りました。",
+    "text": "Bad Religionが新作アルバムに向けた15曲を書き下ろしたことや、Blink-182が出演するRock for People 2027のラインナップが発表された。",
     "ids": [
      "ecbb59a48419f30c",
-     "3dffea53a0493749",
-     "272da3db73d6abe4"
-    ]
-   },
-   {
-    "text": "Blink-182は「Rock for People 2027」への出演やパリ公演が決定。Fall Out Boyは新曲「ACES」を発表し、Weezerはライブ映像を公開するなど各バンドが活発です。",
-    "ids": [
-     "36a75c13da61dc23",
-     "01e315f6a09b2311",
-     "8a073c3ad9f7eaf6"
+     "36a75c13da61dc23"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-22T14:35:59.937720+09:00",
-  "generated_at": "2026-12-25T14:36:02.076401+09:00",
-  "article_count": 22,
-  "sig": "96ce7acf67e2"
+  "from": "2026-12-22T22:28:58.372450+09:00",
+  "generated_at": "2026-12-25T22:28:59.920373+09:00",
+  "article_count": 23,
+  "sig": "fb831a32fc5c"
  },
  "items": [
   {
@@ -292,7 +280,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "346dcd768910c8dd",
@@ -332,6 +320,27 @@
    ],
    "japan": false,
    "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "56195447852dd3b7",
+   "url": "https://newnoisemagazine.com/news-deryck-whibley-to-play-guitar-with-the-offspring-on-new-years-eve",
+   "title_original": "News: Deryck Whibley to Play Guitar with The Offspring on New Year’s Eve",
+   "source": "New Noise Magazine",
+   "image": "https://newnoisemagazine.com/wp-content/uploads/2026/11/deryck-whibley-sum-41-solo-header-2026-travis-shinn.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-24T15:50:44+00:00",
+   "title_ja": "Deryck WhibleyがThe Offspringの年末ライブに参加",
+   "summary_ja": "Deryck Whibleyが、大晦日に開催されるThe Offspringのライブでギターを演奏することが決定した。",
+   "category": "ライブ・ツアー",
+   "band": "The Offspring",
+   "artists": [
+    "Deryck Whibley",
+    "The Offspring"
+   ],
+   "japan": false,
+   "importance": 3,
    "has_detail": true
   },
   {
@@ -6684,88 +6693,6 @@
    ],
    "japan": false,
    "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "11a31973fa6b5fe7",
-   "url": "https://www.music-news.com/news/UK/192185/Fall-Out-Boy-announce-biggest-ever-headline-tour-and-drop-new-single-ACES",
-   "title_original": "Fall Out Boy announce biggest-ever headline tour and drop new single ACES",
-   "source": "Music-News.com",
-   "image": "https://www.music-news.com/images/news/bang/192185.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T10:10:24+00:00",
-   "title_ja": "Fall Out Boy、最大規模のツアー発表と新曲配信",
-   "summary_ja": "Fall Out Boyが自身最大規模となるヘッドライン・ワールドツアーの開催を発表し、同時に新曲「ACES」をリリースした。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "312360be5a98499f",
-   "url": "https://riffmagazine.com/interview/the-chin-chins-sarah-rose-wright-tre-cool",
-   "title_original": "INTERVIEW: Green Day’s Tré Cool finds a new groove as wife Sarah Rose Wright follows her dream",
-   "source": "RIFF Magazine",
-   "image": "https://riffmedia.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/11/08213735/Chin_Chins_Hellcat_RIFF_featured_1200x628.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T08:03:18+00:00",
-   "title_ja": "Green DayのTré Coolが妻の挑戦と自身の新境地を語る",
-   "summary_ja": "Green DayのTré Coolが、妻Sarah Rose Wrightの夢の実現を支えながら、自身も新たな音楽的グルーヴを見出していることについてインタビューで語った。",
-   "category": "メンバー・発言",
-   "band": "Green Day",
-   "artists": [
-    "Tré Cool",
-    "Sarah Rose Wright"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "27e737be8aed308b",
-   "url": "https://www.britannica.com/biography/Travis-Barker",
-   "title_original": "Travis Barker | Biography, Blink-182, 2008 Plane Crash, Marriage, Kourtney Kardashian, & Facts",
-   "source": "Britannica",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T08:00:00+00:00",
-   "title_ja": "Blink-182のTravis Barkerの生涯とキャリアを振り返る",
-   "summary_ja": "Blink-182のドラマーであるTravis Barkerの生い立ちやキャリア、2008年の飛行機墜落事故、プライベートの話題までを網羅した伝記的記事。",
-   "category": "その他",
-   "band": "Blink-182",
-   "artists": [
-    "Travis Barker",
-    "Blink-182"
-   ],
-   "japan": false,
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "e0c81a4113446367",
-   "url": "https://www.tvguide.co.uk/schedule/4a41578a-3963-53ac-bab4-b7ff174db093/my-chemical-romance-fan-favourites",
-   "title_original": "My Chemical Romance: Fan Favourites on NOW Rock: full details and when it's on",
-   "source": "TVGuide.co.uk",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T07:12:54+00:00",
-   "title_ja": "NOW RockでMy Chemical Romance特集が放送",
-   "summary_ja": "音楽専門チャンネルNOW Rockにて、My Chemical Romanceのファンに人気の楽曲や映像を集めた特別プログラムの詳細が明らかになった。",
-   "category": "映像・映画・書籍",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 2,
    "detail_tries": 2
   }
  ]
