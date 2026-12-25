@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T22:28:34.939627+09:00",
+ "updated_at": "2026-12-26T07:40:54.025544+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -40,7 +40,6 @@
   "89 A Rádio Rock",
   "95.7 BEN FM",
   "95.9 The RAT",
-  "96.3 KKLZ",
   "ABS-CBN",
   "AD HOC NEWS",
   "Absolute Gadget",
@@ -82,7 +81,6 @@
   "Gearnews.com",
   "Ghost Cult Magazine",
   "Guitar World",
-  "Hit Channel",
   "Hockey.com",
   "Hoodline",
   "Horror Cult Films",
@@ -104,11 +102,9 @@
   "Lambgoat",
   "Las Vegas Review-Journal",
   "Law Commentary",
-  "Loud Hailer Magazine",
   "Louder",
   "Loudwire",
   "MELODIC Magazine",
-  "MLB.com",
   "MUSIC SCENE MEDIA",
   "MYC! Malaysian Youth Community",
   "Malay Mail",
@@ -146,7 +142,6 @@
   "Reckless Press",
   "Red Raven News",
   "Respect My Region",
-  "Reuters Connect",
   "Rock Cellar Magazine",
   "Rock News UK",
   "Rock Sound",
@@ -224,13 +219,13 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 311,
- "detail_count": 225,
+ "count": 304,
+ "detail_count": 219,
  "digest": {
-  "headline": "パンクシーンの最新動向：オフスプリングの大晦日公演ほか",
+  "headline": "パンクシーンの最新動向：年末ライブや新曲情報が続々",
   "points": [
    {
-    "text": "The Offspringの大晦日ラスベガス公演に、健康上の理由で不在となるNoodlesの代役としてSum 41のDeryck Whibleyが参加する。",
+    "text": "The Offspringの大晦日ラスベガス公演に、Noodlesの代役としてSum 41のDeryck Whibleyがギタリストとして参加する。",
     "ids": [
      "bca1ef06836dfcc1",
      "056970070ed61555",
@@ -238,25 +233,30 @@
     ]
    },
    {
-    "text": "Green Dayの初期を支えたバークレーの老舗パンク会場が40周年を迎えたほか、Dookie仕様のギター機材などの情報が公開された。",
+    "text": "Green Dayの初期を支えたバークレーの老舗パンククラブが、40周年を迎えた現在も変わらぬ魅力を放っていると報じられた。",
     "ids": [
-     "346dcd768910c8dd",
-     "1d265272eaaa0bc7"
+     "346dcd768910c8dd"
     ]
    },
    {
-    "text": "Bad Religionが新作アルバムに向けた15曲を書き下ろしたことや、Blink-182が出演するRock for People 2027のラインナップが発表された。",
+    "text": "Bad Religionが次回作に向けた新曲15曲を書き上げ、2027年にはバンドをテーマにした学術書籍の発売も予定されている。",
     "ids": [
      "ecbb59a48419f30c",
+     "3dffea53a0493749"
+    ]
+   },
+   {
+    "text": "音楽フェスティバル「Rock for People 2027」のラインナップが発表され、blink-182らの出演が明らかになった。",
+    "ids": [
      "36a75c13da61dc23"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-22T22:28:58.372450+09:00",
-  "generated_at": "2026-12-25T22:28:59.920373+09:00",
-  "article_count": 23,
-  "sig": "fb831a32fc5c"
+  "from": "2026-12-23T07:40:58.727437+09:00",
+  "generated_at": "2026-12-26T07:41:00.095830+09:00",
+  "article_count": 18,
+  "sig": "f09ba4382ddf"
  },
  "items": [
   {
@@ -6552,147 +6552,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "0f3f0f4fdf0b918d",
-   "url": "https://www.loudhailermagazine.com/concert-reviews/the-offspring-at-sema-fest-in-las-vegas-nv",
-   "title_original": "The Offspring at SEMA FEST in Las Vegas, NV",
-   "source": "Loud Hailer Magazine",
-   "image": "https://www.loudhailermagazine.com/wp-content/uploads/2026/11/Header-Offspring-SEMAFEST-LasVegas-NV-20261106-ABuckler.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T21:27:47+00:00",
-   "title_ja": "The OffspringがラスベガスのSEMA FESTに出演",
-   "summary_ja": "The Offspringがネバダ州ラスベガスで開催されたSEMA FESTでライブパフォーマンスを披露した。",
-   "category": "ライブ・ツアー",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "04ecd7de4588f61b",
-   "url": "https://www.vice.com/en/article/fall-out-boy-recruits-two-legendary-rock-bands-for-career-biggest-world-tour",
-   "title_original": "Fall Out Boy Recruits Two Legendary Rock Bands for Career-Biggest World Tour",
-   "source": "VICE",
-   "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/Web_Photo_Editor-2026-11-10T114402.194.jpg?w=1200",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T18:12:54+00:00",
-   "title_ja": "Fall Out Boy、キャリア最大規模のツアーに伝説的バンドを招集",
-   "summary_ja": "Fall Out Boyがキャリア最大規模となるワールドツアーに向けて、伝説的なロックバンド2組をサポートとして迎えることを発表した。",
-   "category": "ライブ・ツアー",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "5173f3904da05d40",
-   "url": "https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
-   "title_original": "Fall Out Boy announces 2027 Twilight Of The Punks headline world tour & returns with highly anticipated new single \"aces\"",
-   "source": "MLB.com",
-   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/uu54gz1resvkulttlgie.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T18:02:22.198000+00:00",
-   "title_ja": "Fall Out Boyが2027年ワールドツアーと新曲を発表",
-   "summary_ja": "Fall Out Boyが2027年のワールドツアー「Twilight Of The Punks」の開催と、待望の新曲「aces」のリリースを発表した。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "8d29ab12840c93f6",
-   "url": "https://963kklz.com/2026/11/10/the-offspring-bring-a-punk-rock-countdown-to-the-venetian-theatre-on-new-years-eve",
-   "title_original": "The Offspring Bring a Punk Rock Countdown to The Venetian Theatre on New Year’s Eve",
-   "source": "96.3 KKLZ",
-   "image": "https://963kklz.com/uploads/2026/11/GettyImages-2105282644.jpg?auto=webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T15:34:24+00:00",
-   "title_ja": "The Offspringが大晦日にベネチアンでライブ",
-   "summary_ja": "The Offspringが、大晦日の夜にザ・ベネチアン・シアターにてパンク・ロックのカウントダウンライブを開催する。",
-   "category": "ライブ・ツアー",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "5f5e34715edeca39",
-   "url": "https://www.melodicmag.com/news/my-chemical-romance-earn-first-no-1-on-billboard-200-with-the-black-parade-20th-anniversary-edition",
-   "title_original": "My Chemical Romance earn first No. 1 on Billboard 200 with The Black Parade 20th anniversary edition",
-   "source": "MELODIC Magazine",
-   "image": "https://www.melodicmag.com/wp-content/uploads/2026/11/my-chemical-romance-the-black-parade-20th-anniversary-artwork.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T15:25:41+00:00",
-   "title_ja": "My Chemical Romanceがビルボード200で初の首位獲得",
-   "summary_ja": "My Chemical Romanceの『The Black Parade』20周年記念エディションが、ビルボード200アルバムチャートで自身初となる第1位を獲得した。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "7d063d0d19d6d955",
-   "url": "https://hit-channel.com/fall-out-boy-2027-tour-aces",
-   "title_original": "Fall Out Boy Release “ACES” and Announce 2027 Twilight of the Punks Tour",
-   "source": "Hit Channel",
-   "image": "https://hit-channel.com/wp-content/uploads/2026/11/fall-out-boy-twilight-of-the-punks-tour-2027.avif",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T15:05:33+00:00",
-   "title_ja": "Fall Out Boyが新曲発表と2027年ツアー決定",
-   "summary_ja": "Fall Out Boyが新曲「ACES」をリリースすると同時に、2027年の「Twilight of the Punks」ツアーの開催を発表した。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "29ed1c7ff7d84e8c",
-   "url": "https://www.reutersconnect.com/item/billie-joe-armstrong-from-rock-band-green-day-walks-by-fans-on-the-day-the-band-unveils-its-star-on-the-hollywood-walk-of-fame-in-los-angeles/dGFnOnJldXRlcnMuY29tLDIwMjU6bmV3c21sX01SUFJDMjc5RUFHOFFRSA?lastViewed=dGFnOnJldXRlcnMuY29tLDIwMjU6bmV3c21sX1JDMjc5RUExSE1PSQ&position=1",
-   "title_original": "Licensable picture: Billie Joe Armstrong from rock band Green Day walks by fans on the day the band unveils its star on the Hollywood Walk of Fame in Los Angeles",
-   "source": "Reuters Connect",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T14:04:36+00:00",
-   "title_ja": "Billie Joe Armstrong、ハリウッドの星獲得記念式典に登場",
-   "summary_ja": "Green DayのBillie Joe Armstrongが、バンドのハリウッド・ウォーク・オブ・フェーム殿堂入りを祝う式典に姿を見せ、ファンの前に現れた。",
-   "category": "チャート・受賞",
-   "band": "Green Day",
-   "artists": [
-    "Billie Joe Armstrong",
-    "Green Day"
-   ],
-   "japan": false,
-   "importance": 4,
    "detail_tries": 2
   }
  ]
