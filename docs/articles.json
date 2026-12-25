@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T07:40:37.730333+09:00",
+ "updated_at": "2026-12-25T14:35:27.135155+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -115,7 +115,6 @@
   "Malay Mail",
   "Manila Bulletin",
   "Manila Standard",
-  "Men's Journal",
   "Metal Insider",
   "MojaNiderlandia.pl",
   "Music and Gigs",
@@ -217,11 +216,9 @@
   "chorus.fm",
   "deeparrival.com",
   "https://www.totalmk.co.uk/",
-  "iHeart",
   "idobi",
   "indienative",
   "mxdwn Music",
-  "stephanelarue.com",
   "www.madridcitytourism.com",
   "www.wecb.fm",
   "山陽新聞",
@@ -230,58 +227,73 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 317,
- "detail_count": 228,
+ "count": 314,
+ "detail_count": 225,
  "digest": {
-  "headline": "パンク・ロック界の最新動向と年末の特別企画まとめ",
+  "headline": "パンク界の最新動向：大晦日ライブの代役発表とレジェンドの動き",
   "points": [
    {
-    "text": "Green Dayの初期を支えたバークレーの老舗パンク会場が40周年を迎え、名盤Dookieに関連する特製機材も登場しました。",
+    "text": "The Offspringの大晦日公演にて、体調不良のNoodlesの代役としてSum 41のDeryck Whibleyが参加します。また、Smashing Pumpkinsの公演にもMy Chemical RomanceのFrank Ieroが代役として出演します。",
+    "ids": [
+     "bca1ef06836dfcc1",
+     "056970070ed61555",
+     "d0a5964beb25a405"
+    ]
+   },
+   {
+    "text": "Green Dayに関連して、キャリア初期を支えたバークレーのパンク会場が40周年を迎え、名盤「Dookie」仕様の4×12キャビネットなどの新アイテム情報も公開されました。",
     "ids": [
      "346dcd768910c8dd",
      "1d265272eaaa0bc7"
     ]
    },
    {
-    "text": "The Offspringの大晦日ラスベガス公演に、健康上の理由で不在となるNoodlesの代役としてSum 41のDeryck Whibleyが参加します。",
-    "ids": [
-     "bca1ef06836dfcc1",
-     "056970070ed61555",
-     "4042a76dcd9ca37b"
-    ]
-   },
-   {
-    "text": "Bad Religionが新作アルバムに向けて15曲を書き下ろし、初期ハードコアについての回想や学術書籍の発売予定も伝えられています。",
+    "text": "Bad Religionが新作に向けて15曲を書き下ろし、2027年にはバンドをテーマにした学術書籍も発売予定。Brett Gurewitzは初期ハードコアの記憶を語りました。",
     "ids": [
      "ecbb59a48419f30c",
-     "272da3db73d6abe4",
-     "3dffea53a0493749"
+     "3dffea53a0493749",
+     "272da3db73d6abe4"
     ]
    },
    {
-    "text": "Blink-182はRock for People 2027やチェコ公演への出演が予定され、パリ公演の情報も公開されています。",
+    "text": "Blink-182は「Rock for People 2027」への出演やパリ公演が決定。Fall Out Boyは新曲「ACES」を発表し、Weezerはライブ映像を公開するなど各バンドが活発です。",
     "ids": [
      "36a75c13da61dc23",
-     "8a073c3ad9f7eaf6",
-     "11c47bdeca88482f"
-    ]
-   },
-   {
-    "text": "WeezerはNikki Monningerをゲストに迎えたライブ映像を公開し、Fall Out Boyは新曲ACESの魅力を伝えています。",
-    "ids": [
      "01e315f6a09b2311",
-     "d1c2036aecc9fc9f",
-     "268d430d2d650baa"
+     "8a073c3ad9f7eaf6"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-22T07:40:51.523591+09:00",
-  "generated_at": "2026-12-25T07:40:53.496162+09:00",
+  "from": "2026-12-22T14:35:59.937720+09:00",
+  "generated_at": "2026-12-25T14:36:02.076401+09:00",
   "article_count": 22,
-  "sig": "5f9d3c7af7b0"
+  "sig": "96ce7acf67e2"
  },
  "items": [
+  {
+   "id": "d0a5964beb25a405",
+   "url": "https://amass.jp/193759",
+   "title_original": "2026年大晦日公演 オフスプリングにSUM 41のデリック・ウィブリーが、スマパンにマイ・ケミカル・ロマンスのフランク・アイイアロが代役参加",
+   "source": "amass",
+   "image": "https://amassing2.sakura.ne.jp/image/jacket/large/2026b/143697.jpg",
+   "lang": "ja",
+   "region": "jp",
+   "published": "2026-12-25T02:06:00+00:00",
+   "title_ja": "大晦日公演でThe OffspringにDeryck Whibleyが、Smashing PumpkinsにFrank Ieroが参加",
+   "summary_ja": "2026年大晦日の公演において、The OffspringのステージにSum 41のDeryck Whibleyが、Smashing PumpkinsのステージにMy Chemical RomanceのFrank Ieroが、それぞれ代役ギタリストとして参加することが発表されました。",
+   "category": "ライブ・ツアー",
+   "band": "The Offspring",
+   "artists": [
+    "The Offspring",
+    "Sum 41",
+    "Deryck Whibley",
+    "Frank Iero"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "346dcd768910c8dd",
    "url": "https://www.berkeleyside.org/2026/12/24/924-gilman",
@@ -383,7 +395,7 @@
    ],
    "japan": false,
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "4042a76dcd9ca37b",
@@ -6755,87 +6767,6 @@
    "japan": false,
    "importance": 2,
    "detail_tries": 2
-  },
-  {
-   "id": "b2bcf48906075508",
-   "url": "https://stephanelarue.com/en/my-chemical-romance-lands-first-no-1-album-as-the-black-parade-tops-chart-20-years-on",
-   "title_original": "My Chemical Romance lands first No. 1 album as The Black Parade tops chart 20 years on",
-   "source": "stephanelarue.com",
-   "image": "https://stephanelarue.com/wp-content/uploads/2026/11/my-chemical-romance-lands-first-no-1-album-as-the-black-parade-tops-chart-20-yea-1536x864.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-10T02:47:59+00:00",
-   "title_ja": "My Chemical Romanceが『The Black Parade』で初の首位を獲得",
-   "summary_ja": "My Chemical Romanceの名盤『The Black Parade』が、発売から20年を経てついにチャートのトップに立ち、初の1位を記録した。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "f8bc5f60bbff5853",
-   "url": "https://www.iheart.com/alternate/amp/2026-11-09-fall-out-boy-drop-new-single-aces-announce-2027-stadium-tour",
-   "title_original": "Fall Out Boy Drop New Single 'ACES' & Announce 2027 Stadium Tour",
-   "source": "iHeart",
-   "image": "https://i.iheart.com/v3/re/new_assets/6af2010bee9936b2938a4178?ops=gravity(%22north%22),fit(1200,675),quality(65)",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T23:38:00+00:00",
-   "title_ja": "Fall Out Boyが新曲「ACES」配信とツアー発表",
-   "summary_ja": "Fall Out Boyが新曲「ACES」をリリースし、あわせて2027年の大規模なスタジアムツアーの開催を発表した。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "8418570146ea73fa",
-   "url": "https://www.mensjournal.com/news/fall-out-boy-2027-stadium-tour-offspring-good-charlotte",
-   "title_original": "2000s Rock Band Announces Massive 2027 Stadium Tour With The Offspring and Good Charlotte",
-   "source": "Men's Journal",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T23:36:46+00:00",
-   "title_ja": "2000年代ロックバンドが巨大ツアーを発表",
-   "summary_ja": "2000年代を代表するロックバンドが、The OffspringやGood Charlotteと共に2027年の大規模スタジアムツアーを行うことを発表した。",
-   "category": "ライブ・ツアー",
-   "band": "その他",
-   "artists": [
-    "The Offspring",
-    "Good Charlotte"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "4d96758d1b69719d",
-   "url": "https://bluntmag.com.au/music/fall-out-boy-aces-2027-twilight-of-the-punks-tour",
-   "title_original": "Fall Out Boy Release ‘ACES’ And Announce Huge 2027 Tour",
-   "source": "Blunt Magazine",
-   "image": "https://images-1.bluntmag.com.au/cdn-cgi/image/f=auto,quality=80,fit=scale-down/https://images-1.bluntmag.com.au/uploads/2026/11/fall-out-boy-pamela-littky-2023-39f6d798675bc993b927357d763022d8.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-09T22:53:26+00:00",
-   "title_ja": "Fall Out Boyが新曲「ACES」のリリースと大規模な2027年ツアーを発表",
-   "summary_ja": "Fall Out Boyが新曲「ACES」をリリースすると同時に、2027年に向けた大規模なワールドツアーの開催を発表した。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 5,
-   "has_detail": true
   }
  ]
 }
