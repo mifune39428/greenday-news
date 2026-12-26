@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T21:46:39.388758+09:00",
+ "updated_at": "2026-12-27T06:37:55.791969+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -93,7 +93,6 @@
   "Interview Magazine",
   "JD Supra",
   "JamBase",
-  "Jambands.com",
   "K104.7",
   "KRFO-AM",
   "KarloBag.eu",
@@ -121,7 +120,6 @@
   "NST Online",
   "Neon Music",
   "New Noise Magazine",
-  "New York Post",
   "NewsBreak: Local News & Alerts",
   "Newswav",
   "Noise11",
@@ -171,6 +169,7 @@
   "The Honey POP",
   "The Hype Magazine",
   "The Indy Review",
+  "The Metalverse",
   "The Mosh Network",
   "The Moshville Times",
   "The Music Universe",
@@ -218,46 +217,62 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 300,
- "detail_count": 216,
+ "count": 296,
+ "detail_count": 212,
  "digest": {
-  "headline": "The Offspring代役出演やGreen Day話題",
+  "headline": "The Offspringの代役公演やBad Religionの新作情報など",
   "points": [
    {
-    "text": "The Offspringが大晦日ライブでNoodlesの代役としてSum 41のDeryck Whibleyを迎える。",
+    "text": "The OffspringのNoodlesが健康上の問題でライブを欠場し、大晦日のラスベガス公演などの代役としてSum 41のDeryck Whibleyが参加することが発表された。",
     "ids": [
      "bca1ef06836dfcc1",
-     "056970070ed61555",
-     "d0a5964beb25a405"
+     "d0a5964beb25a405",
+     "18ef5562d9571a60"
     ]
    },
    {
-    "text": "Bad Religionが次回作に向けた新曲15曲をすでに書き上げている。",
+    "text": "Bad Religionが次回作に向けた新曲をすでに15曲書き上げていることが伝えられ、さらに2027年の出版に向けて学術的な書籍の制作も明らかになった。",
     "ids": [
-     "ecbb59a48419f30c"
+     "ecbb59a48419f30c",
+     "3dffea53a0493749"
     ]
    },
    {
-    "text": "blink-182が2027年開催の音楽フェス「Rock for People 2027」に出演する。",
+    "text": "Green Dayの初期を支えたバークレーの老舗パンククラブが40周年を迎えたほか、My Chemical Romanceの『Danger Days』に関する拡張ニュースが伝えられた。",
     "ids": [
-     "36a75c13da61dc23",
-     "8a073c3ad9f7eaf6"
-    ]
-   },
-   {
-    "text": "Green Dayを輩出したバークレーのパンク会場が40周年を迎えた。",
-    "ids": [
-     "346dcd768910c8dd"
+     "346dcd768910c8dd",
+     "4d85cf2fe06fdf1c"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-23T21:46:41.588262+09:00",
-  "generated_at": "2026-12-26T21:47:59.108750+09:00",
-  "article_count": 13,
-  "sig": "0e699c0e5438"
+  "from": "2026-12-24T06:38:03.224428+09:00",
+  "generated_at": "2026-12-27T06:38:04.861166+09:00",
+  "article_count": 10,
+  "sig": "382066b1196f"
  },
  "items": [
+  {
+   "id": "5033442ee6145dfc",
+   "url": "https://www.themetalverse.net/noodles-offspring-health-deryck-whibley",
+   "title_original": "Why Noodles Isn't Playing With The Offspring Right Now",
+   "source": "The Metalverse",
+   "image": "https://storage.ghost.io/c/60/70/60704230-225f-4e1e-97b0-46ab38fbc08d/content/images/size/w1200/2026/12/1280px-2017_RiP_-_Sum_41_-_Deryck_Whibley_-_by_2eight_-_DSC6.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-26T17:00:00+00:00",
+   "title_ja": "The OffspringのNoodlesが現在のライブを欠場している理由",
+   "summary_ja": "The OffspringのギタリストであるNoodlesが、現在なぜバンドのライブに参加していないのかについて伝える記事。",
+   "category": "メンバー・発言",
+   "band": "The Offspring",
+   "artists": [
+    "Noodles",
+    "The Offspring"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "d0a5964beb25a405",
    "url": "https://amass.jp/193759",
@@ -512,6 +527,26 @@
    "japan": false,
    "importance": 2,
    "detail_tries": 2
+  },
+  {
+   "id": "aedb04e420764d17",
+   "url": "https://chorus.fm/news/green-day-inspired-nimrods-now-streaming",
+   "title_original": "Green Day Inspired ‘Nimrods’ Now Streaming",
+   "source": "chorus.fm",
+   "image": "https://chorus.fm/wp-content/uploads/2023/08/Green-Day.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-23T16:31:25+00:00",
+   "title_ja": "Green Dayにインスパイアされた『Nimrods』が配信開始",
+   "summary_ja": "Green Dayから影響を受けた作品である『Nimrods』のストリーミング配信がスタートしたことを伝えるニュース。",
+   "category": "新曲・新作",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "36a75c13da61dc23",
@@ -6339,133 +6374,6 @@
     "blink-182",
     "Bring Me The Horizon",
     "Evanescence"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "6d7c4b85b156bd5c",
-   "url": "https://jambands.com/news/dua-lipa-tame-impala-sza-daddy-yankee-justice-madonna-weezer-phoebe-bridgers-leon-bridges-angine-de-poitrine-and-more-to-play-coachella",
-   "title_original": "Dua Lipa, Tame Impala, SZA, Daddy Yankee, Justice, Madonna, Weezer, Phoebe Bridgers, Leon Bridges, Angine de Poitrine and More to Play Coachella",
-   "source": "Jambands.com",
-   "image": "https://lede-admin.jambands.com/wp-content/uploads/sites/75/2026/11/coachella-2027-poster.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T21:12:16+00:00",
-   "title_ja": "WeezerやDua Lipaらがコーチェラ出演へ",
-   "summary_ja": "大規模音楽フェス「Coachella」の出演アーティストが発表され、Weezerをはじめ、Dua LipaやTame Impala、SZAら豪華な面々がラインナップに名を連ねた。",
-   "category": "フェス出演",
-   "band": "Weezer",
-   "artists": [
-    "Weezer",
-    "Dua Lipa",
-    "Tame Impala",
-    "SZA"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "5f38e84dc2da3c99",
-   "url": "https://www.thehypemagazine.com/2026/11/11/weezer-legends-of-live-billboard-summit-2026",
-   "title_original": "Weezer Earns Legends of Live Honor at Billboard Summit, Reflects on 20th Album and Arena Return",
-   "source": "The Hype Magazine",
-   "image": "https://www.thehypemagazine.com/wp-content/uploads/2026/11/weezer-legends-of-live-billboard-summit-2026.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T20:37:02+00:00",
-   "title_ja": "Weezerがビルボード・サミットでレジェンド・オブ・ライヴ賞を受賞",
-   "summary_ja": "ビルボード・サミットにてWeezerがLegends of Live Honorを受賞した。アリーナ公演への復帰や新作アルバムを振り返っている。",
-   "category": "チャート・受賞",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "e11e56489f23feeb",
-   "url": "https://www.buzz-music.com/post/fall-out-boy-announces-massive-2027-stadium-tour",
-   "title_original": "Fall Out Boy Announces Massive 2027 Stadium Tour With The Offspring, Good Charlotte, and The Story So Far",
-   "source": "buzzmusic",
-   "image": "https://static.wixstatic.com/media/1f70b2_43646face90f446e8364f6bbfb88016b~mv2.jpg/v1/fill/w_1504,h_840,al_c,q_85/1f70b2_43646face90f446e8364f6bbfb88016b~mv2.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T19:00:04.215000+00:00",
-   "title_ja": "Fall Out Boyが2027年の大規模スタジアムツアーを発表",
-   "summary_ja": "Fall Out Boyが2027年に大規模なスタジアムツアーを開催すると発表しました。ツアーにはThe Offspring、Good Charlotte、The Story So Farが同行します。",
-   "category": "ライブ・ツアー",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy",
-    "The Offspring",
-    "Good Charlotte",
-    "The Story So Far"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "dfb1b6155759507c",
-   "url": "https://nypost.com/2026/11/11/us-news/fall-out-boy-performs-surprise-pop-up-show-in-los-angeles-mall",
-   "title_original": "Legendary 2000s rockers Fall Out Boy perform surprise pop-up show in Los Angeles mall",
-   "source": "New York Post",
-   "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/148365248.jpg?quality=75&strip=all&w=1024",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T18:54:18+00:00",
-   "title_ja": "Fall Out Boyがロサンゼルスのモールでサプライズライブ",
-   "summary_ja": "Fall Out Boyがロサンゼルスのショッピングモールでサプライズのポップアップライブを行い、ファンを驚かせました。",
-   "category": "ライブ・ツアー",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "6e24f825b7f1fef4",
-   "url": "https://www.vice.com/en/article/fall-out-boy-shock-fans-with-intimate-mall-performance-after-announcing-massive-world-tour",
-   "title_original": "Fall Out Boy Shock Fans With Intimate Mall Performance After Announcing Massive World Tour",
-   "source": "VICE",
-   "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/Fall-Out-Boy.jpg?w=1200",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T17:56:05+00:00",
-   "title_ja": "Fall Out Boyが大規模ツアー発表後にモールで急遽ライブ",
-   "summary_ja": "大規模なワールドツアーの発表に続き、Fall Out Boyがモールでの小規模なシークレットライブを行いファンを驚かせました。",
-   "category": "ライブ・ツアー",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "854fbb4dc98aa460",
-   "url": "https://www.thatericalper.com/2026/11/11/aftershock-announces-2027-dates-following-massive-180000-fan-celebration-with-tool-and-my-chemical-romance",
-   "title_original": "Aftershock Announces 2027 Dates Following Massive 180,000-Fan Celebration With Tool And My Chemical Romance",
-   "source": "That Eric Alper",
-   "image": "https://www.thatericalper.com/wp-content/uploads/2026/11/download-2026-11-11T121239.485.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T17:13:41+00:00",
-   "title_ja": "Aftershockフェスが2027年の開催日程を発表",
-   "summary_ja": "ToolやMy Chemical Romanceらが出演して大盛況となったAftershockフェスが、2027年の開催日程を新たに発表しました。",
-   "category": "フェス出演",
-   "band": "My Chemical Romance",
-   "artists": [
-    "Tool",
-    "My Chemical Romance"
    ],
    "japan": false,
    "importance": 4,
