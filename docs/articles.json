@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T14:30:37.158916+09:00",
+ "updated_at": "2026-12-26T21:46:39.388758+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -218,44 +218,44 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 301,
- "detail_count": 217,
+ "count": 300,
+ "detail_count": 216,
  "digest": {
-  "headline": "パンクシーンの最新動向と年末年始のトピックス",
+  "headline": "The Offspring代役出演やGreen Day話題",
   "points": [
    {
-    "text": "The OffspringのNoodlesの代役として、Sum 41のDeryck Whibleyが大晦日のラスベガス公演に参加する。",
+    "text": "The Offspringが大晦日ライブでNoodlesの代役としてSum 41のDeryck Whibleyを迎える。",
     "ids": [
      "bca1ef06836dfcc1",
      "056970070ed61555",
-     "99e491bb73fe9dbb"
+     "d0a5964beb25a405"
     ]
    },
    {
-    "text": "Bad Religionが次回作に向けた新曲をすでに15曲書き上げているほか、学術書籍が2027年に発売予定である。",
+    "text": "Bad Religionが次回作に向けた新曲15曲をすでに書き上げている。",
     "ids": [
-     "ecbb59a48419f30c",
-     "3dffea53a0493749"
+     "ecbb59a48419f30c"
     ]
    },
    {
-    "text": "音楽フェスティバル「Rock for People 2027」のラインナップが発表され、blink-182らの出演が明らかになった。",
+    "text": "blink-182が2027年開催の音楽フェス「Rock for People 2027」に出演する。",
     "ids": [
-     "36a75c13da61dc23"
+     "36a75c13da61dc23",
+     "8a073c3ad9f7eaf6"
     ]
    },
    {
-    "text": "My Chemical Romanceの名盤『Danger Days』の拡張に関するニュースが伝えられている。",
+    "text": "Green Dayを輩出したバークレーのパンク会場が40周年を迎えた。",
     "ids": [
-     "4d85cf2fe06fdf1c"
+     "346dcd768910c8dd"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-23T14:30:38.942600+09:00",
-  "generated_at": "2026-12-26T14:30:41.512173+09:00",
-  "article_count": 15,
-  "sig": "358f5f7e2281"
+  "from": "2026-12-23T21:46:41.588262+09:00",
+  "generated_at": "2026-12-26T21:47:59.108750+09:00",
+  "article_count": 13,
+  "sig": "0e699c0e5438"
  },
  "items": [
   {
@@ -6469,26 +6469,6 @@
    ],
    "japan": false,
    "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "d22d59d1711d2c27",
-   "url": "https://bluntmag.com.au/news/weezer-reveal-the-thinking-behind-their-arena-shows-as-australian-tour-approaches",
-   "title_original": "Weezer Reveal The Thinking Behind Their Arena Shows As Australian Tour Approaches",
-   "source": "Blunt Magazine",
-   "image": "https://images-1.bluntmag.com.au/cdn-cgi/image/f=auto,quality=80,fit=scale-down/https://images-1.bluntmag.com.au/uploads/2026/11/Weezer_The_Gathering_Tour-b08d0c8ece4837dee8805530117922ad.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T08:40:19+00:00",
-   "title_ja": "Weezer、オーストラリアツアーを前にアリーナ公演の演出意図を語る",
-   "summary_ja": "オーストラリアツアーの開催を控えるWeezerが、近年のアリーナ公演における演出やステージングの思考プロセスを明かした。",
-   "category": "メンバー・発言",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
    "has_detail": true
   }
  ]
