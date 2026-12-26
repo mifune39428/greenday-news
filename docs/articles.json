@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T07:40:54.025544+09:00",
+ "updated_at": "2026-12-26T14:30:37.158916+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -180,7 +180,6 @@
   "The Press",
   "The Prospector – Assayer of Student Opinion.",
   "The Rock Revival",
-  "The Straits Times",
   "Tuko News",
   "UK Festival Guides",
   "Ubisoft",
@@ -219,13 +218,13 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 304,
- "detail_count": 219,
+ "count": 301,
+ "detail_count": 217,
  "digest": {
-  "headline": "パンクシーンの最新動向：年末ライブや新曲情報が続々",
+  "headline": "パンクシーンの最新動向と年末年始のトピックス",
   "points": [
    {
-    "text": "The Offspringの大晦日ラスベガス公演に、Noodlesの代役としてSum 41のDeryck Whibleyがギタリストとして参加する。",
+    "text": "The OffspringのNoodlesの代役として、Sum 41のDeryck Whibleyが大晦日のラスベガス公演に参加する。",
     "ids": [
      "bca1ef06836dfcc1",
      "056970070ed61555",
@@ -233,13 +232,7 @@
     ]
    },
    {
-    "text": "Green Dayの初期を支えたバークレーの老舗パンククラブが、40周年を迎えた現在も変わらぬ魅力を放っていると報じられた。",
-    "ids": [
-     "346dcd768910c8dd"
-    ]
-   },
-   {
-    "text": "Bad Religionが次回作に向けた新曲15曲を書き上げ、2027年にはバンドをテーマにした学術書籍の発売も予定されている。",
+    "text": "Bad Religionが次回作に向けた新曲をすでに15曲書き上げているほか、学術書籍が2027年に発売予定である。",
     "ids": [
      "ecbb59a48419f30c",
      "3dffea53a0493749"
@@ -250,13 +243,19 @@
     "ids": [
      "36a75c13da61dc23"
     ]
+   },
+   {
+    "text": "My Chemical Romanceの名盤『Danger Days』の拡張に関するニュースが伝えられている。",
+    "ids": [
+     "4d85cf2fe06fdf1c"
+    ]
    }
   ],
   "days": 3,
-  "from": "2026-12-23T07:40:58.727437+09:00",
-  "generated_at": "2026-12-26T07:41:00.095830+09:00",
-  "article_count": 18,
-  "sig": "f09ba4382ddf"
+  "from": "2026-12-23T14:30:38.942600+09:00",
+  "generated_at": "2026-12-26T14:30:41.512173+09:00",
+  "article_count": 15,
+  "sig": "358f5f7e2281"
  },
  "items": [
   {
@@ -6491,68 +6490,6 @@
    "japan": false,
    "importance": 3,
    "has_detail": true
-  },
-  {
-   "id": "40ba6b307b474bcd",
-   "url": "https://cnalifestyle.channelnewsasia.com/entertainment/my-chemical-romance-singapore-concert-black-parade-november-2026-591546",
-   "title_original": "My Chemical Romance in Singapore: MCR resurrects The Black Parade in an elaborate theatrical production",
-   "source": "CNA Lifestyle",
-   "image": "https://dam.mediacorp.sg/image/upload/s--Lq2lzBuG--/c_crop,h_562,w_1000,x_0,y_103/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/seattle_my_chemical_romance_tour_48246.jpg?itok=cEXyj03r",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T05:25:00+00:00",
-   "title_ja": "My Chemical Romanceがシンガポール公演を開催",
-   "summary_ja": "My Chemical Romanceがシンガポールで「The Black Parade」を再現する劇場型の壮大なライブを行った。",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "7024b3382731a5ca",
-   "url": "https://www.straitstimes.com/life/entertainment/long-live-the-black-parade-my-chemical-romance-thrill-with-dystopian-theatrics-at-singapore-show",
-   "title_original": "Long live The Black Parade: My Chemical Romance thrill with dystopian theatrics at Singapore show",
-   "source": "The Straits Times",
-   "image": "https://cassette.sphdigital.com.sg/image/straitstimes/ce5586a5ec7cd08c2a7748c23d635d7021dcbdf37763fb81f932e6d442842afa?t=og",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T03:56:00+00:00",
-   "title_ja": "MCRがシンガポール公演で圧倒的な演劇的ステージを披露",
-   "summary_ja": "シンガポールで行われたMy Chemical Romanceの公演は、ディストピアをテーマにした演劇的な演出で観客を魅了した。",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "e0ab82e191b9ba54",
-   "url": "https://www.kerrang.com/angine-de-poitrine-weezer-maneskin-la-dispute-and-more-announced-for-coachella-2027",
-   "title_original": "Angine de Poitrine, Weezer, Måneskin, La Dispute and more announced for Coachella 2027",
-   "source": "Kerrang!",
-   "image": "https://transforms.kerrang.com/production/images/2026/11/angine-de-potirine-dustin-rabin-october-2026.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1794405937&s=c87c634923db23c8e4149db5def35cbf",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-11T00:00:00+00:00",
-   "title_ja": "Coachella 2027の出演者が発表、Weezerら決定",
-   "summary_ja": "2027年開催のCoachellaフェスティバルにWeezer、Angine de Poitrine、Måneskin、La Disputeらの出演がアナウンスされた。（2026年11月12日更新）",
-   "category": "フェス出演",
-   "band": "Weezer",
-   "artists": [
-    "Weezer",
-    "Måneskin",
-    "La Dispute"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
   }
  ]
 }
