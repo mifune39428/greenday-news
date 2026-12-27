@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T06:37:55.791969+09:00",
+ "updated_at": "2026-12-27T14:20:04.643937+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -180,7 +180,6 @@
   "The Prospector – Assayer of Student Opinion.",
   "The Rock Revival",
   "Tuko News",
-  "UK Festival Guides",
   "Ubisoft",
   "Ultimate Guitar",
   "V13 Media",
@@ -217,28 +216,28 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 296,
- "detail_count": 212,
+ "count": 294,
+ "detail_count": 211,
  "digest": {
-  "headline": "The Offspringの代役公演やBad Religionの新作情報など",
+  "headline": "The Offspringの代役公演やBad Religionの新作情報などが到",
   "points": [
    {
-    "text": "The OffspringのNoodlesが健康上の問題でライブを欠場し、大晦日のラスベガス公演などの代役としてSum 41のDeryck Whibleyが参加することが発表された。",
+    "text": "The OffspringのNoodlesの体調不良によるライブ欠場を受け、代役としてSum 41のDeryck Whibleyが年末の大晦日公演などに参加することが発表された。",
     "ids": [
      "bca1ef06836dfcc1",
-     "d0a5964beb25a405",
-     "18ef5562d9571a60"
+     "5033442ee6145dfc",
+     "d0a5964beb25a405"
     ]
    },
    {
-    "text": "Bad Religionが次回作に向けた新曲をすでに15曲書き上げていることが伝えられ、さらに2027年の出版に向けて学術的な書籍の制作も明らかになった。",
+    "text": "Bad Religionが次回の新作アルバムに向けてすでに15曲を書き下ろしていることや、2027年の出版に向けて学術的な書籍が制作されていることが明らかになった。",
     "ids": [
      "ecbb59a48419f30c",
      "3dffea53a0493749"
     ]
    },
    {
-    "text": "Green Dayの初期を支えたバークレーの老舗パンククラブが40周年を迎えたほか、My Chemical Romanceの『Danger Days』に関する拡張ニュースが伝えられた。",
+    "text": "Green Dayの初期を支えたバークレーの老舗パンク会場が40周年を迎えたことや、My Chemical Romanceの名盤の拡張に関するニュースが伝えられた。",
     "ids": [
      "346dcd768910c8dd",
      "4d85cf2fe06fdf1c"
@@ -246,10 +245,10 @@
    }
   ],
   "days": 3,
-  "from": "2026-12-24T06:38:03.224428+09:00",
-  "generated_at": "2026-12-27T06:38:04.861166+09:00",
-  "article_count": 10,
-  "sig": "382066b1196f"
+  "from": "2026-12-24T14:20:06.594703+09:00",
+  "generated_at": "2026-12-27T14:20:25.426740+09:00",
+  "article_count": 9,
+  "sig": "72458868dfb3"
  },
  "items": [
   {
@@ -546,7 +545,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "36a75c13da61dc23",
@@ -6334,50 +6333,6 @@
    "japan": false,
    "importance": 3,
    "detail_tries": 2
-  },
-  {
-   "id": "f487014bc0809383",
-   "url": "https://www.kerrang.com/download-announce-headliners-bring-me-the-horizon-blink-182-evanescence-and-loads-more-bands",
-   "title_original": "Download announce headliners Bring Me The Horizon, blink-182, Evanescence and loads more bands",
-   "source": "Kerrang!",
-   "image": "https://transforms.kerrang.com/production/images/BMTH-GobinderJhitta-2026-10.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1782471672&s=7bb68ca214d58349cb99e3723f76c464",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-12T00:00:00+00:00",
-   "title_ja": "Downloadフェスが2027年のヘッドライナーを発表",
-   "summary_ja": "Download Festivalが2027年のヘッドライナーとしてBring Me The Horizon、blink-182、Evanescenceら多数のバンドを発表した。",
-   "category": "ライブ・ツアー",
-   "band": "Blink-182",
-   "artists": [
-    "Bring Me The Horizon",
-    "blink-182",
-    "Evanescence"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "745c4aeed116526b",
-   "url": "https://www.ukfestivalguides.com/news/12112026/download-festival-2027-reveals-blink-182-bmth-and-evanescence",
-   "title_original": "Download Festival 2027 Lineup Revealed, Blink-182, BMTH & Evanescence",
-   "source": "UK Festival Guides",
-   "image": "https://images.ukfestivalguides.com/news_images/download-festival-2027-reveals-blink-182-bmth-and-evanescenc-493474b6.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-12T00:00:00+00:00",
-   "title_ja": "Download Festival 2027の出演アーティストが明らかに",
-   "summary_ja": "イギリスのロックフェスDownload Festival 2027のラインナップが公開され、blink-182やBMTH、Evanescenceが出演することが発表された。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "blink-182",
-    "Bring Me The Horizon",
-    "Evanescence"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
   }
  ]
 }
