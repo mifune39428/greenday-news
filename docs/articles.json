@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T21:57:48.656350+09:00",
+ "updated_at": "2026-12-28T07:01:28.815555+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -82,15 +82,14 @@
   "Ghost Cult Magazine",
   "Grunge",
   "Guitar World",
+  "Headline Planet",
   "Hockey.com",
   "Hoodline",
   "Howl.link",
   "IMDb",
   "INQUIRER.net USA",
-  "IQ Magazine",
   "Impericon",
   "IndulgExpress",
-  "Interview Magazine",
   "JD Supra",
   "JamBase",
   "K104.7",
@@ -127,7 +126,6 @@
   "Parade Magazine",
   "Paul Tan's Automotive News",
   "PhilNews",
-  "PhillyVoice",
   "Philstar Life",
   "Philstar.com",
   "PopCulture.com",
@@ -215,45 +213,84 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 293,
- "detail_count": 211,
+ "count": 290,
+ "detail_count": 208,
  "digest": {
-  "headline": "パンク界の最新ニュース：新曲制作やライブ代役出演など",
+  "headline": "年末のパンク・ロックシーン：各バンドの動向まとめ",
   "points": [
    {
-    "text": "The OffspringはNoodlesの欠場に伴い、大晦日公演等にSum 41のDeryck Whibleyが代役参加すると発表した。",
+    "text": "Fall Out Boyの楽曲「ACES」が、オルタナティブ・ラジオ・チャートで3週連続の首位をキープし好調を維持しています。",
     "ids": [
-     "bca1ef06836dfcc1",
-     "d0a5964beb25a405",
-     "5033442ee6145dfc"
+     "ebc76e5cf120691b"
     ]
    },
    {
-    "text": "Bad Religionが次回作のアルバムに向けて新曲をすでに15曲書き上げていることが伝えられた。",
+    "text": "The OffspringのNoodlesが現在のライブを欠場している理由が伝えられ、さらに大晦日公演にはSum 41のDeryck Whibleyが代役ギタリストとして参加することが発表されました。",
     "ids": [
-     "ecbb59a48419f30c"
+     "5033442ee6145dfc",
+     "d0a5964beb25a405"
     ]
    },
    {
-    "text": "Green Dayの初期の活動を支えたバークレーの老舗パンククラブが40周年を迎えた。",
+    "text": "Rockabye BabyがParamoreの楽曲12曲を収録した子守唄アルバムをリリースし、ブランド誕生20周年を祝っています。",
     "ids": [
-     "346dcd768910c8dd"
+     "ec44fc06285af33c"
     ]
    },
    {
-    "text": "My Chemical Romanceの名盤『Danger Days』の拡張に関するニュースが伝えられた。",
+    "text": "1996年に首位を獲得し、後にWeezerがカバーしたヒット曲の当時のチャート記録を振り返る記事が公開されました。",
     "ids": [
-     "4d85cf2fe06fdf1c"
+     "c4099e477af802e1"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-24T21:58:56.715800+09:00",
-  "generated_at": "2026-12-27T22:00:36.870161+09:00",
-  "article_count": 9,
-  "sig": "e4e18ce01273"
+  "from": "2026-12-25T07:01:56.369664+09:00",
+  "generated_at": "2026-12-28T07:02:12.686169+09:00",
+  "article_count": 5,
+  "sig": "f975578fd588"
  },
  "items": [
+  {
+   "id": "ebc76e5cf120691b",
+   "url": "https://headlineplanet.com/home/2026/12/27/fall-out-boys-aces-spends-3rd-week-as-alternative-radios-1-song",
+   "title_original": "Fall Out Boy’s “ACES” Spends 3rd Week As Alternative Radio’s #1 Song",
+   "source": "Headline Planet",
+   "image": "https://headlineplanet.com/home/wp-content/uploads/2026/12/Fall-Out-Boy-Aces.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-27T16:32:26+00:00",
+   "title_ja": "Fall Out Boyの「ACES」がオルタナティブラジオで3週連続1位",
+   "summary_ja": "Fall Out Boyの楽曲「ACES」が、オルタナティブ・ラジオ・チャートにて3週連続で首位をキープし好調を維持している。",
+   "category": "チャート・受賞",
+   "band": "Fall Out Boy",
+   "artists": [
+    "Fall Out Boy"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "ec44fc06285af33c",
+   "url": "https://www.thatericalper.com/2026/12/27/rockabye-baby-celebrates-20-years-by-turning-12-paramore-songs-into-lullabies",
+   "title_original": "Rockabye Baby Celebrates 20 Years By Turning 12 Paramore Songs Into Lullabies",
+   "source": "That Eric Alper",
+   "image": "https://www.thatericalper.com/wp-content/uploads/2026/12/download-2026-12-27T110838.585.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-27T16:09:14+00:00",
+   "title_ja": "Rockabye BabyがParamoreの子守唄アルバムをリリース",
+   "summary_ja": "乳幼児向けの子守唄アレンジで知られるRockabye Babyが、Paramoreの楽曲12曲を収録した作品でブランド誕生20周年を祝う。",
+   "category": "新曲・新作",
+   "band": "Paramore",
+   "artists": [
+    "Paramore"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
   {
    "id": "c4099e477af802e1",
    "url": "https://www.grunge.com/2348095/no-1-song-december-27-1996-un-break-my-heart-toni-braxton",
@@ -6205,113 +6242,6 @@
     "blink-182",
     "Bring Me The Horizon",
     "Evanescence"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "52e54f848106a4af",
-   "url": "https://consequence.net/2026/11/2027-download-festival-lineup",
-   "title_original": "2027 Download Festival Features blink-182, Bring Me the Horizon, Evanescence, Turnstile, and Faith No More",
-   "source": "Consequence",
-   "image": "https://consequence.net/wp-content/uploads/2026/11/Download-2027-featured.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-12T21:42:15+00:00",
-   "title_ja": "Download Festival 2027の出演者が発表、blink-182らが登場",
-   "summary_ja": "2027年に開催されるDownload Festivalのラインナップが発表され、blink-182、Bring Me The Horizon、Turnstileらの出演が明らかになった。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "blink-182",
-    "Bring Me The Horizon",
-    "Evanescence",
-    "Turnstile"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "595f867fb13d90c4",
-   "url": "https://www.rocknews.co.uk/download-line-up-2027",
-   "title_original": "Download Line Up 2027: blink-182, BMTH & Evanescence",
-   "source": "Rock News UK",
-   "image": "https://www.rocknews.co.uk/wp-content/uploads/2026/11/official-poster-andy.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-12T21:16:29+00:00",
-   "title_ja": "Blink-182らがDownload Festival 2027出演へ",
-   "summary_ja": "2027年開催のDownload Festivalにおいて、Blink-182、Bring Me The Horizon、Evanescenceがメインのヘッドライナーを担当する。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Bring Me The Horizon",
-    "Evanescence"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "64e31e459e9dbaf1",
-   "url": "https://www.interviewmagazine.com/music/my-chemical-romance-the-black-parade-20-anniversary-spotify-fan-zine",
-   "title_original": "My Chemical Romance Fans Welcome Us to The Black Parade",
-   "source": "Interview Magazine",
-   "image": "https://www.interviewmagazine.com/wp-content/uploads/2026/11/002511950002-scaled-e1794430919811.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-12T17:16:51+00:00",
-   "title_ja": "My Chemical Romanceファンが迎える黒のパレード",
-   "summary_ja": "My Chemical Romanceのファンコミュニティやライブに関する話題を取り上げたインタビュー記事。",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "3a81d583476a8195",
-   "url": "https://www.phillyvoice.com/fall-out-boy-offspring-good-charlotte-atlantic-city-beach-concert-2027",
-   "title_original": "Fall Out Boy, The Offspring and Good Charlotte will play Atlantic City beach concert in 2027",
-   "source": "PhillyVoice",
-   "image": "https://media.phillyvoice.com/media/images/FOB_Approved_Press_Press_Photo.2e16d0ba.fill-1200x630-c0.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-12T16:56:18.251340+00:00",
-   "title_ja": "Fall Out Boyらが2027年のアトランティックシティ公演に出演",
-   "summary_ja": "Fall Out Boy、The Offspring、Good Charlotteが2027年にアトランティックシティのビーチコンサートに出演する。",
-   "category": "ライブ・ツアー",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy",
-    "The Offspring",
-    "Good Charlotte"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "c1f91167a92a0a8c",
-   "url": "https://www.iqmagazine.com/2026/11/fall-out-boys-biggest-ever-global-run-among-latest-tour-announcements",
-   "title_original": "Fall Out Boy’s biggest-ever global run among latest tour announcements",
-   "source": "IQ Magazine",
-   "image": "https://www.iqmagazine.com/wp-content/uploads/2026/11/Fall-out-boy.jpeg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-12T15:17:24+00:00",
-   "title_ja": "Fall Out Boyがキャリア最大規模のワールドツアーを開催へ",
-   "summary_ja": "Fall Out Boyが、自身のキャリア最大規模となる世界ツアーの開催を発表した。世界中のファンに向けた大規模な公演を予定している。",
-   "category": "ライブ・ツアー",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
    ],
    "japan": false,
    "importance": 4,
