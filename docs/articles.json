@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T14:20:04.643937+09:00",
+ "updated_at": "2026-12-27T21:57:48.656350+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -80,10 +80,10 @@
   "GMA Network",
   "Gearnews.com",
   "Ghost Cult Magazine",
+  "Grunge",
   "Guitar World",
   "Hockey.com",
   "Hoodline",
-  "Horror Cult Films",
   "Howl.link",
   "IMDb",
   "INQUIRER.net USA",
@@ -184,7 +184,6 @@
   "Ultimate Guitar",
   "V13 Media",
   "VICE",
-  "Variety India",
   "Verge Magazine",
   "Voice Magazine",
   "Vox Rebelle",
@@ -216,41 +215,65 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 294,
+ "count": 293,
  "detail_count": 211,
  "digest": {
-  "headline": "The Offspringの代役公演やBad Religionの新作情報などが到",
+  "headline": "パンク界の最新ニュース：新曲制作やライブ代役出演など",
   "points": [
    {
-    "text": "The OffspringのNoodlesの体調不良によるライブ欠場を受け、代役としてSum 41のDeryck Whibleyが年末の大晦日公演などに参加することが発表された。",
+    "text": "The OffspringはNoodlesの欠場に伴い、大晦日公演等にSum 41のDeryck Whibleyが代役参加すると発表した。",
     "ids": [
      "bca1ef06836dfcc1",
-     "5033442ee6145dfc",
-     "d0a5964beb25a405"
+     "d0a5964beb25a405",
+     "5033442ee6145dfc"
     ]
    },
    {
-    "text": "Bad Religionが次回の新作アルバムに向けてすでに15曲を書き下ろしていることや、2027年の出版に向けて学術的な書籍が制作されていることが明らかになった。",
+    "text": "Bad Religionが次回作のアルバムに向けて新曲をすでに15曲書き上げていることが伝えられた。",
     "ids": [
-     "ecbb59a48419f30c",
-     "3dffea53a0493749"
+     "ecbb59a48419f30c"
     ]
    },
    {
-    "text": "Green Dayの初期を支えたバークレーの老舗パンク会場が40周年を迎えたことや、My Chemical Romanceの名盤の拡張に関するニュースが伝えられた。",
+    "text": "Green Dayの初期の活動を支えたバークレーの老舗パンククラブが40周年を迎えた。",
     "ids": [
-     "346dcd768910c8dd",
+     "346dcd768910c8dd"
+    ]
+   },
+   {
+    "text": "My Chemical Romanceの名盤『Danger Days』の拡張に関するニュースが伝えられた。",
+    "ids": [
      "4d85cf2fe06fdf1c"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-24T14:20:06.594703+09:00",
-  "generated_at": "2026-12-27T14:20:25.426740+09:00",
+  "from": "2026-12-24T21:58:56.715800+09:00",
+  "generated_at": "2026-12-27T22:00:36.870161+09:00",
   "article_count": 9,
-  "sig": "72458868dfb3"
+  "sig": "e4e18ce01273"
  },
  "items": [
+  {
+   "id": "c4099e477af802e1",
+   "url": "https://www.grunge.com/2348095/no-1-song-december-27-1996-un-break-my-heart-toni-braxton",
+   "title_original": "1996 No. 1, Later Covered By Weezer, Hit The Top 30 Years Ago Today",
+   "source": "Grunge",
+   "image": "https://www.grunge.com/img/gallery/1996-no-1-later-covered-by-weezer-hit-the-top-30-years-ago-today/l-intro-1797439071.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-27T10:05:00+00:00",
+   "title_ja": "1996年に首位となり後にWeezerがカバーした楽曲のチャート記録を振り返る",
+   "summary_ja": "1996年に1位を獲得し、後にWeezerによってカバーされることになったヒット曲が、今から30年前の今日にチャート上位に入った出来事を振り返る記事。",
+   "category": "チャート・受賞",
+   "band": "Weezer",
+   "artists": [
+    "Weezer"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
   {
    "id": "5033442ee6145dfc",
    "url": "https://www.themetalverse.net/noodles-offspring-health-deryck-whibley",
@@ -6293,46 +6316,6 @@
    "japan": false,
    "importance": 4,
    "has_detail": true
-  },
-  {
-   "id": "54e1d8bb282fcaad",
-   "url": "https://varietyindia.com/my-chemical-romance-tops-billboard-200-chart-20-year-old-album-re-issues-deluxe-releases-as-the-new-cash-grab",
-   "title_original": "My Chemical Romance Tops Billboard 200 Chart With 20-Year-Old Album: Exploring Re-Issues and Deluxe Releases as The New Cash-Grab",
-   "source": "Variety India",
-   "image": "https://variety.blr1.cdn.digitaloceanspaces.com/2026/11/My-Chemical-Romance.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-12T12:42:17+00:00",
-   "title_ja": "My Chemical Romanceの20年前のアルバムがチャート首位に",
-   "summary_ja": "My Chemical Romanceの20年前のアルバムがBillboard 200チャートのトップに立ったことを受け、再発盤やデラックス盤の商法について探る。",
-   "category": "チャート・受賞",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "d3a7652b867fef1a",
-   "url": "https://horrorcultfilms.co.uk/2026/11/digital-release-announced-for-music-fuelled-teen-flick-nimrods-a-green-day-comedy",
-   "title_original": "Digital Release Announced For Music-Fuelled Teen Flick NIMRODS: A GREEN DAY COMEDY",
-   "source": "Horror Cult Films",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-12T10:07:55+00:00",
-   "title_ja": "Green Dayのアルバム名にちなんだ映画の配信が決定",
-   "summary_ja": "Green Dayのアルバム名にインスパイアされたティーン向けコメディ映画「NIMRODS: A GREEN DAY COMEDY」のデジタル配信が発表された。",
-   "category": "映像・映画・書籍",
-   "band": "Green Day",
-   "artists": [
-    "Green Day"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
   }
  ]
 }
