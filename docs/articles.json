@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T14:50:30.807232+09:00",
+ "updated_at": "2026-12-29T01:08:34.377865+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -102,6 +102,7 @@
   "Louder",
   "Loudwire",
   "MELODIC Magazine",
+  "MKFM",
   "MUSIC SCENE MEDIA",
   "MYC! Malaysian Youth Community",
   "Malay Mail",
@@ -210,22 +211,30 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 289,
- "detail_count": 205,
+ "count": 293,
+ "detail_count": 207,
  "digest": {
-  "headline": "パンク・ロック界の最新ニュース：MCRメンバーの加入やオフスプリングのカバーなど",
+  "headline": "ここ3日のパンク・ロックシーンの動向まとめ",
   "points": [
    {
-    "text": "The Smashing Pumpkinsの大晦日公演に向けて、My Chemical RomanceのFrank Ieroが新たにバンドに加入したことが明らかになった。",
+    "text": "Green DayのBillie Joe Armstrongがトラブルに遭った少女を救出したエピソードが報じられ、MarshallがGreen Day用に500台のキャビネットを製造した。",
     "ids": [
-     "98ef3fbe41f8c3b7"
+     "49a34974b50c401c",
+     "c62ec00573b31f52"
     ]
    },
    {
-    "text": "The OffspringがHellfest 2026のステージでBlack Sabbathらのカバーを披露したほか、Noodlesがライブを欠場している理由に関する記事が公開された。",
+    "text": "The Offspringは大晦日のラスベガス公演でスペシャルゲストを迎える予定であり、Noodlesの代役としてSum 41のDeryck Whibleyが参加する。",
     "ids": [
-     "d6aea67722cc195a",
+     "aa04798b58d8a555",
+     "65e33868124962c3",
      "5033442ee6145dfc"
+    ]
+   },
+   {
+    "text": "The Smashing Pumpkinsは新体制の大晦日公演に向けてMy Chemical RomanceのFrank Ieroを新たに迎えた。",
+    "ids": [
+     "98ef3fbe41f8c3b7"
     ]
    },
    {
@@ -233,23 +242,79 @@
     "ids": [
      "ebc76e5cf120691b"
     ]
-   },
-   {
-    "text": "Dropkick Murphysのコンサート映像がSNSで物議を醸しているほか、Paramoreの子守唄アルバムリリースやWeezer関連の過去のチャート記録を振り返る記事が報じられた。",
-    "ids": [
-     "3fd1274147cccafc",
-     "ec44fc06285af33c",
-     "c4099e477af802e1"
-    ]
    }
   ],
   "days": 3,
-  "from": "2026-12-25T14:50:43.760186+09:00",
-  "generated_at": "2026-12-28T14:50:47.023910+09:00",
-  "article_count": 7,
-  "sig": "d310e3668c2c"
+  "from": "2026-12-26T01:08:54.258293+09:00",
+  "generated_at": "2026-12-29T01:08:56.513623+09:00",
+  "article_count": 11,
+  "sig": "12dd68a3041b"
  },
  "items": [
+  {
+   "id": "aa04798b58d8a555",
+   "url": "https://chaoszine.net/deryck-whibley-the-offspring-new-years-eve-las-vegas",
+   "title_original": "The Offspring will perform with a very special guest at New Year’s Eve concert in Las Vegas",
+   "source": "Chaoszine",
+   "image": "https://chaoszine.net/wp-content/uploads/2024/07/the-offspring-turku-2023-1.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-28T10:14:42+00:00",
+   "title_ja": "The Offspring、大晦日のラスベガス公演でスペシャルゲストと共演へ",
+   "summary_ja": "The Offspringが大晦日にラスベガスで開催するコンサートにおいて、非常に特別なゲストを迎えてパフォーマンスを行う予定であることが明らかになった。",
+   "category": "ライブ・ツアー",
+   "band": "The Offspring",
+   "artists": [
+    "The Offspring"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "c62ec00573b31f52",
+   "url": "https://www.mkfm.com/news/local-news/marshall-in-milton-keynes-builds-500-cabinets-for-green-days-billie-joe",
+   "title_original": "Marshall in Milton Keynes builds 500 cabinets for Green Day",
+   "source": "MKFM",
+   "image": "https://mmo.aiircdn.com/171/6b3222b90169ee27fcd.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-28T09:57:50+00:00",
+   "title_ja": "Marshall、ミルトンキーンズの工場でGreen Day用キャビネットを500台製作",
+   "summary_ja": "アンプブランドのMarshallが、ミルトンキーンズの拠点にてGreen Dayのために500台ものキャビネットを新たに製造したことが伝えられている。",
+   "category": "その他",
+   "band": "Green Day",
+   "artists": [
+    "Green Day",
+    "Marshall"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "65e33868124962c3",
+   "url": "https://lambgoat.com/news/56512/sum-41s-deryck-whibley-to-fill-in-for-the-offsprings-noodles-at-new-years-eve-show",
+   "title_original": "SUM 41's DERYCK WHIBLEY to fill in for THE OFFSPRING's NOODLES at New Year's Eve show",
+   "source": "Lambgoat",
+   "image": "https://lambgoat.com/cdn/2026/offspring-sum-41-20261228032211-895x460.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-28T06:00:00+00:00",
+   "title_ja": "Sum 41のDeryck WhibleyがThe Offspringの大晦日ライブでNoodlesの代役に",
+   "summary_ja": "Sum 41のDeryck Whibleyが、The Offspringの年末のラスベガス公演でギタリストのNoodlesの代わりを務めることが発表された。",
+   "category": "メンバー・発言",
+   "band": "The Offspring",
+   "artists": [
+    "Sum 41",
+    "Deryck Whibley",
+    "The Offspring",
+    "Noodles"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "3fd1274147cccafc",
    "url": "https://www.primetimer.com/features/was-video-of-donald-trump-and-epstein-screened-during-dropkick-murphys-concert-first-class-loser-clip-goes-viral-amid-cover-up-claims",
@@ -269,7 +334,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "d6aea67722cc195a",
@@ -314,7 +379,7 @@
    ],
    "japan": false,
    "importance": 4,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "ebc76e5cf120691b",
@@ -396,6 +461,26 @@
    "japan": false,
    "importance": 3,
    "has_detail": true
+  },
+  {
+   "id": "49a34974b50c401c",
+   "url": "https://www.newsbreak.com/user-353051140/5091793782156-billie-joe-armstrong-saw-a-girl-in-trouble-then-he-jumped-in-360p",
+   "title_original": "Billie Joe Armstrong Saw a Girl in Trouble—Then He Jumped In🤯(360P)",
+   "source": "NewsBreak: Local News & Alerts",
+   "image": "https://dcusoqhsuupgy.cloudfront.net/cover/KJyre000_cover_with_play_icon.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-26T07:21:47+00:00",
+   "title_ja": "Billie Joe Armstrongがトラブルに巻き込まれた少女を救出",
+   "summary_ja": "Green DayのBillie Joe Armstrongが、トラブルに遭っている少女を目撃して自ら飛び込み、助けに入ったというエピソードが報じられている。",
+   "category": "メンバー・発言",
+   "band": "Green Day",
+   "artists": [
+    "Billie Joe Armstrong"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
   },
   {
    "id": "d0a5964beb25a405",
