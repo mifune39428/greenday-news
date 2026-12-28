@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T07:01:28.815555+09:00",
+ "updated_at": "2026-12-28T14:50:30.807232+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -58,7 +58,6 @@
   "Business MK",
   "CDJournal.com",
   "CNA",
-  "CNA Lifestyle",
   "Chaoszine",
   "Cincinnati Enquirer",
   "CityWatch LA",
@@ -127,7 +126,6 @@
   "Paul Tan's Automotive News",
   "PhilNews",
   "Philstar Life",
-  "Philstar.com",
   "PopCulture.com",
   "Premier Guitar",
   "Punknews.org",
@@ -159,7 +157,6 @@
   "That Eric Alper",
   "The 13th Floor",
   "The AU Review",
-  "The Arts Shelf",
   "The Charge",
   "The Chenab Times",
   "The Desert Sun",
@@ -182,7 +179,6 @@
   "Ultimate Guitar",
   "V13 Media",
   "VICE",
-  "Verge Magazine",
   "Voice Magazine",
   "Vox Rebelle",
   "WDHA FM",
@@ -205,6 +201,7 @@
   "idobi",
   "indienative",
   "mxdwn Music",
+  "primetimer.com",
   "www.madridcitytourism.com",
   "www.wecb.fm",
   "山陽新聞",
@@ -213,44 +210,112 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 290,
- "detail_count": 208,
+ "count": 289,
+ "detail_count": 205,
  "digest": {
-  "headline": "年末のパンク・ロックシーン：各バンドの動向まとめ",
+  "headline": "パンク・ロック界の最新ニュース：MCRメンバーの加入やオフスプリングのカバーなど",
   "points": [
    {
-    "text": "Fall Out Boyの楽曲「ACES」が、オルタナティブ・ラジオ・チャートで3週連続の首位をキープし好調を維持しています。",
+    "text": "The Smashing Pumpkinsの大晦日公演に向けて、My Chemical RomanceのFrank Ieroが新たにバンドに加入したことが明らかになった。",
+    "ids": [
+     "98ef3fbe41f8c3b7"
+    ]
+   },
+   {
+    "text": "The OffspringがHellfest 2026のステージでBlack Sabbathらのカバーを披露したほか、Noodlesがライブを欠場している理由に関する記事が公開された。",
+    "ids": [
+     "d6aea67722cc195a",
+     "5033442ee6145dfc"
+    ]
+   },
+   {
+    "text": "Fall Out Boyの楽曲「ACES」がオルタナティブ・ラジオ・チャートで3週連続1位をキープし好調を維持している。",
     "ids": [
      "ebc76e5cf120691b"
     ]
    },
    {
-    "text": "The OffspringのNoodlesが現在のライブを欠場している理由が伝えられ、さらに大晦日公演にはSum 41のDeryck Whibleyが代役ギタリストとして参加することが発表されました。",
+    "text": "Dropkick Murphysのコンサート映像がSNSで物議を醸しているほか、Paramoreの子守唄アルバムリリースやWeezer関連の過去のチャート記録を振り返る記事が報じられた。",
     "ids": [
-     "5033442ee6145dfc",
-     "d0a5964beb25a405"
-    ]
-   },
-   {
-    "text": "Rockabye BabyがParamoreの楽曲12曲を収録した子守唄アルバムをリリースし、ブランド誕生20周年を祝っています。",
-    "ids": [
-     "ec44fc06285af33c"
-    ]
-   },
-   {
-    "text": "1996年に首位を獲得し、後にWeezerがカバーしたヒット曲の当時のチャート記録を振り返る記事が公開されました。",
-    "ids": [
+     "3fd1274147cccafc",
+     "ec44fc06285af33c",
      "c4099e477af802e1"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-25T07:01:56.369664+09:00",
-  "generated_at": "2026-12-28T07:02:12.686169+09:00",
-  "article_count": 5,
-  "sig": "f975578fd588"
+  "from": "2026-12-25T14:50:43.760186+09:00",
+  "generated_at": "2026-12-28T14:50:47.023910+09:00",
+  "article_count": 7,
+  "sig": "d310e3668c2c"
  },
  "items": [
+  {
+   "id": "3fd1274147cccafc",
+   "url": "https://www.primetimer.com/features/was-video-of-donald-trump-and-epstein-screened-during-dropkick-murphys-concert-first-class-loser-clip-goes-viral-amid-cover-up-claims",
+   "title_original": "Was video of Donald Trump and Epstein screened during Dropkick Murphys' concert? “First Class Loser” clip goes viral amid cover-up claims",
+   "source": "primetimer.com",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-28T05:17:00+00:00",
+   "title_ja": "Dropkick Murphysのライブ映像にトランプ前大統領の姿？",
+   "summary_ja": "Dropkick Murphysのコンサートで上映された「First Class Loser」の映像が、陰謀論の主張とともにSNSで拡散され物議を醸している。",
+   "category": "メンバー・発言",
+   "band": "Dropkick Murphys",
+   "artists": [
+    "Dropkick Murphys",
+    "Donald Trump"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
+   "id": "d6aea67722cc195a",
+   "url": "https://www.thatericalper.com/2026/12/27/watch-the-offspring-cover-black-sabbath-ozzy-osbourne-and-taylor-swift-at-hellfest-2026",
+   "title_original": "Watch The Offspring Cover Black Sabbath, Ozzy Osbourne And Taylor Swift At Hellfest 2026",
+   "source": "That Eric Alper",
+   "image": "https://www.thatericalper.com/wp-content/uploads/2026/12/download-2026-12-27T184315.983.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-27T23:43:57+00:00",
+   "title_ja": "The OffspringがHellfest 2026で名曲のカバーを披露",
+   "summary_ja": "The OffspringがHellfest 2026のステージに立ち、Black SabbathやOzzy Osbourne、Taylor Swiftの楽曲をカバーして会場を沸かせた。",
+   "category": "ライブ・ツアー",
+   "band": "The Offspring",
+   "artists": [
+    "The Offspring",
+    "Black Sabbath",
+    "Ozzy Osbourne",
+    "Taylor Swift"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "98ef3fbe41f8c3b7",
+   "url": "https://ghostcultmag.com/smashing-pumpkins-frank-iero-new-years-rockin-eve",
+   "title_original": "The Smashing Pumpkins Recruit My Chemical Romance’s Frank Iero for New Year’s Eve",
+   "source": "Ghost Cult Magazine",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-27T20:18:31+00:00",
+   "title_ja": "The Smashing Pumpkinsが新体制で迎える大晦日公演",
+   "summary_ja": "The Smashing Pumpkinsが、年末の大晦日公演に向けてMy Chemical RomanceのFrank Ieroを新たにバンドへ迎えたことが明らかになった。",
+   "category": "メンバー・発言",
+   "band": "My Chemical Romance",
+   "artists": [
+    "The Smashing Pumpkins",
+    "My Chemical Romance",
+    "Frank Iero"
+   ],
+   "japan": false,
+   "importance": 4,
+   "detail_tries": 1
+  },
   {
    "id": "ebc76e5cf120691b",
    "url": "https://headlineplanet.com/home/2026/12/27/fall-out-boys-aces-spends-3rd-week-as-alternative-radios-1-song",
@@ -6162,89 +6227,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "0b527888db1a453f",
-   "url": "https://cnalifestyle.channelnewsasia.com/entertainment/hayley-williams-ssolo-concert-singapore-2027-591676",
-   "title_original": "Paramore's Hayley Williams to bring solo concert tour to Singapore in February 2027",
-   "source": "CNA Lifestyle",
-   "image": "https://dam.mediacorp.sg/image/upload/s--gqYlJnTV--/c_crop,h_1049,w_1864,x_18,y_1/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/13/hayley_williams_solo_concert_show1.png?itok=REDfrPv1",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-13T05:16:00+00:00",
-   "title_ja": "ParamoreのHayley Williamsがソロツアー開催へ",
-   "summary_ja": "ParamoreのHayley Williamsが、2027年2月にシンガポールでソロコンサートツアーを行うことが明らかになった。",
-   "category": "ライブ・ツアー",
-   "band": "Paramore",
-   "artists": [
-    "Hayley Williams",
-    "Paramore"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "f0c6cb6f07ec75a1",
-   "url": "https://www.philstar.com/lifestyle/2026/11/13/2569692/weekend-list-qcinema-my-chemical-romance-expos",
-   "title_original": "Weekend list: QCinema, My Chemical Romance, expos",
-   "source": "Philstar.com",
-   "image": "https://media.philstar.com/photos/2026/11/13/qcinema-2026-my-chemical-romance_2026-11-13_09-21-19.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-13T02:15:00+00:00",
-   "title_ja": "週末のイベント情報にMy Chemical Romance",
-   "summary_ja": "週末のおすすめイベント情報をまとめた記事の中で、映画祭や展示会と共にMy Chemical Romanceの名前が挙げられている。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 1,
-   "has_detail": true
-  },
-  {
-   "id": "5b1198bab9c28ab2",
-   "url": "https://vergemagazine.co.uk/fall-out-boy-announce-massive-2027-world-tour-with-london-stadium-show-and-new-single-aces",
-   "title_original": "FALL OUT BOY ANNOUNCE MASSIVE 2027 WORLD TOUR WITH LONDON STADIUM SHOW AND NEW SINGLE ‘ACES’",
-   "source": "Verge Magazine",
-   "image": "https://vergemagazine.co.uk/wp-content/uploads/2026/11/FOB-Approved-Press-Press-Photo-2026-2027-Credit_-Pamela-Littky-Medium.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-12T23:08:34+00:00",
-   "title_ja": "Fall Out Boyが2027年世界ツアー開催を発表、新曲「Aces」もリリースへ",
-   "summary_ja": "Fall Out Boyが2027年に大規模な世界ツアーの開催を発表しました。ロンドン・スタジアムでの公演に加え、ニューシングル「Aces」のリリースも予定されており、バンドの今後の活動に注目が集まっています。",
-   "category": "ライブ・ツアー",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "fa370c62d05e1fc4",
-   "url": "https://theartsshelf.com/2026/11/12/download-festival-2027-line-up",
-   "title_original": "Download Festival 2027: blink-182, Bring Me The Horizon and Evanescence to Headline",
-   "source": "The Arts Shelf",
-   "image": "https://theartsshelf.com/wp-content/uploads/2026/11/Download-Festival-2027-Lineup.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-12T22:09:45+00:00",
-   "title_ja": "Download Festival 2027でblink-182がヘッドライナーに決定",
-   "summary_ja": "イギリスで開催されるDownload Festival 2027のヘッドライナーが発表され、blink-182、Bring Me The Horizon、Evanescenceが名を連ねた。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "blink-182",
-    "Bring Me The Horizon",
-    "Evanescence"
-   ],
-   "japan": false,
-   "importance": 4,
    "has_detail": true
   }
  ]
