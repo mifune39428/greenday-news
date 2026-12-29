@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T10:41:54.009962+09:00",
+ "updated_at": "2026-12-29T23:50:52.018912+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -36,7 +36,6 @@
  "sources": [
   "- The Live Wire Music Media",
   "102.9 WMGK",
-  "24Hip-Hop",
   "89 A Rádio Rock",
   "95.7 BEN FM",
   "95.9 The RAT",
@@ -156,7 +155,6 @@
   "That Eric Alper",
   "The 13th Floor",
   "The AU Review",
-  "The Charge",
   "The Chenab Times",
   "The Desert Sun",
   "The Hofstra Chronicle",
@@ -208,46 +206,72 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 288,
- "detail_count": 205,
+ "count": 286,
+ "detail_count": 204,
  "digest": {
-  "headline": "ここ3日のパンク・ロックシーンの動向まとめ",
+  "headline": "Green Dayの話題やパンクバンドの最新情報をお届け",
   "points": [
    {
-    "text": "Green DayのBillie Joe Armstrongがトラブルに遭った少女を救出したエピソードが報じられ、MarshallがGreen Day用に500台のキャビネットを製造した。",
+    "text": "Green DayのBillie Joe Armstrongが、Nirvanaが自身にとってビートルズのような存在であったと語った。",
     "ids": [
-     "49a34974b50c401c",
+     "ed08617352611d0c"
+    ]
+   },
+   {
+    "text": "Marshallがミルトンキーンズの工場にて、Green Dayのために500台のキャビネットを新たに製造した。",
+    "ids": [
      "c62ec00573b31f52"
     ]
    },
    {
-    "text": "The Offspringは大晦日のラスベガス公演でスペシャルゲストを迎える予定であり、Noodlesの代役としてSum 41のDeryck Whibleyが参加する。",
+    "text": "The Offspringの大晦日ラスベガス公演で、Noodlesの代わりにSum 41のDeryck Whibleyが代役を務める。",
     "ids": [
-     "aa04798b58d8a555",
      "65e33868124962c3",
      "5033442ee6145dfc"
     ]
    },
    {
-    "text": "The Smashing Pumpkinsは新体制の大晦日公演に向けてMy Chemical RomanceのFrank Ieroを新たに迎えた。",
+    "text": "Fall Out Boyの楽曲「ACES」が、オルタナティブ・ラジオ・チャートで3週連続1位を獲得した。",
     "ids": [
-     "98ef3fbe41f8c3b7"
+     "ebc76e5cf120691b"
     ]
    },
    {
-    "text": "Fall Out Boyの楽曲「ACES」がオルタナティブ・ラジオ・チャートで3週連続1位をキープし好調を維持している。",
+    "text": "The Smashing Pumpkinsの大晦日公演に向けて、My Chemical RomanceのFrank Ieroが新体制で加入した。",
     "ids": [
-     "ebc76e5cf120691b"
+     "98ef3fbe41f8c3b7"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-26T01:08:54.258293+09:00",
-  "generated_at": "2026-12-29T01:08:56.513623+09:00",
+  "from": "2026-12-26T23:51:01.532036+09:00",
+  "generated_at": "2026-12-29T23:51:05.329510+09:00",
   "article_count": 11,
-  "sig": "12dd68a3041b"
+  "sig": "b9c2a6def37e"
  },
  "items": [
+  {
+   "id": "ed08617352611d0c",
+   "url": "https://www.radiorock.com.br/en/news/billie-joe-armstrong-nirvana-our-beatles-nevermind",
+   "title_original": "Nirvana were “our Beatles,” said Green Day's Billie Joe Armstrong",
+   "source": "89 A Rádio Rock",
+   "image": "https://www.radiorock.com.br/api/media/file/billie-joe-armstrong-rock-am-ring-2022-sven-mandel-1600x900.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-29T00:09:54.641000+00:00",
+   "title_ja": "Green DayのBillie JoeがNirvanaを称賛",
+   "summary_ja": "Green DayのBillie Joe Armstrongが、自身にとってNirvanaが「ビートルズのような存在」であったと語ったことを伝える記事です。",
+   "category": "メンバー・発言",
+   "band": "Green Day",
+   "artists": [
+    "Green Day",
+    "Billie Joe Armstrong",
+    "Nirvana"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "aa04798b58d8a555",
    "url": "https://chaoszine.net/deryck-whibley-the-offspring-new-years-eve-las-vegas",
@@ -6140,69 +6164,6 @@
     "Fall Out Boy",
     "Walter Schreifels",
     "Quicksand"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "84d7362207a4e550",
-   "url": "https://www.nicholsonstudentmedia.com/local-events/?_evDiscoveryPath=%2Fevent%2F109064942n-dropkick-murphys-vans-warped-tour-orlando-2026",
-   "title_original": "Nicholson Student Media Events - Dropkick Murphys: Vans Warped Tour Orlando 2026",
-   "source": "The Charge",
-   "image": "https://bloximages.newyork1.vip.townnews.com/nicholsonstudentmedia.com/content/tncms/custom/image/c80f90ae-dd3a-11ed-8f48-3baec7674bdd.png?resize=600%2C736",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-14T13:11:14+00:00",
-   "title_ja": "Dropkick Murphys、Vans Warped Tour出演へ",
-   "summary_ja": "Dropkick Murphysがオーランドで開催されるVans Warped Tour 2026に出演することが決定した。バンドのステージにファンから大きな期待が寄せられている。",
-   "category": "フェス出演",
-   "band": "Dropkick Murphys",
-   "artists": [
-    "Dropkick Murphys"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "6bc5e0b380bbb47e",
-   "url": "https://ramzine.co.uk/news/graspop-2027-motley-crue-blink-182-and-more",
-   "title_original": "Graspop 2027: Mötley Crüe, blink-182 And More",
-   "source": "RAMzine",
-   "image": "https://ramzine.co.uk/wp-content/uploads/2026/11/Graspop-Metal-Meeting-.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-14T10:54:21+00:00",
-   "title_ja": "Graspop 2027にMötley Crüeやblink-182が出演決定",
-   "summary_ja": "ベルギーのメタル・ロックフェス「Graspop Metal Meeting 2027」の出演アーティストが発表され、Mötley Crüeやblink-182らが名を連ねた。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Mötley Crüe",
-    "Blink-182"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "3e80ce441b760f71",
-   "url": "https://24hip-hop.com/download-2027-blink-182-evanescence-bring-me-the-horizon",
-   "title_original": "Download 2027 Adds Blink-182, Evanescence and Bring Me the Horizon at the Top",
-   "source": "24Hip-Hop",
-   "image": "https://24hip-hop.com/wp-content/uploads/2026/11/24hh-featured-e3b0c44298fc1c14-88.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-14T09:33:41+00:00",
-   "title_ja": "Download Festival 2027のトップライナーを発表",
-   "summary_ja": "イギリスで開催されるDownload Festival 2027の主要アクトとして、Blink-182、Evanescence、Bring Me The Horizonの出演が追加発表された。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Evanescence",
-    "Bring Me The Horizon"
    ],
    "japan": false,
    "importance": 4,
