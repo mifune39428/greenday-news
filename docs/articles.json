@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T23:50:52.018912+09:00",
+ "updated_at": "2026-12-30T08:22:10.852778+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -135,6 +135,7 @@
   "Reckless Press",
   "Red Raven News",
   "Respect My Region",
+  "Revolver Magazine",
   "Rock Cellar Magazine",
   "Rock News UK",
   "Rockum",
@@ -206,50 +207,113 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 286,
- "detail_count": 204,
+ "count": 287,
+ "detail_count": 205,
  "digest": {
-  "headline": "Green Dayの話題やパンクバンドの最新情報をお届け",
+  "headline": "パンク・ロック界の最新ニュース：Green Dayや大晦日公演情報など",
   "points": [
    {
-    "text": "Green DayのBillie Joe Armstrongが、Nirvanaが自身にとってビートルズのような存在であったと語った。",
+    "text": "Green DayのBillie Joe ArmstrongがNirvanaをビートルズのような存在と称賛し、MarshallがGreen Day用に500台のキャビネットを製作した。",
     "ids": [
-     "ed08617352611d0c"
-    ]
-   },
-   {
-    "text": "Marshallがミルトンキーンズの工場にて、Green Dayのために500台のキャビネットを新たに製造した。",
-    "ids": [
+     "ed08617352611d0c",
      "c62ec00573b31f52"
     ]
    },
    {
-    "text": "The Offspringの大晦日ラスベガス公演で、Noodlesの代わりにSum 41のDeryck Whibleyが代役を務める。",
+    "text": "The Offspringは大晦日のラスベガス公演でスペシャルゲストを迎える予定で、Noodlesの代役としてSum 41のDeryck Whibleyが出演する。",
     "ids": [
-     "65e33868124962c3",
-     "5033442ee6145dfc"
+     "aa04798b58d8a555",
+     "65e33868124962c3"
     ]
    },
    {
-    "text": "Fall Out Boyの楽曲「ACES」が、オルタナティブ・ラジオ・チャートで3週連続1位を獲得した。",
+    "text": "The Smashing Pumpkinsは年末の大晦日公演に向けてMy Chemical RomanceのFrank Ieroを新体制のメンバーとして迎えた。",
+    "ids": [
+     "98ef3fbe41f8c3b7"
+    ]
+   },
+   {
+    "text": "Fall Out Boyの楽曲「ACES」がオルタナティブ・ラジオ・チャートで3週連続の1位を獲得して好調を維持している。",
     "ids": [
      "ebc76e5cf120691b"
     ]
    },
    {
-    "text": "The Smashing Pumpkinsの大晦日公演に向けて、My Chemical RomanceのFrank Ieroが新体制で加入した。",
+    "text": "Bad Religionの初期テレビ出演映像が公開され、ParamoreのHayley Williamsは十代の頃の音楽的アイデンティティを守る闘いを振り返った。",
     "ids": [
-     "98ef3fbe41f8c3b7"
+     "bc8a728d20d391a4",
+     "1005a3817c185085"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-26T23:51:01.532036+09:00",
-  "generated_at": "2026-12-29T23:51:05.329510+09:00",
-  "article_count": 11,
-  "sig": "b9c2a6def37e"
+  "from": "2026-12-27T08:22:22.323818+09:00",
+  "generated_at": "2026-12-30T08:22:23.771823+09:00",
+  "article_count": 13,
+  "sig": "d2e53b31e5a0"
  },
  "items": [
+  {
+   "id": "4567bbddac6cb0ab",
+   "url": "https://revolvermag.com/products/copy-of-my-chemical-romance-i-brought-you-bullets-you-brought-me-love-kidrobot-limited-edition-3-mini-figure-set",
+   "title_original": "MY CHEMICAL ROMANCE - I BROUGHT YOU BULLETS, YOU BROUGHT ME LOVE - KID",
+   "source": "Revolver Magazine",
+   "image": "http://revolvermag.com/cdn/shop/products/kidrobot-My-Chemical-Romance-I-Brought-You-My-Bullets-You-Brought-Me-Your-Love-3-Inch-Vinyl-Figure-Set-2_1000x1000_e4118a93-f3e4-475c-8658-d1831904d479.jpg?v=1680038674",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-29T21:58:36+00:00",
+   "title_ja": "My Chemical Romanceのデビュー作がキッズ仕様で登場",
+   "summary_ja": "My Chemical Romanceの記念すべき1stアルバムを題材にしたキッズ向け関連の話題。",
+   "category": "その他",
+   "band": "My Chemical Romance",
+   "artists": [
+    "My Chemical Romance"
+   ],
+   "japan": false,
+   "importance": 1,
+   "detail_tries": 1
+  },
+  {
+   "id": "1005a3817c185085",
+   "url": "https://faroutmagazine.co.uk/how-a-teenage-hayley-williams-fought-to-establish-paramores-musical-identity",
+   "title_original": "How a teenage Hayley Williams fought to establish Paramore’s musical identity",
+   "source": "Far Out Magazine",
+   "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/Hayley-Williams-Muscian-Paramore-2026-Far-Out-Magazine.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-29T18:00:18+00:00",
+   "title_ja": "Hayley Williamsが語るParamoreの音楽的アイデンティティ確立の苦闘",
+   "summary_ja": "ParamoreのフロントウーマンであるHayley Williamsが、十代の頃にバンドの音楽性を守るためどのように闘ったかを振り返る。",
+   "category": "メンバー・発言",
+   "band": "Paramore",
+   "artists": [
+    "Hayley Williams",
+    "Paramore"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "bc8a728d20d391a4",
+   "url": "https://www.thatericalper.com/2026/12/29/watch-bad-religions-remarkable-early-television-appearance-featuring-three-songs-and-an-interview",
+   "title_original": "Watch Bad Religion’s Remarkable Early Television Appearance Featuring Three Songs And An Interview",
+   "source": "That Eric Alper",
+   "image": "https://www.thatericalper.com/wp-content/uploads/2026/12/download-2026-12-29T111542.706.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-29T16:16:06+00:00",
+   "title_ja": "Bad Religionの貴重な初期テレビ出演映像が公開",
+   "summary_ja": "Bad Religionが初期に出演したテレビ番組の映像が公開され、3曲のパフォーマンスとインタビューの模様が確認できる。",
+   "category": "映像・映画・書籍",
+   "band": "Bad Religion",
+   "artists": [
+    "Bad Religion"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "ed08617352611d0c",
    "url": "https://www.radiorock.com.br/en/news/billie-joe-armstrong-nirvana-our-beatles-nevermind",
@@ -6124,49 +6188,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "a6049fab404710f2",
-   "url": "https://music.mxdwn.com/2026/11/14/news/fall-out-boy-team-up-with-quicksands-walter-schreifels-on-new-single-doomsday-generation",
-   "title_original": "Fall Out Boy Team Up With Quicksand’s Walter Schreifels On New Single “Doomsday Generation”",
-   "source": "mxdwn Music",
-   "image": "https://music-b26f.kxcdn.com/wp-content/uploads/2023/07/Fall-Out-Boy-18.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-14T22:18:48+00:00",
-   "title_ja": "Fall Out BoyがQuicksandのWalter Schreifelsと新曲で共演",
-   "summary_ja": "Fall Out Boyが新曲「Doomsday Generation」において、QuicksandのWalter Schreifelsとタッグを組んで制作を行ったことを発表した。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy",
-    "Walter Schreifels"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "832d31b7c1331f41",
-   "url": "https://lambgoat.com/news/55900/quicksands-walter-schreifels-guests-on-new-fall-out-boy-song-doomsday-generation",
-   "title_original": "QUICKSAND's WALTER SCHREIFELS guests on new FALL OUT BOY song \"Doomsday Generation\"",
-   "source": "Lambgoat",
-   "image": "https://lambgoat.com/cdn/2026/fall-out-boy-26-20261006101417.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-14T20:34:00+00:00",
-   "title_ja": "Fall Out Boyの新曲にWalter Schreifelsが参加",
-   "summary_ja": "Fall Out Boyが新たにリリースした楽曲「Doomsday Generation」に、QuicksandのWalter Schreifelsがゲストとして参加している。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy",
-    "Walter Schreifels",
-    "Quicksand"
-   ],
-   "japan": false,
-   "importance": 4,
    "has_detail": true
   }
  ]
