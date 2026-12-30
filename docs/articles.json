@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T14:53:03.147676+09:00",
+ "updated_at": "2026-12-30T22:58:26.063060+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -39,7 +39,6 @@
   "89 A Rádio Rock",
   "95.7 BEN FM",
   "95.9 The RAT",
-  "ABS-CBN",
   "AD HOC NEWS",
   "Absolute Gadget",
   "All Music Magazine UK",
@@ -65,7 +64,6 @@
   "Daily Kos",
   "Daily Tribune",
   "Dailyfly News",
-  "Dallas News",
   "Decider",
   "Distorted Sound Magazine -",
   "Entertainment Focus",
@@ -74,7 +72,6 @@
   "FACT Magazines",
   "Far Out Magazine",
   "Foro3D",
-  "GMA Network",
   "Gearnews.com",
   "Ghost Cult Magazine",
   "Grunge",
@@ -84,7 +81,6 @@
   "Hoodline",
   "Howl.link",
   "IMDb",
-  "INQUIRER.net USA",
   "Impericon",
   "IndulgExpress",
   "JD Supra",
@@ -152,7 +148,6 @@
   "Speaks Media",
   "Spectrum Culture",
   "Spotlight Report",
-  "Tekedia",
   "That Eric Alper",
   "The 13th Floor",
   "The AU Review",
@@ -189,7 +184,6 @@
   "X-Press Magazine",
   "Yahoo",
   "Yahoo!ニュース",
-  "Your Valley",
   "ad-hoc-news.de",
   "amass",
   "antiMusic",
@@ -208,44 +202,50 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 286,
- "detail_count": 203,
+ "count": 278,
+ "detail_count": 198,
  "digest": {
-  "headline": "パンク・ロック界の最新動向と年末の注目ニュースまとめ",
+  "headline": "Green DayやThe Offspringなどパンク・ロック界の最新ニュース",
   "points": [
    {
-    "text": "Green DayのBillie Joe ArmstrongがNirvanaを称賛したほか、MarshallがGreen Day用に500台のキャビネットを製作した。",
+    "text": "Green DayのBillie Joe ArmstrongがNirvanaを称賛したほか、MarshallがGreen Day用キャビネットを500台製作した。",
     "ids": [
      "ed08617352611d0c",
      "c62ec00573b31f52"
     ]
    },
    {
-    "text": "The Offspringは大晦日のラスベガス公演でスペシャルゲストを迎えて開催予定であり、Noodlesの代わりにSum 41のDeryck Whibleyが出演する。",
+    "text": "The Offspringは大晦日のラスベガス公演でスペシャルゲストと共演予定で、Noodlesの代役としてSum 41のDeryck Whibleyが参加する。",
     "ids": [
      "aa04798b58d8a555",
      "65e33868124962c3"
     ]
    },
    {
-    "text": "The Smashing Pumpkinsの大晦日公演に向けて、My Chemical RomanceのFrank Ieroが新たにバンドへ加入した。",
+    "text": "The Smashing Pumpkinsの大晦日公演にMy Chemical RomanceのFrank Ieroが新たに加入することが明らかになった。",
     "ids": [
      "98ef3fbe41f8c3b7"
     ]
    },
    {
-    "text": "ParamoreのHayley Williamsが十代の頃の音楽的アイデンティティを巡る闘いを振り返り、Bad Religionの初期テレビ出演映像も公開された。",
+    "text": "ParamoreのHayley Williamsが十代の頃の音楽的アイデンティティを巡る闘いを振り返った。",
     "ids": [
-     "1005a3817c185085",
-     "bc8a728d20d391a4"
+     "1005a3817c185085"
+    ]
+   },
+   {
+    "text": "Bad Religionの初期テレビ出演映像が公開され、Fall Out Boyの「ACES」がオルタナティブ・ラジオ・チャートで3週連続1位を獲得した。",
+    "ids": [
+     "bc8a728d20d391a4",
+     "ebc76e5cf120691b"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-27T14:53:07.118839+09:00",
-  "generated_at": "2026-12-30T14:53:08.488236+09:00",
-  "article_count": 14,
-  "sig": "e1c7b6040a16"
+  "from": "2026-12-27T22:58:28.275802+09:00",
+  "generated_at": "2026-12-30T22:58:37.627462+09:00",
+  "article_count": 13,
+  "sig": "ba7464b1356a"
  },
  "items": [
   {
@@ -266,7 +266,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "4567bbddac6cb0ab",
@@ -5998,167 +5998,6 @@
     "Fall Out Boy",
     "Walter Schreifels",
     "Quicksand"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "07a0de4fdcd23b72",
-   "url": "https://usa.inquirer.net/215948/my-chemical-romance-returns-to-ph-as-the-black-parade-turns-20",
-   "title_original": "My Chemical Romance returns to PH as ‘The Black Parade’ turns 20",
-   "source": "INQUIRER.net USA",
-   "image": "https://usa.inquirer.net/files/2026/11/my-chemical-romance-philippines.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T12:49:00+00:00",
-   "title_ja": "My Chemical Romanceが『The Black Parade』20周年でフィリピンへ",
-   "summary_ja": "名盤『The Black Parade』の発売20周年を記念し、My Chemical Romanceがフィリピンへ帰還する。（見出しに基づく）",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "18f7dddf4777a9ea",
-   "url": "https://www.ad-hoc-news.de/unterhaltung/musik/weezer-plays-q101-twisted-in-chicago-on-december-10/70516813",
-   "title_original": "Weezer plays Q101 Twisted in Chicago on December 10",
-   "source": "ad-hoc-news.de",
-   "image": "https://mdb.ad-hoc-news.de/bild/bild-2403847_1200_675.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T11:26:13+00:00",
-   "title_ja": "Weezerが12月10日にシカゴのQ101 Twisted公演に出演決定",
-   "summary_ja": "Weezerが12月10日にアメリカ・シカゴで開催されるイベント「Q101 Twisted」に出演することが決定した。現地でのライブパフォーマンス披露に向けて、ファンからの注目が集まっている。",
-   "category": "ライブ・ツアー",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "423363d7b7b19de9",
-   "url": "https://news.abs-cbn.com/entertainment/showbiz/music/2026/11/15/my-chemical-romance-calls-ph-concert-a-night-to-remember-forever-1845",
-   "title_original": "My Chemical Romance calls PH concert a night to remember forever",
-   "source": "ABS-CBN",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T10:45:00+00:00",
-   "title_ja": "My Chemical Romanceがフィリピン公演を「一生忘れない夜」と称賛",
-   "summary_ja": "My Chemical Romanceがフィリピンで開催したコンサートについて「永遠に記憶に残る夜」とコメントした。バンドが現地でのライブを無事に終え、ファンと共に特別で印象的な時間を過ごしたことが報じられている。",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "323aa238c9dc3886",
-   "url": "https://www.dallasnews.com/arts-entertainment/things-to-do/?_evDiscoveryPath=%2Fevent%2F108920803n-the-interrupters",
-   "title_original": "The Interrupters",
-   "source": "Dallas News",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T09:56:16+00:00",
-   "title_ja": "The Interruptersに関する最新情報が公開",
-   "summary_ja": "パンク・バンド、The Interruptersについての関連記事が公開された。（見出しに基づく）",
-   "category": "その他",
-   "band": "The Interrupters",
-   "artists": [
-    "The Interrupters"
-   ],
-   "japan": false,
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "a43ae81c707e7fbd",
-   "url": "https://www.ad-hoc-news.de/unterhaltung/musik/the-offspring-plays-las-vegas-at-the-venetian-theatre-on-december-31/70516583",
-   "title_original": "The Offspring plays Las Vegas at The Venetian Theatre on December 31",
-   "source": "ad-hoc-news.de",
-   "image": "https://mdb.ad-hoc-news.de/bild/bild-2403827_1200_675.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T09:40:21+00:00",
-   "title_ja": "The Offspringが12月31日にラスベガスのヴェネチアン・シアターで公演決定",
-   "summary_ja": "The Offspringが12月31日に大晦日公演として、ラスベガスのヴェネチアン・シアターでライブを行うことが明らかになった。年末の特別ステージとして現地でパフォーマンスを披露する予定だ。",
-   "category": "ライブ・ツアー",
-   "band": "The Offspring",
-   "artists": [
-    "The Offspring"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "f4e834e91cc802a1",
-   "url": "https://www.gmanetwork.com/entertainment/showbiznews/my-chemical-romance-performs-in-the-philippines/141195",
-   "title_original": "My Chemical Romance performs in the Philippines",
-   "source": "GMA Network",
-   "image": "https://aphrodite.gmanetwork.com/entertainment/articles/1200_675_Main2026-24_1115_15-11-2026-1709_-20261115170927.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T09:09:29+00:00",
-   "title_ja": "My Chemical Romanceがフィリピンで熱狂のライブステージを披露",
-   "summary_ja": "My Chemical Romanceがフィリピンでコンサートを開催し、ライブパフォーマンスを披露した。現地の大勢のファンを魅了し、会場を大いに沸かせた当日のステージの模様が伝えられている。",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "486c07295cc538cf",
-   "url": "https://www.tekedia.com/forum/topic/blink-182-drummer-travis-barker-turns-51/?part=1",
-   "title_original": "Blink-182 Drummer Travis Barker Turns 51.",
-   "source": "Tekedia",
-   "image": "https://www.tekedia.com/wp-content/uploads/asgarosforum/10073/Blink-182-Drummer-Travis-Barker-Turns-51.jpeg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T08:00:00+00:00",
-   "title_ja": "Blink-182のドラマーTravis Barkerが51歳の誕生日",
-   "summary_ja": "Blink-182のドラマーであるTravis Barkerが51歳の誕生日を迎えた。世界中のファンや関係者からお祝いのメッセージが寄せられている。",
-   "category": "メンバー・発言",
-   "band": "Blink-182",
-   "artists": [
-    "Travis Barker",
-    "Blink-182"
-   ],
-   "japan": false,
-   "importance": 1,
-   "has_detail": true
-  },
-  {
-   "id": "2a29be7cc0979a2e",
-   "url": "https://www.yourvalley.net/stories/fall-out-boy-bringing-2027-stadium-tour-to-phoenix,739623",
-   "title_original": "Fall Out Boy bringing 2027 stadium tour to Phoenix",
-   "source": "Your Valley",
-   "image": "https://gamma.creativecirclecdn.com/yourvalley/original/20261110-124238-274-fallout%20boy.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T07:00:00+00:00",
-   "title_ja": "Fall Out Boyが2027年フェニックス公演を発表",
-   "summary_ja": "Fall Out Boyが2027年にフェニックスでのスタジアムツアー開催を予定している。（見出しに基づく）",
-   "category": "ライブ・ツアー",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
    ],
    "japan": false,
    "importance": 4,
