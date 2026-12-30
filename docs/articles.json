@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T22:58:26.063060+09:00",
+ "updated_at": "2026-12-31T08:28:08.139532+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -182,7 +182,6 @@
   "WeirdKaya",
   "Wisevoter",
   "X-Press Magazine",
-  "Yahoo",
   "Yahoo!ニュース",
   "ad-hoc-news.de",
   "amass",
@@ -202,52 +201,87 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 278,
- "detail_count": 198,
+ "count": 280,
+ "detail_count": 199,
  "digest": {
-  "headline": "Green DayやThe Offspringなどパンク・ロック界の最新ニュース",
+  "headline": "Green DayやThe Offspringの最新動向を振り返る",
   "points": [
    {
-    "text": "Green DayのBillie Joe ArmstrongがNirvanaを称賛したほか、MarshallがGreen Day用キャビネットを500台製作した。",
+    "text": "Green Day関連では、2013年のロック・アマ・リング公演のフルライブ映像が公開されたほか、Marshallが専用キャビネットを500台製造したことが伝えられています。",
     "ids": [
-     "ed08617352611d0c",
+     "b5bcb8a43ae3bb46",
      "c62ec00573b31f52"
     ]
    },
    {
-    "text": "The Offspringは大晦日のラスベガス公演でスペシャルゲストと共演予定で、Noodlesの代役としてSum 41のDeryck Whibleyが参加する。",
+    "text": "Green DayのBillie Joe Armstrongが、Nirvanaが自身にとってビートルズのような存在であったと語ったことが伝えられています。",
     "ids": [
-     "aa04798b58d8a555",
+     "ed08617352611d0c"
+    ]
+   },
+   {
+    "text": "The OffspringのDexter Hollandが地元オレンジ郡の殿堂入りを果たしたほか、大晦日のラスベガス公演ではSum 41のDeryck WhibleyがNoodlesの代役を務める予定です。",
+    "ids": [
+     "e38d13a0c8373783",
      "65e33868124962c3"
     ]
    },
    {
-    "text": "The Smashing Pumpkinsの大晦日公演にMy Chemical RomanceのFrank Ieroが新たに加入することが明らかになった。",
+    "text": "ParamoreのHayley Williamsが十代の頃にバンドの音楽性を守るために闘った過去を振り返り、Bad Religionの貴重な初期テレビ出演映像も公開されました。",
     "ids": [
-     "98ef3fbe41f8c3b7"
-    ]
-   },
-   {
-    "text": "ParamoreのHayley Williamsが十代の頃の音楽的アイデンティティを巡る闘いを振り返った。",
-    "ids": [
-     "1005a3817c185085"
-    ]
-   },
-   {
-    "text": "Bad Religionの初期テレビ出演映像が公開され、Fall Out Boyの「ACES」がオルタナティブ・ラジオ・チャートで3週連続1位を獲得した。",
-    "ids": [
-     "bc8a728d20d391a4",
-     "ebc76e5cf120691b"
+     "1005a3817c185085",
+     "bc8a728d20d391a4"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-27T22:58:28.275802+09:00",
-  "generated_at": "2026-12-30T22:58:37.627462+09:00",
-  "article_count": 13,
-  "sig": "ba7464b1356a"
+  "from": "2026-12-28T08:28:41.391429+09:00",
+  "generated_at": "2026-12-31T08:28:46.126057+09:00",
+  "article_count": 12,
+  "sig": "91b335a97e89"
  },
  "items": [
+  {
+   "id": "b5bcb8a43ae3bb46",
+   "url": "https://www.thatericalper.com/2026/12/30/watch-green-days-full-2013-rock-am-ring-concert-featuring-american-idiot-and-basket-case",
+   "title_original": "Watch Green Day’s Full 2013 Rock Am Ring Concert Featuring “American Idiot” And “Basket Case”",
+   "source": "That Eric Alper",
+   "image": "https://www.thatericalper.com/wp-content/uploads/2026/12/download-21-2.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-30T22:08:44+00:00",
+   "title_ja": "Green Dayの2013年ロック・アマ・リング公演映像が公開",
+   "summary_ja": "2013年に出演したフェス「Rock Am Ring」でのフルライブ映像が公開された。「American Idiot」や「Basket Case」などの代表曲が披露されたステージの模様を楽しめる。",
+   "category": "映像・映画・書籍",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "e38d13a0c8373783",
+   "url": "https://chaoszine.net/the-offspring-dexter-holland-orange-county-hall-of-fame",
+   "title_original": "Dexter Holland (The Offspring) honoured with Orange County Hall of Fame induction",
+   "source": "Chaoszine",
+   "image": "https://chaoszine.net/wp-content/uploads/2024/07/the-offspring-turku-2023-1.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-30T19:56:15+00:00",
+   "title_ja": "The OffspringのDexter Hollandがオレンジ郡殿堂入り",
+   "summary_ja": "The OffspringのフロントマンであるDexter Hollandが、地元オレンジ郡の殿堂入りを果たした。音楽活動や長年の功績が称えられての顕彰となる。",
+   "category": "チャート・受賞",
+   "band": "The Offspring",
+   "artists": [
+    "Dexter Holland",
+    "The Offspring"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "50b43050722dddc8",
    "url": "https://www.detroitnews.com/things-to-do/events?_evDiscoveryPath=%2Fevent%2F1637267s-dropkick-murphys",
@@ -522,6 +556,27 @@
    "has_detail": true
   },
   {
+   "id": "8d8097dbee767163",
+   "url": "https://www.newsbreak.com/luxury--367435214/5093455483138-green-day-jimmy-fallon-s-hilarious-subway-surprise-720p-hd",
+   "title_original": "Green Day Jimmy Fallon_s Hilarious Subway Surprise 😂🎸 (720P_HD)",
+   "source": "NewsBreak: Local News & Alerts",
+   "image": "https://dcusoqhsuupgy.cloudfront.net/cover/KHLre000_cover_with_play_icon.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-27T12:21:58+00:00",
+   "title_ja": "Green Dayがジミー・ファロンと地下鉄でサプライズ演奏",
+   "summary_ja": "米人気番組の司会者ジミー・ファロンと共に、Green Dayが地下鉄の駅で変装してサプライズ演奏を行った際の映像が公開され、現場のファンを大いに沸かせた。",
+   "category": "映像・映画・書籍",
+   "band": "Green Day",
+   "artists": [
+    "Green Day",
+    "Jimmy Fallon"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
+  {
    "id": "c4099e477af802e1",
    "url": "https://www.grunge.com/2348095/no-1-song-december-27-1996-un-break-my-heart-toni-braxton",
    "title_original": "1996 No. 1, Later Covered By Weezer, Hit The Top 30 Years Ago Today",
@@ -539,6 +594,26 @@
    ],
    "japan": false,
    "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "c221cf5e52cb9cb0",
+   "url": "https://www.thatericalper.com/2026/12/26/weezer-take-the-gathering-overseas-in-2027-and-share-star-studded-c-e-o-video",
+   "title_original": "Weezer Take ‘The Gathering’ Overseas In 2027 And Share Star-Studded “C.E.O.” Video",
+   "source": "That Eric Alper",
+   "image": "https://www.thatericalper.com/wp-content/uploads/2026/12/download-2026-12-26T161012.187-scaled.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-26T21:10:55+00:00",
+   "title_ja": "Weezerが2027年の海外ツアーと新曲MVを発表",
+   "summary_ja": "Weezerが2027年に海外での『The Gathering』ツアーを行うことを発表し、豪華ゲストが出演する「C.E.O.」のミュージックビデオを公開した。",
+   "category": "新曲・新作",
+   "band": "Weezer",
+   "artists": [
+    "Weezer"
+   ],
+   "japan": false,
+   "importance": 4,
    "has_detail": true
   },
   {
@@ -5959,48 +6034,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "5269b2856d4ff871",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/sum-41-ballad-showed-band-182500997.html",
-   "title_original": "This Sum 41 Ballad Showed the Band’s Softer Side & Topped a Radio Year-End Countdown—Now It Turns 22",
-   "source": "Yahoo",
-   "image": "https://s.yimg.com/lo/mysterio/api/0105f4475e921fd47c4f2637ad49f667aecd2c7715545b28714f8f2bc9d79bd7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmen_s_journal_718%2Fcf3b838186f586562896cf1e5eba73c6.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T18:25:00+00:00",
-   "title_ja": "Sum 41のバラード曲が迎えた節目",
-   "summary_ja": "バンドの新たな一面を見せたSum 41の名バラードが、年間チャートで1位を獲得してから22周年という節目を迎えた。",
-   "category": "再発・記念盤",
-   "band": "Sum 41",
-   "artists": [
-    "Sum 41"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "3d1c2e1951cb5cc7",
-   "url": "https://www.theprp.com/2026/11/15/news/fall-out-boy-enlisted-walter-schreifels-of-quicksand-etc-for-their-new-single-doomsday-generation-slacker-for-the-ages",
-   "title_original": "Fall Out Boy Enlisted Walter Schreifels Of Quicksand, Etc. For Their New Single \"Doomsday Generation (Slacker For The Ages)\"",
-   "source": "The PRP",
-   "image": "https://www.theprp.com/app/uploads/2026/11/walterschreifels-1200x675.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T18:17:18+00:00",
-   "title_ja": "Fall Out Boyの新曲にウォルター・シュレイフェルズが参加",
-   "summary_ja": "Fall Out Boyの新曲「Doomsday Generation (Slacker For The Ages)」の制作にQuicksand等のWalter Schreifelsが参加しています。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy",
-    "Walter Schreifels",
-    "Quicksand"
-   ],
-   "japan": false,
-   "importance": 4,
    "has_detail": true
   }
  ]
