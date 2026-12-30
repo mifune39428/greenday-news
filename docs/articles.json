@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T08:22:10.852778+09:00",
+ "updated_at": "2026-12-30T14:53:03.147676+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -158,6 +158,7 @@
   "The AU Review",
   "The Chenab Times",
   "The Desert Sun",
+  "The Detroit News",
   "The Hofstra Chronicle",
   "The Honey POP",
   "The Hype Magazine",
@@ -207,52 +208,66 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 287,
- "detail_count": 205,
+ "count": 286,
+ "detail_count": 203,
  "digest": {
-  "headline": "パンク・ロック界の最新ニュース：Green Dayや大晦日公演情報など",
+  "headline": "パンク・ロック界の最新動向と年末の注目ニュースまとめ",
   "points": [
    {
-    "text": "Green DayのBillie Joe ArmstrongがNirvanaをビートルズのような存在と称賛し、MarshallがGreen Day用に500台のキャビネットを製作した。",
+    "text": "Green DayのBillie Joe ArmstrongがNirvanaを称賛したほか、MarshallがGreen Day用に500台のキャビネットを製作した。",
     "ids": [
      "ed08617352611d0c",
      "c62ec00573b31f52"
     ]
    },
    {
-    "text": "The Offspringは大晦日のラスベガス公演でスペシャルゲストを迎える予定で、Noodlesの代役としてSum 41のDeryck Whibleyが出演する。",
+    "text": "The Offspringは大晦日のラスベガス公演でスペシャルゲストを迎えて開催予定であり、Noodlesの代わりにSum 41のDeryck Whibleyが出演する。",
     "ids": [
      "aa04798b58d8a555",
      "65e33868124962c3"
     ]
    },
    {
-    "text": "The Smashing Pumpkinsは年末の大晦日公演に向けてMy Chemical RomanceのFrank Ieroを新体制のメンバーとして迎えた。",
+    "text": "The Smashing Pumpkinsの大晦日公演に向けて、My Chemical RomanceのFrank Ieroが新たにバンドへ加入した。",
     "ids": [
      "98ef3fbe41f8c3b7"
     ]
    },
    {
-    "text": "Fall Out Boyの楽曲「ACES」がオルタナティブ・ラジオ・チャートで3週連続の1位を獲得して好調を維持している。",
+    "text": "ParamoreのHayley Williamsが十代の頃の音楽的アイデンティティを巡る闘いを振り返り、Bad Religionの初期テレビ出演映像も公開された。",
     "ids": [
-     "ebc76e5cf120691b"
-    ]
-   },
-   {
-    "text": "Bad Religionの初期テレビ出演映像が公開され、ParamoreのHayley Williamsは十代の頃の音楽的アイデンティティを守る闘いを振り返った。",
-    "ids": [
-     "bc8a728d20d391a4",
-     "1005a3817c185085"
+     "1005a3817c185085",
+     "bc8a728d20d391a4"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-27T08:22:22.323818+09:00",
-  "generated_at": "2026-12-30T08:22:23.771823+09:00",
-  "article_count": 13,
-  "sig": "d2e53b31e5a0"
+  "from": "2026-12-27T14:53:07.118839+09:00",
+  "generated_at": "2026-12-30T14:53:08.488236+09:00",
+  "article_count": 14,
+  "sig": "e1c7b6040a16"
  },
  "items": [
+  {
+   "id": "50b43050722dddc8",
+   "url": "https://www.detroitnews.com/things-to-do/events?_evDiscoveryPath=%2Fevent%2F1637267s-dropkick-murphys",
+   "title_original": "Dropkick Murphys",
+   "source": "The Detroit News",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-30T02:53:40+00:00",
+   "title_ja": "Dropkick Murphysの最新情報",
+   "summary_ja": "Dropkick Murphysに関する海外のニュース記事が報じられています。詳細は本文をご確認ください。",
+   "category": "その他",
+   "band": "Dropkick Murphys",
+   "artists": [
+    "Dropkick Murphys"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "4567bbddac6cb0ab",
    "url": "https://revolvermag.com/products/copy-of-my-chemical-romance-i-brought-you-bullets-you-brought-me-love-kidrobot-limited-edition-3-mini-figure-set",
@@ -271,7 +286,7 @@
    ],
    "japan": false,
    "importance": 1,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "1005a3817c185085",
@@ -6147,47 +6162,6 @@
    ],
    "japan": false,
    "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "6a8575fe678e981c",
-   "url": "https://www.noise11.com/vinterviews/jay-bentley-on-bad-religions-future-new-music-australian-touring-noise11",
-   "title_original": "Jay Bentley On Bad Religion’s Future, New Music & Australian Touring | Noise11",
-   "source": "Noise11",
-   "image": "https://i0.wp.com/www.noise11.com/wp/wp-content/uploads/2026/11/Bad-Religion-thumbnail.jpeg?fit=220%2C123&ssl=1",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T02:08:29+00:00",
-   "title_ja": "Bad Religionの今後や新作、豪州ツアーについて語る",
-   "summary_ja": "Bad ReligionのJay Bentleyが、バンドの今後の展望や新曲の可能性、オーストラリアでのツアーについて語ったインタビュー。",
-   "category": "メンバー・発言",
-   "band": "Bad Religion",
-   "artists": [
-    "Jay Bentley",
-    "Bad Religion"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "bf994a8ce6b6e5ca",
-   "url": "https://www.thatericalper.com/2026/11/14/video-green-day-ignite-rock-in-rio-with-american-idiot-and-punk-rock-classics",
-   "title_original": "Video: Green Day Ignite Rock In Rio With \"American Idiot\" And Punk Rock Classics",
-   "source": "That Eric Alper",
-   "image": "https://www.thatericalper.com/wp-content/uploads/2026/11/download-2026-11-14T191153.973.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-15T00:12:25+00:00",
-   "title_ja": "Green Day、Rock In Rioで名曲を披露し熱狂させる",
-   "summary_ja": "Green DayがRock In Rioに出演し、「American Idiot」をはじめとするパンクのクラシックナンバーを演奏して観客を熱狂させた。",
-   "category": "ライブ・ツアー",
-   "band": "Green Day",
-   "artists": [
-    "Green Day"
-   ],
-   "japan": false,
-   "importance": 3,
    "has_detail": true
   }
  ]
