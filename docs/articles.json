@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T08:28:08.139532+09:00",
+ "updated_at": "2026-12-31T14:54:42.949272+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -76,6 +76,7 @@
   "Ghost Cult Magazine",
   "Grunge",
   "Guitar World",
+  "Happy Mag",
   "Headline Planet",
   "Hockey.com",
   "Hoodline",
@@ -97,7 +98,6 @@
   "Loudwire",
   "MELODIC Magazine",
   "MKFM",
-  "MUSIC SCENE MEDIA",
   "MYC! Malaysian Youth Community",
   "Malay Mail",
   "Manila Bulletin",
@@ -119,7 +119,6 @@
   "PUNKLOID",
   "Parade Magazine",
   "Paul Tan's Automotive News",
-  "PhilNews",
   "Philstar Life",
   "PopCulture.com",
   "Premier Guitar",
@@ -148,6 +147,7 @@
   "Speaks Media",
   "Spectrum Culture",
   "Spotlight Report",
+  "TVGuide.co.uk",
   "That Eric Alper",
   "The 13th Floor",
   "The AU Review",
@@ -202,32 +202,34 @@
   "매일경제"
  ],
  "count": 280,
- "detail_count": 199,
+ "detail_count": 198,
  "digest": {
-  "headline": "Green DayやThe Offspringの最新動向を振り返る",
+  "headline": "Green DayやThe Offspringらの最新ニュースが到着",
   "points": [
    {
-    "text": "Green Day関連では、2013年のロック・アマ・リング公演のフルライブ映像が公開されたほか、Marshallが専用キャビネットを500台製造したことが伝えられています。",
+    "text": "Green DayのBillie Joe ArmstrongがNirvanaを称賛したほか、2013年のRock Am Ring公演映像が公開され、Marshallがバンド用のキャビネットを500台製作した。",
     "ids": [
      "b5bcb8a43ae3bb46",
+     "ed08617352611d0c",
      "c62ec00573b31f52"
     ]
    },
    {
-    "text": "Green DayのBillie Joe Armstrongが、Nirvanaが自身にとってビートルズのような存在であったと語ったことが伝えられています。",
+    "text": "The Offspringは大晦日のラスベガスでのカウントダウン公演に向け、Sum 41のDeryck WhibleyがNoodlesの代役を務めることやスペシャルゲストの共演を発表し、Dexter Hollandはオレンジ郡殿堂入りを果たした。",
     "ids": [
-     "ed08617352611d0c"
-    ]
-   },
-   {
-    "text": "The OffspringのDexter Hollandが地元オレンジ郡の殿堂入りを果たしたほか、大晦日のラスベガス公演ではSum 41のDeryck WhibleyがNoodlesの代役を務める予定です。",
-    "ids": [
+     "1bd94466fbbb5e36",
      "e38d13a0c8373783",
-     "65e33868124962c3"
+     "aa04798b58d8a555"
     ]
    },
    {
-    "text": "ParamoreのHayley Williamsが十代の頃にバンドの音楽性を守るために闘った過去を振り返り、Bad Religionの貴重な初期テレビ出演映像も公開されました。",
+    "text": "My Chemical Romanceのファン投票による人気曲特集がNOW Rockで放送されることが決定した。",
+    "ids": [
+     "4006c767a1937fe8"
+    ]
+   },
+   {
+    "text": "ParamoreのHayley Williamsが十代の頃にバンドの音楽性を守るために闘った過去を振り返り、Bad Religionの貴重な初期テレビ出演映像も公開された。",
     "ids": [
      "1005a3817c185085",
      "bc8a728d20d391a4"
@@ -235,12 +237,52 @@
    }
   ],
   "days": 3,
-  "from": "2026-12-28T08:28:41.391429+09:00",
-  "generated_at": "2026-12-31T08:28:46.126057+09:00",
+  "from": "2026-12-28T14:54:51.475884+09:00",
+  "generated_at": "2026-12-31T14:54:53.161105+09:00",
   "article_count": 12,
-  "sig": "91b335a97e89"
+  "sig": "5393016c270d"
  },
  "items": [
+  {
+   "id": "1bd94466fbbb5e36",
+   "url": "https://happymag.tv/offspring",
+   "title_original": "The Offspring are playing NYE – expect hit after hit -",
+   "source": "Happy Mag",
+   "image": "https://happymag.tv/wp-content/uploads/2026/12/offspring-Website-Feature-1800-x-1084.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-31T04:30:00+00:00",
+   "title_ja": "The Offspringが年末年始のカウントダウン公演を開催",
+   "summary_ja": "The Offspringが年越し公演を行うことが決定した。数々のヒット曲を披露するステージが予定されている。",
+   "category": "ライブ・ツアー",
+   "band": "The Offspring",
+   "artists": [
+    "The Offspring"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "4006c767a1937fe8",
+   "url": "https://www.tvguide.co.uk/schedule/f24fc87a-197f-51d9-a7c9-04179505324f/my-chemical-romance-fan-favourites",
+   "title_original": "My Chemical Romance: Fan Favourites on NOW Rock: full details and when it's on",
+   "source": "TVGuide.co.uk",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-31T00:10:48+00:00",
+   "title_ja": "NOW RockにてMy Chemical Romanceのファン特集が放送",
+   "summary_ja": "音楽チャンネルNOW RockでMy Chemical Romanceのファン投票による人気曲特集の放送が決定し、詳細が発表された。",
+   "category": "映像・映画・書籍",
+   "band": "My Chemical Romance",
+   "artists": [
+    "My Chemical Romance"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "b5bcb8a43ae3bb46",
    "url": "https://www.thatericalper.com/2026/12/30/watch-green-days-full-2013-rock-am-ring-concert-featuring-american-idiot-and-basket-case",
@@ -574,7 +616,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "c4099e477af802e1",
@@ -5990,47 +6032,6 @@
    "band": "My Chemical Romance",
    "artists": [
     "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "06de0f9a9796eccb",
-   "url": "https://philnews.ph/2026/11/16/gerard-way-calls-my-chemical-romances-manila-concert-a-night-hell-remember-forever",
-   "title_original": "Gerard Way Calls My Chemical Romance's Manila Concert a Night to Remember Forever",
-   "source": "PhilNews",
-   "image": "https://philnews.ph/wp-content/uploads/2026/11/my-chemical-romance-philippine-arena-concert.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-16T05:12:21+00:00",
-   "title_ja": "Gerard Wayがマニラ公演を振り返る",
-   "summary_ja": "My Chemical RomanceのGerard Wayが、マニラで行われた公演を生涯忘れられない素晴らしい夜だったと語った。",
-   "category": "メンバー・発言",
-   "band": "My Chemical Romance",
-   "artists": [
-    "Gerard Way",
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "a3962f52b33d4bdb",
-   "url": "https://www.musicscenemedia.com/fall-out-boy-play-their-aces-high-to-start-new-era",
-   "title_original": "Fall Out Boy Play Their “ACES” High to Start New Era",
-   "source": "MUSIC SCENE MEDIA",
-   "image": "https://storage.ghost.io/c/45/44/45447b2a-1a8d-4c85-9978-92a7b7921d74/content/images/size/w1200/2026/11/899669130_2094571918611937_6533596920529136850_n-1.jpeg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-16T03:00:10+00:00",
-   "title_ja": "Fall Out Boyが新たな時代の幕開けを飾る",
-   "summary_ja": "Fall Out Boyが新章のスタートに向けて、力強いライブパフォーマンスを披露して新たな魅力を提示した。",
-   "category": "ライブ・ツアー",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
    ],
    "japan": false,
    "importance": 3,
