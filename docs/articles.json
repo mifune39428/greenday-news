@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T14:54:42.949272+09:00",
+ "updated_at": "2026-12-31T23:13:54.523959+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -49,6 +49,7 @@
   "BLABBERMOUTH.NET",
   "Backseat Mafia",
   "Berkeleyside",
+  "Big Country News |",
   "Billboard",
   "Blu-ray.com",
   "Blunt Magazine",
@@ -100,7 +101,6 @@
   "MKFM",
   "MYC! Malaysian Youth Community",
   "Malay Mail",
-  "Manila Bulletin",
   "Manila Standard",
   "Metal Insider",
   "MojaNiderlandia.pl",
@@ -119,7 +119,6 @@
   "PUNKLOID",
   "Parade Magazine",
   "Paul Tan's Automotive News",
-  "Philstar Life",
   "PopCulture.com",
   "Premier Guitar",
   "Punknews.org",
@@ -201,25 +200,30 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 280,
+ "count": 281,
  "detail_count": 198,
  "digest": {
-  "headline": "Green DayやThe Offspringらの最新ニュースが到着",
+  "headline": "パンク・ロック界の最新ニュース：Green DayやBlink-182の話題など",
   "points": [
    {
-    "text": "Green DayのBillie Joe ArmstrongがNirvanaを称賛したほか、2013年のRock Am Ring公演映像が公開され、Marshallがバンド用のキャビネットを500台製作した。",
+    "text": "Green DayのBillie Joe ArmstrongがNirvanaを称賛したほか、2013年のRock Am Ring公演映像や名曲の解説記事などが公開された。",
     "ids": [
      "b5bcb8a43ae3bb46",
      "ed08617352611d0c",
-     "c62ec00573b31f52"
+     "16f1e79cbada1e0a"
     ]
    },
    {
-    "text": "The Offspringは大晦日のラスベガスでのカウントダウン公演に向け、Sum 41のDeryck WhibleyがNoodlesの代役を務めることやスペシャルゲストの共演を発表し、Dexter Hollandはオレンジ郡殿堂入りを果たした。",
+    "text": "Blink-182が2027年開催のフェスティバル「Welcome to Rockville 2027」のヘッドライナーに発表された。",
+    "ids": [
+     "f56e2c7843f09b47"
+    ]
+   },
+   {
+    "text": "The Offspringが年末年始のカウントダウン公演を開催するほか、Dexter Hollandが地元オレンジ郡の殿堂入りを果たした。",
     "ids": [
      "1bd94466fbbb5e36",
-     "e38d13a0c8373783",
-     "aa04798b58d8a555"
+     "e38d13a0c8373783"
     ]
    },
    {
@@ -229,20 +233,82 @@
     ]
    },
    {
-    "text": "ParamoreのHayley Williamsが十代の頃にバンドの音楽性を守るために闘った過去を振り返り、Bad Religionの貴重な初期テレビ出演映像も公開された。",
+    "text": "ParamoreのHayley Williamsが、十代の頃にバンドの音楽性を守るための闘いを振り返った。",
     "ids": [
-     "1005a3817c185085",
-     "bc8a728d20d391a4"
+     "1005a3817c185085"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-28T14:54:51.475884+09:00",
-  "generated_at": "2026-12-31T14:54:53.161105+09:00",
+  "from": "2026-12-28T23:14:23.530298+09:00",
+  "generated_at": "2026-12-31T23:14:24.752892+09:00",
   "article_count": 12,
-  "sig": "5393016c270d"
+  "sig": "b173abff8ca7"
  },
  "items": [
+  {
+   "id": "f56e2c7843f09b47",
+   "url": "https://www.bigcountrynewsconnection.com/blink-182-korn-pierce-the-veil-and-bad-omens-to-headline-welcome-to-rockville-2027",
+   "title_original": "Blink-182, Korn, Pierce the Veil and Bad Omens to headline Welcome to Rockville 2027",
+   "source": "Big Country News |",
+   "image": "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/2801/2026/12/31094037/shutterstock_2523585089-1344763.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-31T17:40:37+00:00",
+   "title_ja": "Welcome to Rockville 2027のヘッドライナーにBlink-182らが発表",
+   "summary_ja": "2027年に開催されるフェスティバル「Welcome to Rockville 2027」のヘッドライナーとして、Blink-182、Korn、Pierce the Veil、Bad Omensの出演が発表された。",
+   "category": "フェス出演",
+   "band": "Blink-182",
+   "artists": [
+    "Blink-182",
+    "Korn",
+    "Pierce the Veil",
+    "Bad Omens"
+   ],
+   "japan": false,
+   "importance": 4,
+   "detail_tries": 1
+  },
+  {
+   "id": "16f1e79cbada1e0a",
+   "url": "https://parade.com/entertainment/green-day-good-riddance-song-meaning",
+   "title_original": "What Is the Real Meaning Behind Green Day’s ‘Good Riddance’?",
+   "source": "Parade Magazine",
+   "image": "",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-31T13:50:00+00:00",
+   "title_ja": "Green Dayの名曲「Good Riddance」に込められた真の意味とは？",
+   "summary_ja": "Green Dayの代表曲「Good Riddance (Time of Your Life)」の歌詞や背景に迫る解説記事。楽曲に込められた本当の意味や制作の背景について検証している。",
+   "category": "その他",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 2,
+   "detail_tries": 1
+  },
+  {
+   "id": "3a438c8c8c4e9b21",
+   "url": "https://www.radiorock.com.br/en/news/american-idiot-green-day-older-than-eye-of-the-tiger-2004",
+   "title_original": "“American Idiot” is now older than “Eye of the Tiger” was in 2004",
+   "source": "89 A Rádio Rock",
+   "image": "https://www.radiorock.com.br/api/media/file/billie-joe-armstrong-american-idiot-rocky-iii-eye-of-the-tiger-1600x900.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-31T13:23:31.401000+00:00",
+   "title_ja": "Green Day『American Idiot』のリリースからの歳月が話題に",
+   "summary_ja": "Green Dayが2004年にリリースした『American Idiot』の経年が、同作発売時の「Eye of the Tiger」の古さを超えたことが話題となっている。",
+   "category": "その他",
+   "band": "Green Day",
+   "artists": [
+    "Green Day"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
   {
    "id": "1bd94466fbbb5e36",
    "url": "https://happymag.tv/offspring",
@@ -281,7 +347,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "b5bcb8a43ae3bb46",
@@ -5995,46 +6061,6 @@
    ],
    "japan": false,
    "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "7839e1ed76452edd",
-   "url": "https://mb.com.ph/2026/11/16/a-proposal-a-promise-fulfilled-and-more-stories-at-my-chemical-romances-2026-manila-concert",
-   "title_original": "A proposal, a promise fulfilled, and more stories at My Chemical Romance's 2026 Manila concert",
-   "source": "Manila Bulletin",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-16T11:19:15+00:00",
-   "title_ja": "My Chemical Romanceのマニラ公演で起きた感動の瞬間",
-   "summary_ja": "My Chemical Romanceのマニラ公演では、プロポーズの成功や約束の成就など、ファンにとって忘れられない特別なエピソードが数多く生まれた。",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "fc3ef244a7556041",
-   "url": "https://philstarlife.com/geeky/170611-fangirlgigs-my-chemical-romance-bulacan",
-   "title_original": "#FangirlGigs: My Chemical Romance’s PH return was a night of dreams and nostalgia",
-   "source": "Philstar Life",
-   "image": "https://d2nnykqiaju69u.cloudfront.net/pslife_photos/Melanie_temp/MCR%20BANNER.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-16T09:23:21+00:00",
-   "title_ja": "My Chemical Romanceのマニラ公演は夢とノスタルジーの夜に",
-   "summary_ja": "My Chemical Romanceの待望のフィリピン公演が実現した。ファンにとって夢とノスタルジーが詰まった感動的な一夜となった様子が報じられている。",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
    "has_detail": true
   }
  ]
