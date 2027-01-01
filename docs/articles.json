@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T15:20:56.072710+09:00",
+ "updated_at": "2027-01-02T04:41:46.316578+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -96,14 +96,12 @@
   "Law Commentary",
   "Louder",
   "Loudwire",
-  "MELODIC Magazine",
   "MKFM",
   "MYC! Malaysian Youth Community",
   "Malay Mail",
   "Manila Standard",
   "MojaNiderlandia.pl",
   "Music and Gigs",
-  "MusicRadar",
   "MyNewsLA.com",
   "NHL.com",
   "NME",
@@ -132,7 +130,6 @@
   "Rockum",
   "Rolling Stone Australia",
   "RouteNote",
-  "SAYS",
   "SPIN Magazine",
   "SSBCrack",
   "San Bernardino Sun",
@@ -150,7 +147,6 @@
   "The Chenab Times",
   "The Desert Sun",
   "The Detroit News",
-  "The Hofstra Chronicle",
   "The Honey POP",
   "The Hype Magazine",
   "The Metalverse",
@@ -196,13 +192,19 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 272,
- "detail_count": 191,
+ "count": 267,
+ "detail_count": 188,
  "digest": {
-  "headline": "パンク・ロック系バンドの最新ニュースまとめ",
+  "headline": "パンク・ロックシーンの直近3日間の動向まとめ",
   "points": [
    {
-    "text": "Green Dayの2013年ロック・アマ・リング公演のフルライブ映像が公開されたほか、名曲の解説や『American Idiot』に関する話題が報じられた。",
+    "text": "Blink-182が「Welcome to Rockville 2027」のヘッドライナーに発表されました。",
+    "ids": [
+     "f56e2c7843f09b47"
+    ]
+   },
+   {
+    "text": "Green Dayの2013年「Rock Am Ring」公演のフルライブ映像が公開され、名曲の解説記事なども話題となりました。",
     "ids": [
      "b5bcb8a43ae3bb46",
      "16f1e79cbada1e0a",
@@ -210,34 +212,72 @@
     ]
    },
    {
-    "text": "Blink-182らがフェスティバル「Welcome to Rockville 2027」のヘッドライナーとして出演することが発表された。",
+    "text": "Sum 41のデリックがThe Offspringの大晦日ライブで共演し、The Offspringのデクスター・ホランドはオレンジ郡殿堂入りを果たしました。",
     "ids": [
-     "f56e2c7843f09b47"
-    ]
-   },
-   {
-    "text": "My Chemical Romanceは『The Black Parade』20周年記念盤の発売やファン特集の放送、キッズ仕様の話題などが伝えられた。",
-    "ids": [
-     "241c677697e6e235",
-     "4006c767a1937fe8",
-     "4567bbddac6cb0ab"
-    ]
-   },
-   {
-    "text": "The Offspringは年末年始のカウントダウン公演の開催が決定し、メンバーのDexter Hollandが地元オレンジ郡の殿堂入りを果たした。",
-    "ids": [
+     "535acb889a3bf25a",
      "1bd94466fbbb5e36",
      "e38d13a0c8373783"
+    ]
+   },
+   {
+    "text": "My Chemical Romanceは『The Black Parade』の20周年盤リリースやファン特集の放送に加え、大晦日の配信やメンバーの共演が伝えられました。",
+    "ids": [
+     "241c677697e6e235",
+     "9e66ef3c2763dd97",
+     "4006c767a1937fe8"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-29T15:21:03.923063+09:00",
-  "generated_at": "2027-01-01T15:21:20.316089+09:00",
-  "article_count": 12,
-  "sig": "1a1df2df0161"
+  "from": "2026-12-30T04:42:30.707987+09:00",
+  "generated_at": "2027-01-02T04:42:34.171890+09:00",
+  "article_count": 13,
+  "sig": "b2f6161e51fc"
  },
  "items": [
+  {
+   "id": "e660f1b664df99b2",
+   "url": "https://www.theprp.com/2027/01/01/news/watch-the-smashing-pumpkins-played-1979-with-my-chemical-romances-frank-iero-for-dick-clarks-new-years-rockin-eve",
+   "title_original": "Watch: The Smashing Pumpkins Played \"1979\" With My Chemical Romance's Frank Iero For 'Dick Clark's New Year's Rockin' Eve'",
+   "source": "The PRP",
+   "image": "https://www.theprp.com/app/uploads/2026/06/thesmashingpumpkinslarge-1200x675.webp",
+   "lang": "en",
+   "region": "global",
+   "published": "2027-01-01T17:44:34+00:00",
+   "title_ja": "My Chemical Romanceのメンバーが共演",
+   "summary_ja": "年末のテレビ特番のステージで、The Smashing PumpkinsとMy Chemical RomanceのFrank Ieroが共演したことを伝えています。",
+   "category": "ライブ・ツアー",
+   "band": "My Chemical Romance",
+   "artists": [
+    "The Smashing Pumpkins",
+    "Frank Iero"
+   ],
+   "japan": false,
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "535acb889a3bf25a",
+   "url": "https://www.radiorock.com.br/en/news/deryck-whibley-sum-41-the-offspring-new-years-eve-las-vegas-noodles",
+   "title_original": "Sum 41’s Deryck Whibley plays New Year’s Eve with The Offspring",
+   "source": "89 A Rádio Rock",
+   "image": "https://www.radiorock.com.br/api/media/file/deryck-whibley-rock-im-park-2023-microfone-1600x900.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2027-01-01T14:14:48.667000+00:00",
+   "title_ja": "Sum 41のデリックがThe Offspringと共演",
+   "summary_ja": "Sum 41のフロントマンであるDeryck Whibleyが、大晦日のThe Offspringのライブに参加してパフォーマンスを披露しました。イベ…",
+   "category": "ライブ・ツアー",
+   "band": "Sum 41",
+   "artists": [
+    "Deryck Whibley",
+    "The Offspring",
+    "Sum 41"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "241c677697e6e235",
    "url": "https://www.antimusic.com/news/27/r0101my_chemical_romance_expanded_the_black_parade_for_20th_anniversary_2026_in_review.shtml",
@@ -280,6 +320,28 @@
    "japan": false,
    "importance": 4,
    "detail_tries": 2
+  },
+  {
+   "id": "9e66ef3c2763dd97",
+   "url": "https://www.newsbreak.com/95-rock-kknn-520698/5100855021576-how-to-watch-stream-smashing-pumpkins-my-chemical-romance-s-frank-iero-on-new-year-s-eve",
+   "title_original": "How to Watch/Stream Smashing Pumpkins + My Chemical Romance's Frank Iero on New Year's Eve",
+   "source": "NewsBreak: Local News & Alerts",
+   "image": "https://img.particlenews.com/img/id/45r94S_1IajwylR00",
+   "lang": "en",
+   "region": "global",
+   "published": "2026-12-31T14:18:08+00:00",
+   "title_ja": "Smashing PumpkinsとFrank Ieroの大晦日配信を視聴する方法",
+   "summary_ja": "大晦日に配信・放送されるSmashing PumpkinsおよびMy Chemical RomanceのFrank Ieroが出演するイベントの視聴方法を解説した記事。大晦日のストリーミング配信に関する情報がまとめられている。",
+   "category": "ライブ・ツアー",
+   "band": "My Chemical Romance",
+   "artists": [
+    "Smashing Pumpkins",
+    "My Chemical Romance",
+    "Frank Iero"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "16f1e79cbada1e0a",
@@ -5698,176 +5760,6 @@
    "japan": false,
    "importance": 4,
    "has_detail": true
-  },
-  {
-   "id": "a1b883fd3d4e96ad",
-   "url": "https://www.theprp.com/2026/11/17/news/limp-bizkit-blink-182-pierce-the-veil-the-used-etc-booked-for-2027-when-we-were-young-festival",
-   "title_original": "Limp Bizkit, Blink-182, Pierce The Veil, The Used, Etc. Booked For 2027 'When We Were Young' Festival",
-   "source": "The PRP",
-   "image": "https://www.theprp.com/app/uploads/2026/11/whenwewereyoungfestival2027-1200x675.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T19:41:09+00:00",
-   "title_ja": "2027年開催のWhen We Were Youngフェス出演者が発表",
-   "summary_ja": "ラスベガスで開催される「When We Were Young」フェスティバルの2027年公演が発表され、Blink-182やLimp Bizkitらの出演が明らかになった。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Limp Bizkit",
-    "Pierce The Veil",
-    "The Used"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "735909052b3ff8ce",
-   "url": "https://thehofstrachronicle.com/115963/arts-entertainment/my-chemical-romances-the-black-parade-marches-on",
-   "title_original": "My Chemical Romance’s ‘The Black Parade’ marches on",
-   "source": "The Hofstra Chronicle",
-   "image": "https://thehofstrachronicle.com/wp-content/uploads/2026/11/My-Chemical-Romance-cr-Chapman-Baehler-press-2024-billboard-1548_bf0f86.jpg.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T18:03:26+00:00",
-   "title_ja": "My Chemical Romanceの名盤が持つ色褪せない魅力",
-   "summary_ja": "My Chemical Romanceの歴史的傑作『The Black Parade』が現在もファンやシーンに与え続けている多大な影響や、その楽曲群の求心力について振り返る。",
-   "category": "その他",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "9dc4a6ceb49ae9f9",
-   "url": "https://www.punkloid.com/news/the-hayley-williams-show",
-   "title_original": "ParamoreのHayley Williams、2027年3月に来日公演決定！東京・豊洲PITで「The Hayley Williams Show」開催",
-   "source": "PUNKLOID",
-   "image": "https://www.punkloid.com/wp-content/uploads/2026/11/The-Hayley-Williams-Show-.png",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-17T16:39:28+00:00",
-   "title_ja": "ParamoreのHayley Williamsが来日公演を発表",
-   "summary_ja": "ParamoreのHayley Williamsが2027年3月に東京・豊洲PITで「The Hayley Williams Show」を開催することを決定した。",
-   "category": "ライブ・ツアー",
-   "band": "Paramore",
-   "artists": [
-    "Hayley Williams",
-    "Paramore"
-   ],
-   "japan": true,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "4e5b41e9b3925bb3",
-   "url": "https://says.com/my/entertainment/pop-shuvit-to-open-for-my-chemical-romance-in-kl",
-   "title_original": "Pop Shuvit To Open For My Chemical Romance In KL",
-   "source": "SAYS",
-   "image": "https://media.says.com/2026/11/0DuMVhUo-Tammys-cover-image-5.png",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T15:09:21+00:00",
-   "title_ja": "Pop ShuvitがKL公演でMCRのサポートを務める",
-   "summary_ja": "Pop Shuvitがクアラルンプールで行われるMy Chemical Romanceの公演でオープニングアクトを務めることが決定した。",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "My Chemical Romance",
-    "Pop Shuvit"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "08bf2dfcaab03162",
-   "url": "https://www.melodicmag.com/news/fall-out-boy-release-doomsday-generation",
-   "title_original": "Fall Out Boy shares second new song in a week, “Doomsday Generation (Slacker For The Ages)”",
-   "source": "MELODIC Magazine",
-   "image": "https://i0.wp.com/www.melodicmag.com/wp-content/uploads/2026/11/fall-out-boy-doomsday-generation-single-artwork.jpg?fit=1500%2C1500&quality=80&ssl=1",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T14:03:00+00:00",
-   "title_ja": "Fall Out Boyが新曲「Doomsday Generation」を公開",
-   "summary_ja": "Fall Out Boyが1週間のうちに2曲目となる新曲「Doomsday Generation (Slacker For The Ages)」を発表した。",
-   "category": "新曲・新作",
-   "band": "Fall Out Boy",
-   "artists": [
-    "Fall Out Boy"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "44b1af7a38e85e0d",
-   "url": "https://blabbermouth.net/news/blink-182-and-pierce-the-veil-to-headline-2027-when-we-were-young-festival-in-las-vegas",
-   "title_original": "BLINK-182 And PIERCE THE VEIL To Headline 2027 'When We Were Young' Festival In Las Vegas",
-   "source": "BLABBERMOUTH.NET",
-   "image": "https://assets.blabbermouth.net/media/whenwewereyoungoct2027top_638.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T13:27:53+00:00",
-   "title_ja": "ラスベガスのWhen We Were Young 2027詳細",
-   "summary_ja": "ラスベガスで開催されるWhen We Were Youngフェスにおいて、Blink-182とPierce the Veilがヘッドライナーを務めることが発表された。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Pierce the Veil"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "d578d3bb9a71b501",
-   "url": "https://www.musicradar.com/artists/i-was-writing-the-lyrics-and-melody-for-the-chorus-and-i-looked-at-taylor-and-said-oh-my-gosh-can-i-do-this-it-sounds-really-poppy-hayley-williams-on-the-hit-song-that-reinvented-paramores-sound",
-   "title_original": "“I was writing the lyrics and melody for the chorus, and I looked at Taylor and said, ‘Oh my gosh, can I do this? It sounds really poppy’”: Hayley Williams on the hit song that reinvented Paramore’s sound",
-   "source": "MusicRadar",
-   "image": "https://cdn.mos.cms.futurecdn.net/b3seJtQyPWvGsMvPKQ8PBe-2383-80.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T13:10:33+00:00",
-   "title_ja": "Paramoreのサウンドを変えたヒット曲の裏側を語る",
-   "summary_ja": "Hayley Williamsがインタビューに応じ、バンドの音楽性を大きく変えるきっかけとなったヒット曲の制作当時を振り返り、ポップな仕上がりに戸惑ったエピソードを明かした。",
-   "category": "メンバー・発言",
-   "band": "Paramore",
-   "artists": [
-    "Hayley Williams",
-    "Paramore"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "fcebd40ac67c263b",
-   "url": "https://www.loudersound.com/news/paramore-hayley-williams-curating-headlining-outbreak-festival-2027",
-   "title_original": "Paramore’s Hayley Williams is curating and headlining Outbreak Fest 2027, with Failure, Drain and many more joining her on the lineup",
-   "source": "Louder",
-   "image": "https://cdn.mos.cms.futurecdn.net/FCT9cNrzNjR2WwM4Y5CKid-1280-80.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T09:47:08+00:00",
-   "title_ja": "ParamoreのHayley WilliamsがOutbreak Fest 2027のキュレーター兼ヘッドライナーに",
-   "summary_ja": "ParamoreのHayley Williamsが、2027年開催の「Outbreak Fest」でキュレーターとヘッドライナーを務める。FailureやDrainら多数の出演アーティストも発表された。",
-   "category": "フェス出演",
-   "band": "Paramore",
-   "artists": [
-    "Hayley Williams",
-    "Paramore",
-    "Failure",
-    "Drain"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
   }
  ]
 }
