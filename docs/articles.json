@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T04:41:46.316578+09:00",
+ "updated_at": "2027-01-02T14:45:17.956514+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -79,7 +79,6 @@
   "Happy Mag",
   "Headline Planet",
   "Hockey.com",
-  "Hoodline",
   "Howl.link",
   "IMDb",
   "Impericon",
@@ -97,7 +96,6 @@
   "Louder",
   "Loudwire",
   "MKFM",
-  "MYC! Malaysian Youth Community",
   "Malay Mail",
   "Manila Standard",
   "MojaNiderlandia.pl",
@@ -153,7 +151,6 @@
   "The Mosh Network",
   "The Moshville Times",
   "The Music Universe",
-  "The Needle Drop",
   "The Note",
   "The PRP",
   "The Press",
@@ -173,7 +170,6 @@
   "WeirdKaya",
   "Wisevoter",
   "X-Press Magazine",
-  "Yahoo!ニュース",
   "ad-hoc-news.de",
   "amass",
   "antiMusic",
@@ -192,49 +188,74 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 267,
- "detail_count": 188,
+ "count": 263,
+ "detail_count": 187,
  "digest": {
-  "headline": "パンク・ロックシーンの直近3日間の動向まとめ",
+  "headline": "Green DayやSum 41、MCRらの年末年始の動きを総括",
   "points": [
    {
-    "text": "Blink-182が「Welcome to Rockville 2027」のヘッドライナーに発表されました。",
+    "text": "Green Dayの2013年Rock Am Ring公演のフルライブ映像が公開され、代表曲が披露されたステージの模様が楽しめる。",
+    "ids": [
+     "b5bcb8a43ae3bb46"
+    ]
+   },
+   {
+    "text": "Sum 41のDeryck WhibleyがラスベガスのThe Offspringの年越しライブにNoodlesの代役として参加した。",
+    "ids": [
+     "54196464412de699",
+     "535acb889a3bf25a"
+    ]
+   },
+   {
+    "text": "The Smashing Pumpkinsの年越し公演にMy Chemical RomanceのFrank Ieroが出演しステージで共演した。",
+    "ids": [
+     "975ce989370091b1",
+     "248ef09b3f0298f4",
+     "e660f1b664df99b2"
+    ]
+   },
+   {
+    "text": "My Chemical Romanceの名盤『The Black Parade』の20周年を記念した拡大盤リリースが振り返られた。",
+    "ids": [
+     "241c677697e6e235"
+    ]
+   },
+   {
+    "text": "Blink-182らがフェスティバル「Welcome to Rockville 2027」のヘッドライナーに発表された。",
     "ids": [
      "f56e2c7843f09b47"
-    ]
-   },
-   {
-    "text": "Green Dayの2013年「Rock Am Ring」公演のフルライブ映像が公開され、名曲の解説記事なども話題となりました。",
-    "ids": [
-     "b5bcb8a43ae3bb46",
-     "16f1e79cbada1e0a",
-     "3a438c8c8c4e9b21"
-    ]
-   },
-   {
-    "text": "Sum 41のデリックがThe Offspringの大晦日ライブで共演し、The Offspringのデクスター・ホランドはオレンジ郡殿堂入りを果たしました。",
-    "ids": [
-     "535acb889a3bf25a",
-     "1bd94466fbbb5e36",
-     "e38d13a0c8373783"
-    ]
-   },
-   {
-    "text": "My Chemical Romanceは『The Black Parade』の20周年盤リリースやファン特集の放送に加え、大晦日の配信やメンバーの共演が伝えられました。",
-    "ids": [
-     "241c677697e6e235",
-     "9e66ef3c2763dd97",
-     "4006c767a1937fe8"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-30T04:42:30.707987+09:00",
-  "generated_at": "2027-01-02T04:42:34.171890+09:00",
-  "article_count": 13,
-  "sig": "b2f6161e51fc"
+  "from": "2026-12-30T14:45:30.031019+09:00",
+  "generated_at": "2027-01-02T14:45:32.479446+09:00",
+  "article_count": 14,
+  "sig": "5d9c4b2a1fab"
  },
  "items": [
+  {
+   "id": "975ce989370091b1",
+   "url": "https://lambgoat.com/news/56557/watch-the-smashing-pumpkins-perform-with-my-chemical-romances-frank-iero",
+   "title_original": "Watch THE SMASHING PUMPKINS perform with MY CHEMICAL ROMANCE’s FRANK IERO",
+   "source": "Lambgoat",
+   "image": "https://lambgoat.com/cdn/2027/smashing-p-20270102001943-e42cd68de13e-638x328.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2027-01-02T00:30:00+00:00",
+   "title_ja": "The Smashing PumpkinsにFrank Ieroが参加",
+   "summary_ja": "The Smashing PumpkinsのステージにMy Chemical RomanceのFrank Ieroが参加してパフォーマンスを披露した。",
+   "category": "ライブ・ツアー",
+   "band": "My Chemical Romance",
+   "artists": [
+    "The Smashing Pumpkins",
+    "Frank Iero",
+    "My Chemical Romance"
+   ],
+   "japan": false,
+   "importance": 3,
+   "detail_tries": 1
+  },
   {
    "id": "e660f1b664df99b2",
    "url": "https://www.theprp.com/2027/01/01/news/watch-the-smashing-pumpkins-played-1979-with-my-chemical-romances-frank-iero-for-dick-clarks-new-years-rockin-eve",
@@ -276,6 +297,51 @@
    ],
    "japan": false,
    "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "248ef09b3f0298f4",
+   "url": "https://www.nme.com/news/music/smashing-pumpkins-2027-my-chemical-romance-frank-iero-new-years-eve-show-3980122",
+   "title_original": "Watch Smashing Pumpkins ring in 2027 with My Chemical Romance’s Frank Iero at hometown New Year’s Eve show",
+   "source": "NME",
+   "image": "https://www.nme.com/wp-content/uploads/2027/01/smashing_pumpkins_nye.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2027-01-01T11:23:46+00:00",
+   "title_ja": "Smashing Pumpkinsの地元年越し公演にMCRのFrank Ieroが出演",
+   "summary_ja": "地元でのニューイヤー・イブ・ショーにて、The Smashing PumpkinsがMy Chemical RomanceのFrank Ieroを迎えてライブを行った。",
+   "category": "ライブ・ツアー",
+   "band": "My Chemical Romance",
+   "artists": [
+    "The Smashing Pumpkins",
+    "Frank Iero",
+    "My Chemical Romance"
+   ],
+   "japan": false,
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "54196464412de699",
+   "url": "https://blabbermouth.net/news/watch-sum-41-frontman-deryck-whibley-fills-in-for-noodles-at-the-offsprings-new-years-eve-concert-in-las-vegas",
+   "title_original": "Watch: SUM 41 Frontman DERYCK WHIBLEY Fills In For NOODLES At THE OFFSPRING's New Year's Eve Concert In Las Vegas",
+   "source": "BLABBERMOUTH.NET",
+   "image": "https://assets.blabbermouth.net/media/theoffspringderycknyejan2027_638.jpg",
+   "lang": "en",
+   "region": "global",
+   "published": "2027-01-01T08:46:31+00:00",
+   "title_ja": "Sum 41のDeryck WhibleyがThe Offspringのライブに参加",
+   "summary_ja": "ラスベガスで行われたThe Offspringの年越しライブにて、Sum 41のDeryck WhibleyがNoodlesの代役としてステージに立った。",
+   "category": "ライブ・ツアー",
+   "band": "Sum 41",
+   "artists": [
+    "Sum 41",
+    "Deryck Whibley",
+    "Noodles",
+    "The Offspring"
+   ],
+   "japan": false,
+   "importance": 4,
    "has_detail": true
   },
   {
@@ -5613,152 +5679,6 @@
    ],
    "japan": false,
    "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "5ddbaaac384f2177",
-   "url": "https://myc.my/articles/5446/pop-shuvit-reunites-with-my-chemical-romance-as-opening-act-for-kuala-lumpur-shows",
-   "title_original": "Pop Shuvit Reunites With My Chemical Romance As Opening Act For Kuala Lumpur Shows",
-   "source": "MYC! Malaysian Youth Community",
-   "image": "https://r2.myc.my/0d0bd32f172bbaf9fe02a240c35cf6a2cd4a8052b676132abc60f8b88bdeb4a9",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-18T03:25:08+00:00",
-   "title_ja": "Pop ShuvitがMy Chemical Romanceの公演に帯同",
-   "summary_ja": "Pop Shuvitが再結成を果たし、クアラルンプールで行われるMy Chemical Romanceの公演でオープニングアクトを務めることになった。",
-   "category": "ライブ・ツアー",
-   "band": "My Chemical Romance",
-   "artists": [
-    "Pop Shuvit",
-    "My Chemical Romance"
-   ],
-   "japan": false,
-   "importance": 3,
-   "detail_tries": 2
-  },
-  {
-   "id": "450ae415fb20a90b",
-   "url": "https://hoodline.com/2026/11/blink-182-pierce-the-veil-to-headline-when-we-were-young-s-2027-las-vegas-return",
-   "title_original": "When We Were Young 2027 Lineup: Blink-182 Headlines Vegas",
-   "source": "Hoodline",
-   "image": "https://img.hoodline.com/2026/11/blink-182-pierce-the-veil-to-headline-when-we-were-young-s-2027-las-vegas-return-1.webp",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-18T00:29:53+00:00",
-   "title_ja": "When We Were Young 2027の出演者が発表、Blink-182がヘッドライナー",
-   "summary_ja": "ラスベガスで開催される大型フェス「When We Were Young 2027」のラインナップが発表され、Blink-182がヘッドライナーを務めることが明らかになった。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "0cfddd1678624e83",
-   "url": "https://www.kerrang.com/deryck-whibley-announces-solo-album-of-reimagined-sum-41-songs-and-european-tour-dates",
-   "title_original": "Deryck Whibley announces solo album of reimagined Sum 41 songs, plus European tour dates",
-   "source": "Kerrang!",
-   "image": "https://transforms.kerrang.com/production/images/2026/11/deryck-whibley-sum-41-solo-header-2026-travis-shinn.png?w=1200&h=630&q=82&auto=format&fit=crop&dm=1795005896&s=868de01b9c03409da57f2e818316d189",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-18T00:00:00+00:00",
-   "title_ja": "Deryck Whibleyがソロアルバムと欧州ツアーを発表",
-   "summary_ja": "Deryck WhibleyがSum 41の名曲を再解釈したソロアルバムのリリースと、それに伴うヨーロッパツアーの開催を発表した。",
-   "category": "ライブ・ツアー",
-   "band": "Sum 41",
-   "artists": [
-    "Deryck Whibley",
-    "Sum 41"
-   ],
-   "japan": false,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "cf6fd3c823fa7b77",
-   "url": "https://news.yahoo.co.jp/articles/d5fdc01d85ea1c07616e20ccd9b64d8617bd68a9/images/000",
-   "title_original": "ONE OK ROCK、米大型フェス「When We Were Young 2027」に出演決定 ブリンク182、リンプ・ビズキットら豪華共演",
-   "source": "Yahoo!ニュース",
-   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26t6gCm-9guRQmrLz0DT15LSywxH1fP8KhxrDtfERSGjtXabdl4yNLLBRA7iDS0SW7yp3_HmU4X-mJLfdQ6Ca6tkFCQUu7hkmSpJ6nVvOjt2t69FYF_jHLoB7XwQzpm2F7g==",
-   "lang": "ja",
-   "region": "jp",
-   "published": "2026-11-17T23:12:00+00:00",
-   "title_ja": "ONE OK ROCKがWhen We Were Young 2027に出演",
-   "summary_ja": "米国の大型フェス「When We Were Young 2027」へのONE OK ROCKの出演が決定し、Blink-182やLimp Bizkitらと共演する。",
-   "category": "フェス出演",
-   "band": "その他",
-   "artists": [
-    "ONE OK ROCK",
-    "Blink-182",
-    "Limp Bizkit"
-   ],
-   "japan": true,
-   "importance": 4,
-   "detail_tries": 2
-  },
-  {
-   "id": "e40f1430265220cd",
-   "url": "https://www.vice.com/en/article/paramores-hayley-williams-makes-unexpected-move-into-hardcore-recruits-90s-alternative-legends",
-   "title_original": "Paramore's Hayley Williams Makes Unexpected Move Into Hardcore, Recruits '90s Alternative Legends",
-   "source": "VICE",
-   "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/Hayley-Williams2.jpg?w=1200",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T22:17:43+00:00",
-   "title_ja": "ParamoreのHayley Williamsがハードコアに挑戦、90年代のレジェンドを起用",
-   "summary_ja": "ParamoreのHayley Williamsがハードコアの分野へと進出し、90年代のオルタナティブ・ロックシーンを支えた伝説的アーティストたちを迎え入れた。",
-   "category": "メンバー・発言",
-   "band": "Paramore",
-   "artists": [
-    "Hayley Williams",
-    "Paramore"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "31d1cb04ef44661b",
-   "url": "https://www.imdb.com/it/news/ni4483618",
-   "title_original": "Weezer's Hurley Cover Star Never Planned To Sing With The Band",
-   "source": "IMDb",
-   "image": "",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T20:27:02+00:00",
-   "title_ja": "Weezerのアルバム『Hurley』ジャケットの少年、バンドとの共演は想定外だった",
-   "summary_ja": "Weezerのアルバム『Hurley』のジャケットに起用された少年が、バンドと一緒に歌うことは当初全く予定されていなかったことを明かした。",
-   "category": "その他",
-   "band": "Weezer",
-   "artists": [
-    "Weezer"
-   ],
-   "japan": false,
-   "importance": 2,
-   "detail_tries": 2
-  },
-  {
-   "id": "92e40dfeb29e32b2",
-   "url": "https://theneedledrop.com/news/when-we-were-young-festival-announces-2027-return-blink-182-and-pierce-the-veil-set-to-headline",
-   "title_original": "When We Were Young Festival announces 2027 return, Blink-182 and Pierce the Veil set to headline",
-   "source": "The Needle Drop",
-   "image": "https://theneedledrop.com/content/images/2026/11/images-1.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-17T20:14:45+00:00",
-   "title_ja": "When We Were Young 2027の開催とヘッドライナーが発表",
-   "summary_ja": "2027年の「When We Were Young Festival」の開催がアナウンスされ、blink-182とPierce the Veilがヘッドライナーを務めることが明らかになった。",
-   "category": "フェス出演",
-   "band": "Blink-182",
-   "artists": [
-    "Blink-182",
-    "Pierce the Veil"
-   ],
-   "japan": false,
-   "importance": 4,
    "has_detail": true
   }
  ]
