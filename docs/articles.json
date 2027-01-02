@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T14:45:17.956514+09:00",
+ "updated_at": "2027-01-02T22:25:13.452060+09:00",
  "categories": [
   "新曲・新作",
   "ライブ・ツアー",
@@ -188,8 +188,8 @@
   "音楽業界総合情報サイト",
   "매일경제"
  ],
- "count": 263,
- "detail_count": 187,
+ "count": 260,
+ "detail_count": 184,
  "digest": {
   "headline": "Green DayやSum 41、MCRらの年末年始の動きを総括",
   "points": [
@@ -254,7 +254,7 @@
    ],
    "japan": false,
    "importance": 3,
-   "detail_tries": 1
+   "detail_tries": 2
   },
   {
    "id": "e660f1b664df99b2",
@@ -5611,71 +5611,6 @@
    "artists": [
     "Dexter Holland",
     "The Offspring"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "94b531a90ba4a252",
-   "url": "https://recklesspress.com/news/deryck-whibley-goes-acoustic-on-12-sum-41-favourites-for-new-album",
-   "title_original": "Deryck Whibley goes acoustic on 12 Sum 41 favourites for new album",
-   "source": "Reckless Press",
-   "image": "https://recklesspress.com/wp-content/uploads/2026/11/img_4448.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-18T08:46:34+00:00",
-   "title_ja": "Sum 41のDeryck Whibleyがアコースティック新作を発表",
-   "summary_ja": "Sum 41のDeryck Whibleyが、バンドの代表曲12曲をアコースティックアレンジで再録音した新しいアルバムをリリースする予定です。",
-   "category": "新曲・新作",
-   "band": "Sum 41",
-   "artists": [
-    "Sum 41",
-    "Deryck Whibley"
-   ],
-   "japan": false,
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "4a68182e6c3291db",
-   "url": "https://blabbermouth.net/news/jay-bentley-no-new-bad-religion-album-until-late-2027-at-the-earliest",
-   "title_original": "JAY BENTLEY: No New BAD RELIGION Album Until Late 2027 At The Earliest",
-   "source": "BLABBERMOUTH.NET",
-   "image": "https://assets.blabbermouth.net/media/jaybentleynov2026_638.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-18T07:47:44+00:00",
-   "title_ja": "Bad Religionの新アルバムは2027年後半以降に",
-   "summary_ja": "Bad ReligionのJay Bentleyが、バンドの新しいアルバムのリリースは早くても2027年後半になると明かしました。",
-   "category": "新曲・新作",
-   "band": "Bad Religion",
-   "artists": [
-    "Jay Bentley",
-    "Bad Religion"
-   ],
-   "japan": false,
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "6dafc4fb42699278",
-   "url": "https://www.rockumweb.com/reportes/2810/paramore-singer-hayley-williams-to-headline-both-nights-of-outbreak-festival-2027-with-dinosaur-jr-blood-orange-and-julien-baker",
-   "title_original": "Paramore Singer Hayley Williams to Headline Both Nights of Outbreak Festival 2027 With Dinosaur Jr., Blood Orange and Julien Baker",
-   "source": "Rockum",
-   "image": "https://www.rockumweb.com/hayley-williams-paramore-outbreak-festival-2027-lineup.jpg",
-   "lang": "en",
-   "region": "global",
-   "published": "2026-11-18T06:43:43+00:00",
-   "title_ja": "ParamoreのHayley WilliamsがOutbreak Festivalに出演決定",
-   "summary_ja": "ParamoreのボーカリストであるHayley Williamsが、2027年のOutbreak Festivalで両日のヘッドライナーを務めることが発表された。（133文字）",
-   "category": "フェス出演",
-   "band": "Paramore",
-   "artists": [
-    "Hayley Williams",
-    "Paramore",
-    "Dinosaur Jr.",
-    "Blood Orange"
    ],
    "japan": false,
    "importance": 3,
